@@ -279,3 +279,25 @@
   </div>
 </section>
 {%- endmacro %}
+
+{% macro reviews() -%}
+{% if site.reviews -%}
+<section class="section reviews" id="reviews">
+  <div class="wrap">
+    {{ head(t.home.reviews_eyebrow, t.home.reviews_h) }}
+    <p class="reviews__score"><span class="stars" aria-hidden="true">★★★★★</span> <b>{{ site.google_rating }}</b> · {{ site.google_count }} {{ t.home.reviews_line }}</p>
+    <ul class="reviews__grid" id="review-list">
+      {%- for r in site.reviews %}
+      <li class="review{{ ' review--extra' if loop.index > 3 }}"><p class="review__stars" aria-label="{{ r.stars|default(5) }}/5">{{ '★' * (r.stars|default(5)) }}</p><blockquote><p>{{ r.text[t.lang] if r.text is mapping else r.text }}</p></blockquote><p class="review__name">{{ r.name }} <span class="review__via">· {{ t.home.review_via }}</span></p></li>
+      {%- endfor %}
+    </ul>
+    <div class="reviews__actions">
+      {%- if site.reviews|length > 3 %}
+      <button type="button" class="btn btn--ghost reviews__toggle" aria-controls="review-list" aria-expanded="false" data-more="{{ t.home.reviews_more }}" data-less="{{ t.home.reviews_less }}">{{ t.home.reviews_more }}</button>
+      {%- endif %}
+      <a class="link" href="{{ site.maps }}" target="_blank" rel="noopener">{{ t.home.reviews_all }}{{ icon('arrow') }}</a>
+    </div>
+  </div>
+</section>
+{% endif %}
+{%- endmacro %}
