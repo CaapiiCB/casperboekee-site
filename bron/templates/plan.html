@@ -2,105 +2,169 @@
 {% import "macros.html" as m with context %}
 {% set d = t.plan_page %}
 {% set f = d.f %}
+{% set q = d.quiz %}
+{% set I = {
+  'goal': ['M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12', 'M4 20h16M7 20v-7M12 20V6M17 20v-10', 'M12 3c1 4 5 5.5 5 10.5a5 5 0 0 1-10 0c0-3 2-4 2-6.5 1 1 2 2 3 2.5 0-2.5-1-4.5 0-6.5z', 'M3 12h4l2-5 3 10 2-5h7', 'M12 5.5a1.6 1.6 0 1 0 0-.1M12 8v6M8 21l4-7 4 7M5 10.5l7-2.5 7 2.5', 'M12 3a9 9 0 1 0 .01 0zM12 8a4 4 0 1 0 .01 0zM12 11.6v.8'],
+  'where': ['M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12', 'M9 8a3 3 0 0 1 6 0M6.5 20h11l.8-7a6.3 6.3 0 0 0-12.6 0z', 'M3 11l9-7 9 7M5 10v10h14V10M9 16h6M9 14.5v3M15 14.5v3', 'M3 11l9-7 9 7M5 10v10h14V10M10 20v-5h4v5'],
+  'health': ['M5 12.5l4.5 4.5L19 7.5', 'M12 5v14M5 12h14'],
+} %}
+{% macro ico(p) %}<svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ p }}"/></svg>{% endmacro %}
+{% macro pic(name) %}<div class="quiz__pic">{{ m.img(name, t.gallery_alts.get(name, ''), '(min-width: 760px) 44rem, 100vw') }}</div>{% endmacro %}
+{% macro back() %}<button type="button" class="quiz__back" data-back>← {{ q.back }}</button>{% endmacro %}
 {% block main %}
 <div class="page-top"></div>
 <section class="section plan">
-  <div class="wrap plan__grid">
-    <div class="plan__intro">
+  <div class="wrap quiz-wrap">
+    <div class="quiz__head">
       {{ m.head(d.eyebrow, d.h1, 'h1') }}
-      <p class="lead">{{ d.lead }}</p>
-      <ul class="checks plan__includes">
-        {%- for i in d.includes %}
-        <li>{{ i }}</li>
-        {%- endfor %}
-      </ul>
-      <ol class="plan__steps">
-        {%- for title, text in d.steps %}
-        <li><span class="plan__n" aria-hidden="true">{{ loop.index }}</span><div><h2 class="h-md">{{ title }}</h2><p>{{ text }}</p></div></li>
-        {%- endfor %}
-      </ol>
-      <p class="disclaimer">{{ d.disclaimer }}</p>
+      <p class="lead">{{ q.intro }}</p>
     </div>
 
-    <form class="form plan__form" id="intro-form" method="post"{% if not preview %} action="{{ site.form_endpoint }}"{% endif %} data-endpoint="{{ site.form_endpoint }}" data-key="{{ site.form_key }}" novalidate>
-      <h2 class="h-lg">{{ d.form_h }}</h2>
+    <form class="form quiz" id="intro-form" method="post"{% if not preview %} action="{{ site.form_endpoint }}"{% endif %} data-endpoint="{{ site.form_endpoint }}" data-key="{{ site.form_key }}" novalidate
+          data-focus='{{ q.focus|tojson }}' data-split='{{ q.split|tojson }}' data-levels='{{ q.level_notes|tojson }}'>
       <input type="hidden" name="access_key" value="{{ site.form_key }}">
       <input type="hidden" name="subject" value="{{ f.subject }}">
       <input type="hidden" name="from_name" value="casperboekee.com">
       <input type="hidden" name="language" value="{{ t.lang }}">
       <input type="hidden" name="interest" value="{{ f.subject }}">
+      <input type="hidden" name="plan_outline" value="">
       <input type="checkbox" name="botcheck" class="form__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <div class="field">
-        <label for="p-name">{{ f.name }}</label>
-        <input id="p-name" name="name" type="text" autocomplete="name" required>
+
+      <div class="quiz__bar" aria-hidden="true">
+        <span class="quiz__count"><b data-count>1</b> {{ q.of }} 6</span>
+        <span class="quiz__track"><i data-fill></i></span>
       </div>
-      <div class="field-row">
-        <div class="field">
-          <label for="p-email">{{ f.email }}</label>
-          <input id="p-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+
+      <fieldset class="quiz__step" data-step="1">
+        {{ pic('n-ohpress') }}
+        <legend class="quiz__q">{{ q.q_goal }}</legend>
+        <div class="quiz__opts quiz__opts--grid">
+          {%- for o in f.goals %}
+          <label class="opt"><input type="radio" name="goal" value="{{ o }}" data-i="{{ loop.index0 }}" required><span class="opt__box"><span class="opt__ico">{{ ico(I.goal[loop.index0]) }}</span><span class="opt__txt">{{ o }}</span></span></label>
+          {%- endfor %}
+        </div>
+      </fieldset>
+
+      <fieldset class="quiz__step" data-step="2">
+        {{ pic('n-cue') }}
+        <legend class="quiz__q">{{ q.q_level }}</legend>
+        <div class="quiz__opts">
+          {%- for o in f.levels %}
+          {%- set n = loop.index %}
+          <label class="opt"><input type="radio" name="experience" value="{{ o }}" data-i="{{ loop.index0 }}" required><span class="opt__box"><span class="opt__ico opt__bars" aria-hidden="true">{% for b in range(3) %}<i{% if b < n %} class="on"{% endif %} style="height:{{ 8 + b * 6 }}px"></i>{% endfor %}</span><span class="opt__txt">{{ o }}</span></span></label>
+          {%- endfor %}
+        </div>
+        {{ back() }}
+      </fieldset>
+
+      <fieldset class="quiz__step" data-step="3">
+        {{ pic('n-carry') }}
+        <legend class="quiz__q">{{ q.q_days }}</legend>
+        <div class="quiz__opts quiz__opts--tiles">
+          {%- for n in ['2', '3', '4', '5'] %}
+          <label class="opt opt--tile"><input type="radio" name="days_per_week" value="{{ n }}" required><span class="opt__box"><b>{{ n }}</b>{{ q.days_unit }}<span class="opt__week" aria-hidden="true">{% for dd in range(7) %}<i{% if dd < n|int %} class="on"{% endif %}></i>{% endfor %}</span></span></label>
+          {%- endfor %}
+        </div>
+        {{ back() }}
+      </fieldset>
+
+      <fieldset class="quiz__step" data-step="4">
+        {{ pic('n-reps') }}
+        <legend class="quiz__q">{{ q.q_minutes }}</legend>
+        <div class="quiz__opts quiz__opts--tiles quiz__opts--three">
+          {%- for o in f.minutes_opts %}
+          <label class="opt opt--tile"><input type="radio" name="minutes" value="{{ o }}" required><span class="opt__box"><span class="opt__clock" aria-hidden="true" style="--p:{{ [25, 50, 75][loop.index0] }}"></span><b>{{ o.split(' ')[0] }}</b>min</span></label>
+          {%- endfor %}
+        </div>
+        {{ back() }}
+      </fieldset>
+
+      <fieldset class="quiz__step" data-step="5">
+        {{ pic('n-spotwide') }}
+        <legend class="quiz__q">{{ q.q_where }}</legend>
+        <div class="quiz__opts quiz__opts--grid">
+          {%- for o in f.where_opts %}
+          <label class="opt"><input type="radio" name="location" value="{{ o }}" data-i="{{ loop.index0 }}" required><span class="opt__box"><span class="opt__ico">{{ ico(I.where[loop.index0]) }}</span><span class="opt__txt">{{ o }}</span></span></label>
+          {%- endfor %}
+        </div>
+        <div class="field quiz__extra" data-extra="equipment">
+          <label for="p-eq">{{ f.equipment }}</label>
+          <input id="p-eq" name="equipment" type="text" placeholder="{{ q.eq_ph }}">
+        </div>
+        <div class="quiz__nav">{{ back() }}<button type="button" class="btn btn--sm" data-next>{{ q.next }} →</button></div>
+      </fieldset>
+
+      <fieldset class="quiz__step" data-step="6">
+        {{ pic('n-stretch') }}
+        <legend class="quiz__q">{{ q.q_health }}</legend>
+        <div class="quiz__opts quiz__opts--grid">
+          <label class="opt"><input type="radio" name="health_any" value="{{ q.health_no }}" data-i="0" required><span class="opt__box"><span class="opt__ico">{{ ico(I.health[0]) }}</span><span class="opt__txt">{{ q.health_no }}</span></span></label>
+          <label class="opt"><input type="radio" name="health_any" value="{{ q.health_yes }}" data-i="1" required><span class="opt__box"><span class="opt__ico">{{ ico(I.health[1]) }}</span><span class="opt__txt">{{ q.health_yes }}</span></span></label>
+        </div>
+        <div class="field quiz__extra" data-extra="health">
+          <label for="p-health">{{ f.health }}</label>
+          <textarea id="p-health" name="health" rows="3" placeholder="{{ f.health_ph }}"></textarea>
+        </div>
+        <div class="quiz__nav">{{ back() }}<button type="button" class="btn btn--sm" data-next>{{ q.next }} →</button></div>
+      </fieldset>
+
+      <div class="quiz__step quiz__result" data-step="7">
+        {{ pic('n-cablesmile') }}
+        <p class="eyebrow">{{ q.result_eyebrow }}</p>
+        <h2 class="h-lg">{{ q.result_h }}</h2>
+        <div class="quiz__stats" data-stats>
+          <div><b data-stat="days">–</b><span>{{ q.stat_days }}</span></div>
+          <div><b>6</b><span>{{ q.stat_weeks }}</span></div>
+          <div><b data-stat="min">–</b><span>{{ q.stat_min }}</span></div>
+        </div>
+        <dl class="quiz__sum" data-sum
+            data-l-goal="{{ q.rows.goal }}" data-l-focus="{{ q.rows.focus }}" data-l-schedule="{{ q.rows.schedule }}" data-l-phases="{{ q.rows.phases }}"
+            data-l-level="{{ q.rows.level }}" data-l-where="{{ q.rows.where }}" data-l-health="{{ q.rows.health }}"
+            data-phases="{{ q.phases }}" data-health="{{ q.health_note }}"></dl>
+        <ul class="checks quiz__includes">
+          {%- for i in d.includes %}
+          <li>{{ i }}</li>
+          {%- endfor %}
+        </ul>
+        <div class="quiz__price"><span class="price__amt">{{ q.price }}</span><span>{{ q.price_note }}</span></div>
+
+        <h3 class="h-md quiz__order">{{ q.order_h }}</h3>
+        <div class="field-row">
+          <div class="field">
+            <label for="p-name">{{ f.name }}</label>
+            <input id="p-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="p-email">{{ f.email }}</label>
+            <input id="p-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="p-phone">{{ f.phone }}</label>
+            <input id="p-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+          </div>
+          <div class="field">
+            <label for="p-age">{{ f.age }}</label>
+            <input id="p-age" name="age" type="number" min="16" max="99" inputmode="numeric" required>
+          </div>
         </div>
         <div class="field">
-          <label for="p-phone">{{ f.phone }}</label>
-          <input id="p-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+          <label for="p-notes">{{ f.notes }}</label>
+          <textarea id="p-notes" name="message" rows="2"></textarea>
         </div>
+        <label class="check-field"><input type="checkbox" name="consent_health" value="ja" required> <span>{{ f.consent_health }}</span></label>
+        <label class="check-field"><input type="checkbox" name="consent_terms" value="ja" required> <span>{{ f.consent_terms }} <a href="{{ href('terms') }}">{{ t.contact.form.terms_link }}</a></span></label>
+        <button class="btn btn--block" type="submit" data-label="{{ q.submit }}" data-sending="{{ t.contact.form.sending }}">{{ q.submit }}</button>
+        <p class="form__status" role="status" aria-live="polite" hidden
+           data-success="{{ q.success }}" data-error="{{ t.contact.form.error }}" data-demo="{{ t.contact.form.demo }}" data-invalid="{{ t.contact.form.invalid }}"></p>
+        <p class="quiz__pay">{{ q.pay_note }}</p>
+        <p class="form__fine">{{ t.contact.form.privacy }} <a href="{{ href('privacy') }}">{{ t.contact.form.privacy_link }}</a></p>
+        {{ back() }}
       </div>
-      <div class="field-row">
-        <div class="field">
-          <label for="p-age">{{ f.age }}</label>
-          <input id="p-age" name="age" type="number" min="16" max="99" inputmode="numeric" required>
-        </div>
-        <div class="field">
-          <label for="p-days">{{ f.days }}</label>
-          <select id="p-days" name="days_per_week" required>
-            {%- for n in ['2', '3', '4', '5'] %}<option{{ ' selected' if n == '3' }}>{{ n }}</option>{%- endfor %}
-          </select>
-        </div>
-      </div>
-      <div class="field">
-        <label for="p-goal">{{ f.goal }}</label>
-        <select id="p-goal" name="goal" required>
-          {%- for o in f.goals %}<option>{{ o }}</option>{%- endfor %}
-        </select>
-      </div>
-      <div class="field">
-        <div class="field">
-          <label for="p-level">{{ f.level }}</label>
-          <select id="p-level" name="experience" required>
-            {%- for o in f.levels %}<option>{{ o }}</option>{%- endfor %}
-          </select>
-        </div>
-        <div class="field">
-          <label for="p-min">{{ f.minutes }}</label>
-          <select id="p-min" name="minutes" required>
-            {%- for o in f.minutes_opts %}<option{{ ' selected' if loop.index == 2 }}>{{ o }}</option>{%- endfor %}
-          </select>
-        </div>
-      </div>
-      <div class="field">
-        <label for="p-where">{{ f.where }}</label>
-        <select id="p-where" name="location" required>
-          {%- for o in f.where_opts %}<option>{{ o }}</option>{%- endfor %}
-        </select>
-      </div>
-      <div class="field">
-        <label for="p-eq">{{ f.equipment }}</label>
-        <input id="p-eq" name="equipment" type="text">
-      </div>
-      <div class="field">
-        <label for="p-health">{{ f.health }}</label>
-        <textarea id="p-health" name="health" rows="3" placeholder="{{ f.health_ph }}"></textarea>
-      </div>
-      <div class="field">
-        <label for="p-notes">{{ f.notes }}</label>
-        <textarea id="p-notes" name="message" rows="3"></textarea>
-      </div>
-      <label class="check-field"><input type="checkbox" name="consent_health" value="ja" required> <span>{{ f.consent_health }}</span></label>
-      <label class="check-field"><input type="checkbox" name="consent_terms" value="ja" required> <span>{{ f.consent_terms }} <a href="{{ href('terms') }}">{{ t.contact.form.terms_link }}</a></span></label>
-      <button class="btn btn--block" type="submit" data-label="{{ f.submit }}" data-sending="{{ t.contact.form.sending }}">{{ f.submit }}</button>
-      <p class="form__status" role="status" aria-live="polite" hidden
-         data-success="{{ t.contact.form.success }}" data-error="{{ t.contact.form.error }}" data-demo="{{ t.contact.form.demo }}" data-invalid="{{ t.contact.form.invalid }}"></p>
-      <p class="form__fine">{{ t.contact.form.privacy }} <a href="{{ href('privacy') }}">{{ t.contact.form.privacy_link }}</a></p>
     </form>
+
+    <p class="disclaimer quiz__disc">{{ d.disclaimer }}</p>
   </div>
 </section>
 {% endblock %}

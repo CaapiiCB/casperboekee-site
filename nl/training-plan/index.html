@@ -64,101 +64,165 @@
 
 <div class="page-top"></div>
 <section class="section plan">
-  <div class="wrap plan__grid">
-    <div class="plan__intro">
+  <div class="wrap quiz-wrap">
+    <div class="quiz__head">
       <header class="sec-head">
   <p class="eyebrow">Trainingsschema · €35</p>
   <h1 class="h-xl">Jouw persoonlijk trainingsschema</h1>
 </header>
-      <p class="lead">Wil je zelfstandig trainen, maar met een plan dat echt bij jou past? Vul de vragenlijst in en ik stel een trainingsschema van 6 weken voor je op. Geen standaardschema: elk schema kijk ik zelf na en pas ik aan.</p>
-      <ul class="checks plan__includes">
-        <li>Schema van 6 weken, afgestemd op je doel en niveau</li>
-        <li>Warming-up, sets, herhalingen en rust per oefening</li>
-        <li>Progressie: hoe je het week na week zwaarder maakt</li>
-        <li>1 gratis aanpassing na je feedback</li>
-      </ul>
-      <ol class="plan__steps">
-        <li><span class="plan__n" aria-hidden="true">1</span><div><h2 class="h-md">Vragenlijst</h2><p>Vertel over je doel, ervaring, planning en waar je traint. Duurt ongeveer 5 minuten.</p></div></li>
-        <li><span class="plan__n" aria-hidden="true">2</span><div><h2 class="h-md">Betalen</h2><p>Binnen 1 werkdag ontvang je een factuur met een iDEAL-betaallink (€35 incl. btw).</p></div></li>
-        <li><span class="plan__n" aria-hidden="true">3</span><div><h2 class="h-md">Jouw schema</h2><p>Binnen 3 werkdagen na betaling krijg je je schema als pdf, met 1 gratis aanpassing na je feedback.</p></div></li>
-      </ol>
-      <p class="disclaimer">Een trainingsschema is geen medisch advies. Heb je klachten of een medische aandoening? Overleg eerst met je huisarts of fysiotherapeut.</p>
+      <p class="lead">6 korte vragen · ongeveer 2 minuten. Aan het eind zie je de opzet van jouw schema.</p>
     </div>
 
-    <form class="form plan__form" id="intro-form" method="post" action="https://api.web3forms.com/submit" data-endpoint="https://api.web3forms.com/submit" data-key="a7fcf73f-2766-4a95-b37b-6831a1db2fb0" novalidate>
-      <h2 class="h-lg">Vragenlijst</h2>
+    <form class="form quiz" id="intro-form" method="post" action="https://api.web3forms.com/submit" data-endpoint="https://api.web3forms.com/submit" data-key="a7fcf73f-2766-4a95-b37b-6831a1db2fb0" novalidate
+          data-focus='["Kracht: basisoefeningen zoals squat, deadlift en press, met lage herhalingen en ruime rust.", "Spieropbouw: genoeg sets per spiergroep, vooral in het bereik van 8\u201312 herhalingen.", "Vetverlies: krachttraining om je spieren te behouden, plus circuits voor extra energieverbruik.", "Conditie: intervaltraining en circuits, opgebouwd van rustig naar pittig.", "Beter bewegen: mobiliteit, stabiliteit en gecontroleerde kracht, rustig opgebouwd.", "Vechtsport: explosieve kracht, rompstabiliteit en conditie die past naast je trainingen."]' data-split='{"2": "2\u00d7 full body per week", "3": "3\u00d7 full body per week, elke dag een andere nadruk", "4": "4\u00d7 per week: 2\u00d7 bovenlichaam, 2\u00d7 onderlichaam", "5": "5\u00d7 per week: boven/onder-split plus 1 conditietraining"}' data-levels='["Met uitleg en eenvoudige varianten bij elke oefening", "Met duidelijke progressie per week", "Met zwaardere varianten en meer volume"]'>
       <input type="hidden" name="access_key" value="a7fcf73f-2766-4a95-b37b-6831a1db2fb0">
       <input type="hidden" name="subject" value="Aanvraag trainingsschema (€35)">
       <input type="hidden" name="from_name" value="casperboekee.com">
       <input type="hidden" name="language" value="nl">
       <input type="hidden" name="interest" value="Aanvraag trainingsschema (€35)">
+      <input type="hidden" name="plan_outline" value="">
       <input type="checkbox" name="botcheck" class="form__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <div class="field">
-        <label for="p-name">Naam</label>
-        <input id="p-name" name="name" type="text" autocomplete="name" required>
+
+      <div class="quiz__bar" aria-hidden="true">
+        <span class="quiz__count"><b data-count>1</b> van 6</span>
+        <span class="quiz__track"><i data-fill></i></span>
       </div>
-      <div class="field-row">
-        <div class="field">
-          <label for="p-email">E-mail</label>
-          <input id="p-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+
+      <fieldset class="quiz__step" data-step="1">
+        <div class="quiz__pic"><img src="../../assets/img/casper-boekee-personal-trainer-n-ohpress-600.webp" srcset="../../assets/img/casper-boekee-personal-trainer-n-ohpress-900.webp 900w, ../../assets/img/casper-boekee-personal-trainer-n-ohpress-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee begeleidt de armen van een klant bij een dumbbell overhead press" loading="lazy" decoding="async"></div>
+        <legend class="quiz__q">Wat is je belangrijkste doel?</legend>
+        <div class="quiz__opts quiz__opts--grid">
+          <label class="opt"><input type="radio" name="goal" value="Sterker worden" data-i="0" required><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/></svg></span><span class="opt__txt">Sterker worden</span></span></label>
+          <label class="opt"><input type="radio" name="goal" value="Spiermassa opbouwen" data-i="1" required><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M7 20v-7M12 20V6M17 20v-10"/></svg></span><span class="opt__txt">Spiermassa opbouwen</span></span></label>
+          <label class="opt"><input type="radio" name="goal" value="Vet verliezen" data-i="2" required><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 4 5 5.5 5 10.5a5 5 0 0 1-10 0c0-3 2-4 2-6.5 1 1 2 2 3 2.5 0-2.5-1-4.5 0-6.5z"/></svg></span><span class="opt__txt">Vet verliezen</span></span></label>
+          <label class="opt"><input type="radio" name="goal" value="Conditie verbeteren" data-i="3" required><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2-5 3 10 2-5h7"/></svg></span><span class="opt__txt">Conditie verbeteren</span></span></label>
+          <label class="opt"><input type="radio" name="goal" value="Beter bewegen, met minder klachten" data-i="4" required><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5a1.6 1.6 0 1 0 0-.1M12 8v6M8 21l4-7 4 7M5 10.5l7-2.5 7 2.5"/></svg></span><span class="opt__txt">Beter bewegen, met minder klachten</span></span></label>
+          <label class="opt"><input type="radio" name="goal" value="Mijn Muay Thai / vechtsport ondersteunen" data-i="5" required><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 .01 0zM12 8a4 4 0 1 0 .01 0zM12 11.6v.8"/></svg></span><span class="opt__txt">Mijn Muay Thai / vechtsport ondersteunen</span></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="quiz__step" data-step="2">
+        <div class="quiz__pic"><img src="../../assets/img/casper-boekee-personal-trainer-n-cue-600.webp" srcset="../../assets/img/casper-boekee-personal-trainer-n-cue-900.webp 900w, ../../assets/img/casper-boekee-personal-trainer-n-cue-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee corrigeert de armhouding bij een dumbbell press" loading="lazy" decoding="async"></div>
+        <legend class="quiz__q">Hoeveel trainingservaring heb je?</legend>
+        <div class="quiz__opts">
+          <label class="opt"><input type="radio" name="experience" value="Beginner (korter dan 6 maanden)" data-i="0" required><span class="opt__box"><span class="opt__ico opt__bars" aria-hidden="true"><i class="on" style="height:8px"></i><i style="height:14px"></i><i style="height:20px"></i></span><span class="opt__txt">Beginner (korter dan 6 maanden)</span></span></label>
+          <label class="opt"><input type="radio" name="experience" value="Enige ervaring (6 maanden – 2 jaar)" data-i="1" required><span class="opt__box"><span class="opt__ico opt__bars" aria-hidden="true"><i class="on" style="height:8px"></i><i class="on" style="height:14px"></i><i style="height:20px"></i></span><span class="opt__txt">Enige ervaring (6 maanden – 2 jaar)</span></span></label>
+          <label class="opt"><input type="radio" name="experience" value="Ervaren (langer dan 2 jaar)" data-i="2" required><span class="opt__box"><span class="opt__ico opt__bars" aria-hidden="true"><i class="on" style="height:8px"></i><i class="on" style="height:14px"></i><i class="on" style="height:20px"></i></span><span class="opt__txt">Ervaren (langer dan 2 jaar)</span></span></label>
+        </div>
+        <button type="button" class="quiz__back" data-back>← Vorige</button>
+      </fieldset>
+
+      <fieldset class="quiz__step" data-step="3">
+        <div class="quiz__pic"><img src="../../assets/img/casper-boekee-personal-trainer-n-carry-600.webp" srcset="../../assets/img/casper-boekee-personal-trainer-n-carry-900.webp 900w, ../../assets/img/casper-boekee-personal-trainer-n-carry-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee legt techniek uit tijdens een kettlebell carry" loading="lazy" decoding="async"></div>
+        <legend class="quiz__q">Hoeveel dagen per week kun je trainen?</legend>
+        <div class="quiz__opts quiz__opts--tiles">
+          <label class="opt opt--tile"><input type="radio" name="days_per_week" value="2" required><span class="opt__box"><b>2</b>dagen<span class="opt__week" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span></span></label>
+          <label class="opt opt--tile"><input type="radio" name="days_per_week" value="3" required><span class="opt__box"><b>3</b>dagen<span class="opt__week" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></span></span></label>
+          <label class="opt opt--tile"><input type="radio" name="days_per_week" value="4" required><span class="opt__box"><b>4</b>dagen<span class="opt__week" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></span></label>
+          <label class="opt opt--tile"><input type="radio" name="days_per_week" value="5" required><span class="opt__box"><b>5</b>dagen<span class="opt__week" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span></label>
+        </div>
+        <button type="button" class="quiz__back" data-back>← Vorige</button>
+      </fieldset>
+
+      <fieldset class="quiz__step" data-step="4">
+        <div class="quiz__pic"><img src="../../assets/img/casper-boekee-personal-trainer-n-reps-600.webp" srcset="../../assets/img/casper-boekee-personal-trainer-n-reps-900.webp 900w, ../../assets/img/casper-boekee-personal-trainer-n-reps-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee telt de laatste herhalingen bij een leg press" loading="lazy" decoding="async"></div>
+        <legend class="quiz__q">Hoe lang per training?</legend>
+        <div class="quiz__opts quiz__opts--tiles quiz__opts--three">
+          <label class="opt opt--tile"><input type="radio" name="minutes" value="30–45 minuten" required><span class="opt__box"><span class="opt__clock" aria-hidden="true" style="--p:25"></span><b>30–45</b>min</span></label>
+          <label class="opt opt--tile"><input type="radio" name="minutes" value="45–60 minuten" required><span class="opt__box"><span class="opt__clock" aria-hidden="true" style="--p:50"></span><b>45–60</b>min</span></label>
+          <label class="opt opt--tile"><input type="radio" name="minutes" value="60–90 minuten" required><span class="opt__box"><span class="opt__clock" aria-hidden="true" style="--p:75"></span><b>60–90</b>min</span></label>
+        </div>
+        <button type="button" class="quiz__back" data-back>← Vorige</button>
+      </fieldset>
+
+      <fieldset class="quiz__step" data-step="5">
+        <div class="quiz__pic"><img src="../../assets/img/casper-boekee-personal-trainer-n-spotwide-600.webp" srcset="../../assets/img/casper-boekee-personal-trainer-n-spotwide-900.webp 900w, ../../assets/img/casper-boekee-personal-trainer-n-spotwide-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1126" alt="Casper Boekee spot een dumbbell bench press" loading="lazy" decoding="async"></div>
+        <legend class="quiz__q">Waar train je?</legend>
+        <div class="quiz__opts quiz__opts--grid">
+          <label class="opt"><input type="radio" name="location" value="Volledig uitgeruste gym" data-i="0" required><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/></svg></span><span class="opt__txt">Volledig uitgeruste gym</span></span></label>
+          <label class="opt"><input type="radio" name="location" value="Kleine gym / weinig machines" data-i="1" required><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8a3 3 0 0 1 6 0M6.5 20h11l.8-7a6.3 6.3 0 0 0-12.6 0z"/></svg></span><span class="opt__txt">Kleine gym / weinig machines</span></span></label>
+          <label class="opt"><input type="radio" name="location" value="Thuis met wat materiaal" data-i="2" required><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M9 16h6M9 14.5v3M15 14.5v3"/></svg></span><span class="opt__txt">Thuis met wat materiaal</span></span></label>
+          <label class="opt"><input type="radio" name="location" value="Thuis zonder materiaal" data-i="3" required><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-5h4v5"/></svg></span><span class="opt__txt">Thuis zonder materiaal</span></span></label>
+        </div>
+        <div class="field quiz__extra" data-extra="equipment">
+          <label for="p-eq">Welk materiaal heb je? (als je thuis traint)</label>
+          <input id="p-eq" name="equipment" type="text" placeholder="Bijvoorbeeld: dumbbells tot 12 kg, weerstandsbanden, optrekstang">
+        </div>
+        <div class="quiz__nav"><button type="button" class="quiz__back" data-back>← Vorige</button><button type="button" class="btn btn--sm" data-next>Volgende →</button></div>
+      </fieldset>
+
+      <fieldset class="quiz__step" data-step="6">
+        <div class="quiz__pic"><img src="../../assets/img/casper-boekee-personal-trainer-n-stretch-600.webp" srcset="../../assets/img/casper-boekee-personal-trainer-n-stretch-900.webp 900w, ../../assets/img/casper-boekee-personal-trainer-n-stretch-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee begeleidt een hamstringstretch" loading="lazy" decoding="async"></div>
+        <legend class="quiz__q">Heb je blessures of klachten?</legend>
+        <div class="quiz__opts quiz__opts--grid">
+          <label class="opt"><input type="radio" name="health_any" value="Nee, niets" data-i="0" required><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="opt__txt">Nee, niets</span></span></label>
+          <label class="opt"><input type="radio" name="health_any" value="Ja, ik licht het toe" data-i="1" required><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><span class="opt__txt">Ja, ik licht het toe</span></span></label>
+        </div>
+        <div class="field quiz__extra" data-extra="health">
+          <label for="p-health">Blessures, klachten of medische aandoeningen die ik moet weten?</label>
+          <textarea id="p-health" name="health" rows="3" placeholder="Bijvoorbeeld: kniepijn bij squatten, oude schouderblessure. Laat leeg als er niets is."></textarea>
+        </div>
+        <div class="quiz__nav"><button type="button" class="quiz__back" data-back>← Vorige</button><button type="button" class="btn btn--sm" data-next>Volgende →</button></div>
+      </fieldset>
+
+      <div class="quiz__step quiz__result" data-step="7">
+        <div class="quiz__pic"><img src="../../assets/img/casper-boekee-personal-trainer-n-cablesmile-600.webp" srcset="../../assets/img/casper-boekee-personal-trainer-n-cablesmile-900.webp 900w, ../../assets/img/casper-boekee-personal-trainer-n-cablesmile-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee coacht een geknielde kabelrow" loading="lazy" decoding="async"></div>
+        <p class="eyebrow">Jouw schema-opzet</p>
+        <h2 class="h-lg">Dit ga ik voor je maken</h2>
+        <div class="quiz__stats" data-stats>
+          <div><b data-stat="days">–</b><span>trainingen per week</span></div>
+          <div><b>6</b><span>weken</span></div>
+          <div><b data-stat="min">–</b><span>minuten per training</span></div>
+        </div>
+        <dl class="quiz__sum" data-sum
+            data-l-goal="Doel" data-l-focus="Focus" data-l-schedule="Planning" data-l-phases="Opbouw"
+            data-l-level="Niveau" data-l-where="Waar" data-l-health="Klachten"
+            data-phases="Week 1–2: basis en techniek · Week 3–4: opbouwen · Week 5–6: zwaarder maken" data-health="Ik houd rekening met je klachten (zie je toelichting)."></dl>
+        <ul class="checks quiz__includes">
+          <li>Schema van 6 weken, afgestemd op je doel en niveau</li>
+          <li>Warming-up, sets, herhalingen en rust per oefening</li>
+          <li>Progressie: hoe je het week na week zwaarder maakt</li>
+          <li>1 gratis aanpassing na je feedback</li>
+        </ul>
+        <div class="quiz__price"><span class="price__amt">€35</span><span>incl. btw · eenmalig</span></div>
+
+        <h3 class="h-md quiz__order">Bestel je schema</h3>
+        <div class="field-row">
+          <div class="field">
+            <label for="p-name">Naam</label>
+            <input id="p-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="p-email">E-mail</label>
+            <input id="p-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="p-phone">Telefoon (optioneel)</label>
+            <input id="p-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+          </div>
+          <div class="field">
+            <label for="p-age">Leeftijd</label>
+            <input id="p-age" name="age" type="number" min="16" max="99" inputmode="numeric" required>
+          </div>
         </div>
         <div class="field">
-          <label for="p-phone">Telefoon (optioneel)</label>
-          <input id="p-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+          <label for="p-notes">Nog iets? Oefeningen die je leuk of niet leuk vindt, sporten die je doet</label>
+          <textarea id="p-notes" name="message" rows="2"></textarea>
         </div>
+        <label class="check-field"><input type="checkbox" name="consent_health" value="ja" required> <span>Ik geef toestemming dat Casper de gezondheidsinformatie die ik deel alleen gebruikt om mijn schema te maken.</span></label>
+        <label class="check-field"><input type="checkbox" name="consent_terms" value="ja" required> <span>Ik ga akkoord met de algemene voorwaarden. Ik wil dat mijn schema direct na betaling wordt gemaakt, waardoor de bedenktijd van 14 dagen vervalt zodra ik het ontvang. <a href="../../nl/terms/">Algemene voorwaarden</a></span></label>
+        <button class="btn btn--block" type="submit" data-label="Bestel mijn schema · €35" data-sending="Versturen…">Bestel mijn schema · €35</button>
+        <p class="form__status" role="status" aria-live="polite" hidden
+           data-success="Gelukt! Binnen 1 werkdag krijg je de factuur met een iDEAL-betaallink in je mail." data-error="Er ging iets mis. Stuur een WhatsApp of mail naar info@casperboekee.com." data-demo="Testmodus: het formulier is nog niet gekoppeld, dus er is niets verstuurd." data-invalid="Controleer de gemarkeerde velden."></p>
+        <p class="quiz__pay">Je betaalt nu nog niets. Binnen 1 werkdag krijg je een factuur met een iDEAL-betaallink. Na betaling heb je je schema binnen 3 werkdagen.</p>
+        <p class="form__fine">Ik gebruik je gegevens alleen om op je aanvraag te reageren. Jonger dan 16? Vraag je ouder of voogd om de aanvraag te versturen. <a href="../../nl/privacy/">Privacyverklaring</a></p>
+        <button type="button" class="quiz__back" data-back>← Vorige</button>
       </div>
-      <div class="field-row">
-        <div class="field">
-          <label for="p-age">Leeftijd</label>
-          <input id="p-age" name="age" type="number" min="16" max="99" inputmode="numeric" required>
-        </div>
-        <div class="field">
-          <label for="p-days">Hoeveel dagen per week kun je trainen?</label>
-          <select id="p-days" name="days_per_week" required><option>2</option><option selected>3</option><option>4</option><option>5</option>
-          </select>
-        </div>
-      </div>
-      <div class="field">
-        <label for="p-goal">Belangrijkste doel</label>
-        <select id="p-goal" name="goal" required><option>Sterker worden</option><option>Spiermassa opbouwen</option><option>Vet verliezen</option><option>Conditie verbeteren</option><option>Beter bewegen, met minder klachten</option><option>Mijn Muay Thai / vechtsport ondersteunen</option>
-        </select>
-      </div>
-      <div class="field">
-        <div class="field">
-          <label for="p-level">Trainingservaring</label>
-          <select id="p-level" name="experience" required><option>Beginner (korter dan 6 maanden)</option><option>Enige ervaring (6 maanden – 2 jaar)</option><option>Ervaren (langer dan 2 jaar)</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="p-min">Hoe lang per training?</label>
-          <select id="p-min" name="minutes" required><option>30–45 minuten</option><option selected>45–60 minuten</option><option>60–90 minuten</option>
-          </select>
-        </div>
-      </div>
-      <div class="field">
-        <label for="p-where">Waar train je?</label>
-        <select id="p-where" name="location" required><option>Volledig uitgeruste gym</option><option>Kleine gym / weinig machines</option><option>Thuis met wat materiaal</option><option>Thuis zonder materiaal</option>
-        </select>
-      </div>
-      <div class="field">
-        <label for="p-eq">Welk materiaal heb je? (als je thuis traint)</label>
-        <input id="p-eq" name="equipment" type="text">
-      </div>
-      <div class="field">
-        <label for="p-health">Blessures, klachten of medische aandoeningen die ik moet weten?</label>
-        <textarea id="p-health" name="health" rows="3" placeholder="Bijvoorbeeld: kniepijn bij squatten, oude schouderblessure. Laat leeg als er niets is."></textarea>
-      </div>
-      <div class="field">
-        <label for="p-notes">Nog iets? Oefeningen die je leuk of niet leuk vindt, sporten die je doet</label>
-        <textarea id="p-notes" name="message" rows="3"></textarea>
-      </div>
-      <label class="check-field"><input type="checkbox" name="consent_health" value="ja" required> <span>Ik geef toestemming dat Casper de gezondheidsinformatie die ik deel alleen gebruikt om mijn schema te maken.</span></label>
-      <label class="check-field"><input type="checkbox" name="consent_terms" value="ja" required> <span>Ik ga akkoord met de algemene voorwaarden. Ik wil dat mijn schema direct na betaling wordt gemaakt, waardoor de bedenktijd van 14 dagen vervalt zodra ik het ontvang. <a href="../../nl/terms/">Algemene voorwaarden</a></span></label>
-      <button class="btn btn--block" type="submit" data-label="Vragenlijst versturen" data-sending="Versturen…">Vragenlijst versturen</button>
-      <p class="form__status" role="status" aria-live="polite" hidden
-         data-success="Bedankt! Je aanvraag is binnen. Ik neem persoonlijk contact met je op." data-error="Er ging iets mis. Stuur een WhatsApp of mail naar info@casperboekee.com." data-demo="Testmodus: het formulier is nog niet gekoppeld, dus er is niets verstuurd." data-invalid="Controleer de gemarkeerde velden."></p>
-      <p class="form__fine">Ik gebruik je gegevens alleen om op je aanvraag te reageren. Jonger dan 16? Vraag je ouder of voogd om de aanvraag te versturen. <a href="../../nl/privacy/">Privacyverklaring</a></p>
     </form>
+
+    <p class="disclaimer quiz__disc">Een trainingsschema is geen medisch advies. Heb je klachten of een medische aandoening? Overleg eerst met je huisarts of fysiotherapeut.</p>
   </div>
 </section>
 
@@ -190,6 +254,7 @@
       <a href="../../nl/muay-thai-beginners/">Muay Thai voor beginners</a>
       <a href="../../nl/personal-training-amsterdam-west/">Personal trainer in Amsterdam West</a>
       <a href="../../nl/pain-free-strength/">Sterker met minder pijn</a>
+      <a href="../../nl/personal-training-at-home/">Personal training aan huis</a>
     </nav>
     <div class="site-footer__contact">
       <a href="mailto:info@casperboekee.com" data-goatcounter-click="email">info@casperboekee.com</a>

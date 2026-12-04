@@ -123,18 +123,29 @@
 
 {{ m.prices() }}
 
-<section class="section biz">
+<section class="section biz" id="business">
   <div class="wrap">
-    <a class="scan-strip" href="{{ cta_href }}">
-      <div>
-        <p class="eyebrow">{{ t.prices.biz.eyebrow }}</p>
-        <h3 class="h-lg">{{ t.prices.biz.h }}</h3>
-        <p>{{ t.prices.biz.text }}</p>
-      </div>
-      <div class="scan-strip__side">
-        <span class="link">{{ t.prices.biz.cta }}{{ m.icon('arrow') }}</span>
-      </div>
-    </a>
+    {{ m.head(t.prices.biz.eyebrow, t.prices.biz.h) }}
+    <p class="biz__intro">{{ t.prices.biz.text }}</p>
+    <div class="price-grid">
+      {%- for p in t.prices.biz.packs %}
+      <article class="price{% if loop.first %} price--top{% endif %}">
+        <p class="price__tag">{{ p.tag }}</p>
+        <h3 class="h-lg biz__name">{{ p.name }}</h3>
+        <p class="biz__amt"><span class="price__amt">{{ p.amt }}</span> <span class="biz__per">{{ p.per }}<br>{{ t.prices.biz.excl }}</span></p>
+        <p class="price__meta">{{ p.meta }}</p>
+        <ul class="price__plus">
+          {%- for x in p.plus %}
+          <li>{{ m.icon('plus') }}<span>{{ x }}</span></li>
+          {%- endfor %}
+        </ul>
+      </article>
+      {%- endfor %}
+    </div>
+    <div class="price-cta">
+      <p class="biz__note">{{ t.prices.biz.note }}</p>
+      <a class="link" href="{{ cta_href }}">{{ t.prices.biz.cta }}{{ m.icon('arrow') }}</a>
+    </div>
   </div>
 </section>
 

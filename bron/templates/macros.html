@@ -85,6 +85,18 @@
         <span class="link">{{ t.prices.plan.cta }}{{ icon('arrow') }}</span>
       </div>
     </a>
+    {%- if page != 'personal-training-at-home' %}
+    <a class="scan-strip plan-strip" href="{{ href('personal-training-at-home') }}">
+      <div>
+        <h3 class="h-lg">{{ t.prices.home.title }}</h3>
+        <p>{{ t.prices.home.text }}</p>
+      </div>
+      <div class="scan-strip__side">
+        <p class="svc__meta">{{ t.prices.home.meta }}</p>
+        <span class="link">{{ t.prices.home.cta }}{{ icon('arrow') }}</span>
+      </div>
+    </a>
+    {%- endif %}
     <div class="price-notes">
       {%- if site.show_scan %}
       <p><a href="{{ href('performance-scan') }}">{{ t.scan_soon.prices if site.scan_soon else t.prices.scan }}</a></p>

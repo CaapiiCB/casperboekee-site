@@ -161,3 +161,75 @@
     btn.textContent = open ? btn.dataset.less : btn.dataset.more;
   });
 })();
+
+/* Schema-vragenlijst: één vraag per scherm, aan het eind de schema-opzet */
+(function () {
+  var form = document.querySelector('.quiz');
+  if (!form) return;
+  form.classList.add('is-js');
+  var steps = [].slice.call(form.querySelectorAll('.quiz__step'));
+  var count = form.querySelector('[data-count]');
+  var fill = form.querySelector('[data-fill]');
+  var bar = form.querySelector('.quiz__bar');
+  var cur = 0, started = false;
+  function track(path, title) { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: path, title: title, event: true }); }
+  function val(name) { var el = form.querySelector('[name="' + name + '"]:checked'); return el ? el : null; }
+  function show(i) {
+    cur = Math.max(0, Math.min(i, steps.length - 1));
+    steps.forEach(function (s, n) { s.classList.toggle('is-on', n === cur); });
+    var last = cur === steps.length - 1;
+    bar.style.display = last ? 'none' : '';
+    count.textContent = cur + 1;
+    fill.style.width = ((cur + 1) / (steps.length - 1) * 100) + '%';
+    if (last) { summary(); track('plan-result', 'Training plan outline shown'); }
+    var top = form.getBoundingClientRect().top + window.pageYOffset - 100;
+    if (window.pageYOffset > top) window.scrollTo({ top: top, behavior: 'smooth' });
+  }
+  function extra(step) {
+    var ex = step.querySelector('.quiz__extra');
+    if (!ex) return false;
+    var sel = step.querySelector('input[type=radio]:checked');
+    var on = !!sel && ((ex.dataset.extra === 'equipment' && sel.dataset.i === '2') || (ex.dataset.extra === 'health' && sel.dataset.i === '1'));
+    ex.classList.toggle('is-on', on);
+    return on;
+  }
+  function done(step) { return !!step.querySelector('input[type=radio]:checked'); }
+  form.addEventListener('change', function (e) {
+    if (e.target.type !== 'radio') return;
+    var step = e.target.closest('.quiz__step');
+    if (!started) { started = true; track('plan-start', 'Training plan questionnaire started'); }
+    if (extra(step)) { var f = step.querySelector('.quiz__extra input, .quiz__extra textarea'); if (f) setTimeout(function () { f.focus(); }, 50); return; }
+    setTimeout(function () { show(steps.indexOf(step) + 1); }, 260);
+  });
+  form.addEventListener('click', function (e) {
+    if (e.target.closest('[data-back]')) { show(cur - 1); }
+    if (e.target.closest('[data-next]')) {
+      var step = steps[cur];
+      if (!done(step)) { var r = step.querySelector('input[type=radio]'); r.focus(); return; }
+      show(cur + 1);
+    }
+  });
+  function summary() {
+    var sum = form.querySelector('[data-sum]'), d = sum.dataset;
+    var focus = JSON.parse(form.dataset.focus), split = JSON.parse(form.dataset.split), levels = JSON.parse(form.dataset.levels);
+    var goal = val('goal'), lvl = val('experience'), days = val('days_per_week'), min = val('minutes'), where = val('location'), h = val('health_any');
+    var eq = form.querySelector('[name="equipment"]').value.trim();
+    var rows = [];
+    if (goal) { rows.push([d.lGoal, goal.value]); rows.push([d.lFocus, focus[+goal.dataset.i]]); }
+    if (days) rows.push([d.lSchedule, split[days.value] + (min ? ' · ' + min.value : '')]);
+    rows.push([d.lPhases, d.phases]);
+    if (lvl) rows.push([d.lLevel, levels[+lvl.dataset.i]]);
+    if (where) rows.push([d.lWhere, where.value + (where.dataset.i === '2' && eq ? ' (' + eq + ')' : '')]);
+    if (h && h.dataset.i === '1') rows.push([d.lHealth, d.health]);
+    var sd = form.querySelector('[data-stat="days"]'), sm = form.querySelector('[data-stat="min"]');
+    if (sd && days) sd.textContent = days.value + '×';
+    if (sm && min) sm.textContent = min.value.split(' ')[0];
+    sum.innerHTML = '';
+    rows.forEach(function (r) {
+      var div = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd');
+      dt.textContent = r[0]; dd.textContent = r[1]; div.appendChild(dt); div.appendChild(dd); sum.appendChild(div);
+    });
+    form.querySelector('[name="plan_outline"]').value = rows.map(function (r) { return r[0] + ': ' + r[1]; }).join('\n');
+  }
+  show(0);
+})();

@@ -159,16 +159,16 @@ EN = {
     },
     "services": {
         "pt": {
-            "title": "Personal Training",
-            "sub": "Functional Strength",
+            "title": "Functional Strength",
+            "sub": "Personal training · strength",
             "text": "Increase your strength, balance and endurance with functional strength training, built around your goal.",
             "meta": "60 min · 1-on-1",
-            "link": "More about personal training",
+            "link": "More about Functional Strength",
             "alt": "Portrait of Casper Boekee holding Thai pads",
         },
         "mt": {
             "title": "Muay Thai",
-            "sub": "Technique & padwork",
+            "sub": "Personal training · technique & padwork",
             "text": "Learn traditional, authentic Muay Thai and refine your technique. From your first jab to advanced technique.",
             "meta": "60 min · 1-on-1",
             "link": "More about Muay Thai",
@@ -194,7 +194,14 @@ EN = {
     "prices": {
         "eyebrow": "Prices",
         "plan": {"title": "Training plan without PT", "meta": "Personal plan as a PDF · you train on your own", "text": "Prefer to train on your own? Fill in a short questionnaire and I put together a personal training plan for you. Not generated, but checked and adjusted by me.", "cta": "Request a plan"},
-        "biz": {"eyebrow": "For companies", "h": "Corporate training & bootcamps", "text": "Energy and team spirit at work: Muay Thai or functional bootcamps for your team, at your location or in the gym.", "cta": "Ask about the options"},
+        "biz": {"eyebrow": "For companies", "h": "Corporate training & bootcamps", "text": "Muay Thai or functional bootcamps for your team, at your location or outdoors.", "cta": "Request a quote", "excl": "excl. VAT",
+            "packs": [
+                {"tag": "Team outing", "name": "Team-building bootcamp", "amt": "€495", "per": "one-off", "meta": "60 min · up to 12 people · +€35 per extra person (max. 20)",
+                 "plus": ["Muay Thai or functional", "Team challenges with scores", "All equipment included"]},
+                {"tag": "Every week", "name": "Weekly company bootcamp", "amt": "€175", "per": "per session", "meta": "60 min · up to 12 people · minimum 3 months",
+                 "plus": ["A different theme every week", "At your location or outdoors", "Invoiced per quarter"]},
+            ],
+            "note": "Business prices are excl. 21% VAT. Venue hire and travel outside Amsterdam by arrangement."},
         "h": "Clear prices",
         "single": {"qty": "1", "unit": ["PT", "session"], "meta": "60 minutes · 1-on-1 · Muay Thai or Functional Strength"},
         "ten": {
@@ -289,7 +296,7 @@ EN = {
             "email": "Email",
             "phone": "Phone (optional)",
             "interest": "What would you like to train? (all 1-on-1)",
-            "options": ["Functional Strength", "Muay Thai", "Both: Muay Thai & Functional Strength", "Training plan without PT (€35)", "Corporate training", "Performance Scan", "Something else / not sure yet"],
+            "options": ["Functional Strength", "Muay Thai", "Both: Muay Thai & Functional Strength", "Personal training at home", "Training plan without PT (€35)", "Corporate training", "Performance Scan", "Something else / not sure yet"],
             "message": "Your goal",
             "placeholder": "Tell me briefly what you want to achieve",
             "submit": "Free intro",
@@ -543,16 +550,16 @@ NL = {
     },
     "services": {
         "pt": {
-            "title": "Personal Training",
-            "sub": "Functional Strength",
+            "title": "Functional Strength",
+            "sub": "Personal training · kracht",
             "text": "Word sterker en verbeter je balans en uithoudingsvermogen met functionele krachttraining, afgestemd op jouw doel.",
             "meta": "60 min · 1-op-1",
-            "link": "Meer over personal training",
+            "link": "Meer over Functional Strength",
             "alt": "Portret van Casper Boekee met Thai pads",
         },
         "mt": {
             "title": "Muay Thai",
-            "sub": "Techniek & padwork",
+            "sub": "Personal training · techniek & padwork",
             "text": "Leer authentiek, traditioneel Muay Thai en verfijn je techniek. Van je eerste jab tot gevorderde techniek.",
             "meta": "60 min · 1-op-1",
             "link": "Meer over Muay Thai",
@@ -578,7 +585,14 @@ NL = {
     "prices": {
         "eyebrow": "Prijzen",
         "plan": {"title": "Trainingsschema zonder PT", "meta": "Persoonlijk schema als pdf · je traint zelfstandig", "text": "Liever zelf trainen? Vul een korte vragenlijst in en ik stel een persoonlijk trainingsschema voor je op. Niet zomaar gegenereerd, maar door mij nagekeken en aangepast.", "cta": "Vraag een schema aan"},
-        "biz": {"eyebrow": "Voor bedrijven", "h": "Bedrijfstrainingen & bootcamps", "text": "Energie en teamgevoel op het werk: Muay Thai of functionele bootcamps voor je team, op jullie locatie of in de gym.", "cta": "Vraag de mogelijkheden"},
+        "biz": {"eyebrow": "Voor bedrijven", "h": "Bedrijfstrainingen & bootcamps", "text": "Muay Thai of functionele bootcamps voor je team, op jullie locatie of buiten.", "cta": "Vraag een offerte aan", "excl": "excl. btw",
+            "packs": [
+                {"tag": "Teamuitje", "name": "Teambuilding-bootcamp", "amt": "€495", "per": "eenmalig", "meta": "60 min · tot 12 personen · +€35 per extra persoon (max. 20)",
+                 "plus": ["Muay Thai of functional", "Teamchallenges met punten", "Alle materiaal inbegrepen"]},
+                {"tag": "Elke week", "name": "Vaste bedrijfsbootcamp", "amt": "€175", "per": "per les", "meta": "60 min · tot 12 personen · minimaal 3 maanden",
+                 "plus": ["Elke week een ander thema", "Op jullie locatie of buiten", "Facturatie per kwartaal"]},
+            ],
+            "note": "Prijzen voor bedrijven zijn excl. 21% btw. Locatiehuur en reistijd buiten Amsterdam in overleg."},
         "h": "Duidelijke prijzen",
         "single": {"qty": "1", "unit": ["PT-", "sessie"], "meta": "60 minuten · 1-op-1 · Muay Thai of Functional Strength"},
         "ten": {
@@ -673,7 +687,7 @@ NL = {
             "email": "E-mail",
             "phone": "Telefoon (optioneel)",
             "interest": "Wat wil je trainen? (alles 1-op-1)",
-            "options": ["Functional Strength", "Muay Thai", "Allebei: Muay Thai & Functional Strength", "Trainingsschema zonder PT (€35)", "Bedrijfstraining", "Performance Scan", "Iets anders / weet ik nog niet"],
+            "options": ["Functional Strength", "Muay Thai", "Allebei: Muay Thai & Functional Strength", "Personal training aan huis", "Trainingsschema zonder PT (€35)", "Bedrijfstraining", "Performance Scan", "Iets anders / weet ik nog niet"],
             "message": "Je doel",
             "placeholder": "Vertel kort wat je wilt bereiken",
             "submit": "Gratis kennismaking",
@@ -1403,5 +1417,96 @@ NL["plan_page"] = {
     },
     "disclaimer": "Een trainingsschema is geen medisch advies. Heb je klachten of een medische aandoening? Overleg eerst met je huisarts of fysiotherapeut.",
 }
+
+EN["plan_page"]["quiz"] = {
+    "intro": "6 short questions · about 2 minutes. At the end you see the outline of your plan.",
+    "start": "Start the questionnaire", "of": "of", "back": "Back", "next": "Next",
+    "q_goal": "What is your main goal?", "q_level": "How much training experience do you have?",
+    "q_days": "How many days per week can you train?", "q_minutes": "How long per session?",
+    "q_where": "Where do you train?", "eq_ph": "For example: dumbbells up to 12 kg, resistance bands, pull-up bar",
+    "q_health": "Do you have injuries or complaints?", "health_no": "No, nothing", "health_yes": "Yes, I'll explain",
+    "days_unit": "days", "stat_days": "sessions per week", "stat_weeks": "weeks", "stat_min": "minutes per session",
+    "result_eyebrow": "Your plan outline", "result_h": "This is what I'll build for you",
+    "rows": {"goal": "Goal", "focus": "Focus", "schedule": "Schedule", "phases": "Structure", "level": "Level", "where": "Where", "health": "Complaints"},
+    "focus": [
+        "Strength: compound lifts like squat, deadlift and press, with low reps and plenty of rest.",
+        "Muscle: enough sets per muscle group, mostly in the 8–12 rep range.",
+        "Fat loss: strength training to keep your muscle, plus circuits for extra energy use.",
+        "Fitness: intervals and circuits, built up from easy to tough.",
+        "Moving better: mobility, stability and controlled strength, built up gradually.",
+        "Combat sport: explosive strength, core stability and conditioning that fits next to your training.",
+    ],
+    "split": {"2": "2× full body per week", "3": "3× full body per week, each day a different emphasis", "4": "4× per week: 2× upper body, 2× lower body", "5": "5× per week: upper/lower split plus 1 conditioning session"},
+    "phases": "Week 1–2: foundation and technique · Week 3–4: build up · Week 5–6: make it harder",
+    "level_notes": ["With explanation and simple variations for every exercise", "With clear progression each week", "With harder variations and more volume"],
+    "health_note": "I'll take your complaints into account (see your note).",
+    "price": "€35", "price_note": "incl. VAT · one-off",
+    "order_h": "Order your plan",
+    "pay_note": "You don't pay anything yet. Within 1 working day you receive an invoice with an iDEAL payment link. After payment you get your plan within 3 working days.",
+    "submit": "Order my plan · €35",
+    "success": "Done! Within 1 working day you receive the invoice with an iDEAL payment link by email.",
+}
+NL["plan_page"]["quiz"] = {
+    "intro": "6 korte vragen · ongeveer 2 minuten. Aan het eind zie je de opzet van jouw schema.",
+    "start": "Start de vragenlijst", "of": "van", "back": "Vorige", "next": "Volgende",
+    "q_goal": "Wat is je belangrijkste doel?", "q_level": "Hoeveel trainingservaring heb je?",
+    "q_days": "Hoeveel dagen per week kun je trainen?", "q_minutes": "Hoe lang per training?",
+    "q_where": "Waar train je?", "eq_ph": "Bijvoorbeeld: dumbbells tot 12 kg, weerstandsbanden, optrekstang",
+    "q_health": "Heb je blessures of klachten?", "health_no": "Nee, niets", "health_yes": "Ja, ik licht het toe",
+    "days_unit": "dagen", "stat_days": "trainingen per week", "stat_weeks": "weken", "stat_min": "minuten per training",
+    "result_eyebrow": "Jouw schema-opzet", "result_h": "Dit ga ik voor je maken",
+    "rows": {"goal": "Doel", "focus": "Focus", "schedule": "Planning", "phases": "Opbouw", "level": "Niveau", "where": "Waar", "health": "Klachten"},
+    "focus": [
+        "Kracht: basisoefeningen zoals squat, deadlift en press, met lage herhalingen en ruime rust.",
+        "Spieropbouw: genoeg sets per spiergroep, vooral in het bereik van 8–12 herhalingen.",
+        "Vetverlies: krachttraining om je spieren te behouden, plus circuits voor extra energieverbruik.",
+        "Conditie: intervaltraining en circuits, opgebouwd van rustig naar pittig.",
+        "Beter bewegen: mobiliteit, stabiliteit en gecontroleerde kracht, rustig opgebouwd.",
+        "Vechtsport: explosieve kracht, rompstabiliteit en conditie die past naast je trainingen.",
+    ],
+    "split": {"2": "2× full body per week", "3": "3× full body per week, elke dag een andere nadruk", "4": "4× per week: 2× bovenlichaam, 2× onderlichaam", "5": "5× per week: boven/onder-split plus 1 conditietraining"},
+    "phases": "Week 1–2: basis en techniek · Week 3–4: opbouwen · Week 5–6: zwaarder maken",
+    "level_notes": ["Met uitleg en eenvoudige varianten bij elke oefening", "Met duidelijke progressie per week", "Met zwaardere varianten en meer volume"],
+    "health_note": "Ik houd rekening met je klachten (zie je toelichting).",
+    "price": "€35", "price_note": "incl. btw · eenmalig",
+    "order_h": "Bestel je schema",
+    "pay_note": "Je betaalt nu nog niets. Binnen 1 werkdag krijg je een factuur met een iDEAL-betaallink. Na betaling heb je je schema binnen 3 werkdagen.",
+    "submit": "Bestel mijn schema · €35",
+    "success": "Gelukt! Binnen 1 werkdag krijg je de factuur met een iDEAL-betaallink in je mail.",
+}
+
+EN["faq"]["items"]["home_need"] = ("What do I need at home?", "A free space of about 2 by 2 metres is enough. I bring the equipment: resistance bands, light weights and a mat. You only need comfortable clothes and shoes.")
+NL["faq"]["items"]["home_need"] = ("Wat heb ik thuis nodig?", "Een vrije plek van ongeveer 2 bij 2 meter is genoeg. Ik neem het materiaal mee: weerstandsbanden, lichte gewichten en een mat. Jij hebt alleen makkelijke kleding en schoenen nodig.")
+EN["lp"]["personal-training-at-home"] = {
+    "eyebrow": "Personal training · at home", "h1": "Personal training at home", "sub": "For seniors and anyone who prefers not to go to a gym",
+    "lead": "Stay strong, mobile and independent, without travelling to a gym. I come to your home in Amsterdam with everything we need.",
+    "hero_alt": "Casper Boekee coaching a mobility exercise with a stick", "img": "card-pt2",
+    "why_eyebrow": "Why at home", "why_h": "Training that fits your daily life",
+    "why": [["No travel, no crowds", "We train in your own living room, at a time that suits you."], ["Built up calmly", "We start at your level and build up step by step, with attention to safety."], ["I bring the equipment", "Bands, light weights and a mat. You don't need to buy anything."], ["Aimed at daily life", "We work on getting up from a chair, climbing stairs, lifting and balance."]],
+    "who_eyebrow": "Who it's for", "who_h": "This is for you if",
+    "who": ["you're 60+ and want to stay strong and independent", "you'd rather not go to a gym", "you want to start moving again after a period of inactivity", "you want to work on your balance and stability", "you're arranging this for your father or mother: feel free to get in touch"],
+    "note": "I come to your home within Amsterdam; travel is included in the price. Outside Amsterdam by arrangement. I'm a personal trainer, not a doctor or physiotherapist. With a medical condition, check with your GP first.",
+    "steps_h": "How it works",
+    "steps": [["Free intro", "A 30-minute visit at your home: we talk about your goal, your health and what you'd like to be able to do."], ["Screening", "Simple tests of strength, balance and mobility show where we start."], ["Training at home", "1 or 2 times a week, at your pace, with a plan that grows with you."]],
+    "faq": ["home_need", "injury", "how_often", "level", "price"],
+    "meta_title": "Personal Trainer at Home Amsterdam | Seniors | Casper Boekee", "meta_desc": "Personal training at home in Amsterdam, for seniors and anyone who prefers not to go to a gym. Strength, balance and mobility, built up calmly. Free intro.",
+}
+NL["lp"]["personal-training-at-home"] = {
+    "eyebrow": "Personal training · aan huis", "h1": "Personal training aan huis", "sub": "Voor ouderen en iedereen die liever niet naar de sportschool gaat",
+    "lead": "Sterk, soepel en zelfstandig blijven, zonder naar een sportschool te hoeven. Ik kom bij je thuis in Amsterdam, met al het materiaal dat we nodig hebben.",
+    "hero_alt": "Casper Boekee begeleidt een mobiliteitsoefening met een stok", "img": "card-pt2",
+    "why_eyebrow": "Waarom aan huis", "why_h": "Trainen dat past bij je dagelijks leven",
+    "why": [["Geen reistijd, geen drukte", "We trainen gewoon in je eigen woonkamer, op een moment dat jou uitkomt."], ["Rustig opgebouwd", "We beginnen op jouw niveau en bouwen stap voor stap op, met aandacht voor veiligheid."], ["Ik neem het materiaal mee", "Banden, lichte gewichten en een mat. Je hoeft niets te kopen."], ["Gericht op het dagelijks leven", "We werken aan opstaan uit een stoel, traplopen, tillen en balans."]],
+    "who_eyebrow": "Voor wie", "who_h": "Dit is voor jou als",
+    "who": ["je 60+ bent en sterk en zelfstandig wilt blijven", "je liever niet naar een sportschool gaat", "je na een periode van weinig bewegen weer wilt beginnen", "je wilt werken aan je balans en stabiliteit", "je dit regelt voor je vader of moeder: neem gerust contact op"],
+    "note": "Ik kom bij je thuis binnen Amsterdam; reistijd zit in de prijs. Daarbuiten in overleg. Ik ben personal trainer, geen arts of fysiotherapeut. Heb je een medische aandoening? Overleg dan eerst met je huisarts.",
+    "steps_h": "Zo werkt het",
+    "steps": [["Gratis kennismaking", "Een bezoek van 30 minuten bij je thuis: we bespreken je doel, je gezondheid en wat je weer (beter) wilt kunnen."], ["Screening", "Eenvoudige testjes voor kracht, balans en mobiliteit laten zien waar we beginnen."], ["Training aan huis", "1 of 2 keer per week, in jouw tempo, met een plan dat met je meegroeit."]],
+    "faq": ["home_need", "injury", "how_often", "level", "price"],
+    "meta_title": "Personal trainer aan huis Amsterdam | Ouderen | Casper Boekee", "meta_desc": "Personal training aan huis in Amsterdam, voor ouderen en iedereen die liever niet naar de sportschool gaat. Kracht, balans en mobiliteit, rustig opgebouwd. Gratis kennismaking.",
+}
+
+EN["prices"]["home"] = {"title": "Personal training at home", "text": "For seniors and anyone who prefers not to go to a gym. I come to your home in Amsterdam with all the equipment.", "meta": "Same prices · travel within Amsterdam included", "cta": "More about training at home"}
+NL["prices"]["home"] = {"title": "Personal training aan huis", "text": "Voor ouderen en iedereen die liever niet naar de sportschool gaat. Ik kom bij je thuis in Amsterdam, met al het materiaal.", "meta": "Zelfde prijzen · reistijd binnen Amsterdam inbegrepen", "cta": "Meer over training aan huis"}
 
 LANGS = {"en": EN, "nl": NL}
