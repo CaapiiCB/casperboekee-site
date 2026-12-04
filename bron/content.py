@@ -101,7 +101,7 @@ EN = {
     "chips": ["Certified (Fitvak A&B)", "NASM-trained", "100% 1-on-1"],
     "meta": {
         "home": {
-            "title": "Personal Trainer Amsterdam | Muay Thai | Casper Boekee",
+            "title": "Personal Trainer Amsterdam | Muay Thai & Strength | Casper Boekee",
             "desc": "1-on-1 personal training in Amsterdam: Muay Thai, strength & conditioning and functional training. Certified personal trainer in Amsterdam. Book a free 30-minute intro.",
         },
         "personal-training": {
@@ -492,7 +492,7 @@ NL = {
     "chips": ["Gecertificeerd (Fitvak A&B)", "NASM-opgeleid", "100% 1-op-1"],
     "meta": {
         "home": {
-            "title": "Personal Trainer Amsterdam | Muay Thai | Casper Boekee",
+            "title": "Personal Trainer Amsterdam | Muay Thai & Kracht | Casper Boekee",
             "desc": "1-op-1 personal training in Amsterdam: Muay Thai, strength & conditioning en functionele training. Gecertificeerd personal trainer in Amsterdam. Plan een gratis kennismaking van 30 minuten.",
         },
         "personal-training": {
@@ -1293,9 +1293,6 @@ NL["meta"].update({
     "method": {"title": "Werkwijze | Personal Training & Muay Thai | Casper Boekee", "desc": "Wat je kunt verwachten: van gratis kennismaking en assessment tot je trainingsplan, een personal training of Muay Thai-training en vaste hertests."},
     "faq": {"title": "FAQ | Personal Training & Muay Thai Amsterdam | Casper Boekee", "desc": "Antwoorden op veelgestelde vragen over personal training en Muay Thai bij Casper Boekee in Amsterdam: beginnen, prijzen, blessures, locatie en meer."},
 })
-for _L in (EN, NL):
-    for _k, _v in _L["lp"].items():
-        _L["meta"][_k] = {"title": _v["meta_title"], "desc": _v["meta_desc"]}
 
 # ---------------------------------------------------------------------------
 # Algemene voorwaarden, btw en extra FAQ (okt 2026)
@@ -1508,5 +1505,10 @@ NL["lp"]["personal-training-at-home"] = {
 
 EN["prices"]["home"] = {"title": "Personal training at home", "text": "For seniors and anyone who prefers not to go to a gym. I come to your home in Amsterdam with all the equipment.", "meta": "Same prices · travel within Amsterdam included", "cta": "More about training at home"}
 NL["prices"]["home"] = {"title": "Personal training aan huis", "text": "Voor ouderen en iedereen die liever niet naar de sportschool gaat. Ik kom bij je thuis in Amsterdam, met al het materiaal.", "meta": "Zelfde prijzen · reistijd binnen Amsterdam inbegrepen", "cta": "Meer over training aan huis"}
+
+# Meta (titel/omschrijving) van alle landingspagina's; staat onderaan zodat later toegevoegde pagina's ook meedoen.
+for _L in (EN, NL):
+    for _k, _v in _L["lp"].items():
+        _L["meta"][_k] = {"title": _v["meta_title"], "desc": _v["meta_desc"]}
 
 LANGS = {"en": EN, "nl": NL}

@@ -117,6 +117,10 @@ def jsonld(lang, page, t):
         biz["address"]["streetAddress"] = SITE["street"]
     if SITE["postcode"]:
         biz["address"]["postalCode"] = SITE["postcode"]
+    if SITE["google_rating"] and SITE["google_count"]:
+        # Echte Google-reviews (bron/reviews.json), die ook zichtbaar op de site staan.
+        biz["aggregateRating"] = {"@type": "AggregateRating", "ratingValue": str(SITE["google_rating"]),
+                                  "reviewCount": int(SITE["google_count"]), "bestRating": "5"}
     graph = [biz]
     faq_keys = {
         "home": ["coaching", "beginners", "where", "book", "pay"],
