@@ -118,3 +118,27 @@
     });
   }
 })();
+
+/* Fotocarrousel: schuift elke 3 seconden één foto door, stopt als je zelf swipet of eroverheen gaat. */
+(function () {
+  var car = document.querySelector('.car[data-auto]');
+  if (!car || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var paused = false, timer;
+  function step() {
+    if (paused || document.hidden) return;
+    var items = car.querySelectorAll('.car__item');
+    var x = car.scrollLeft, next = null;
+    for (var i = 0; i < items.length; i++) {
+      var left = items[i].offsetLeft - car.querySelector('.car__track').offsetLeft;
+      if (left > x + 4) { next = left; break; }
+    }
+    if (next === null || x + car.clientWidth >= car.scrollWidth - 4) next = 0;
+    car.scrollTo({ left: next, behavior: 'smooth' });
+  }
+  function start() { clearInterval(timer); timer = setInterval(step, 3000); }
+  car.addEventListener('mouseenter', function () { paused = true; });
+  car.addEventListener('mouseleave', function () { paused = false; });
+  car.addEventListener('touchstart', function () { paused = true; clearTimeout(car._t); }, { passive: true });
+  car.addEventListener('touchend', function () { car._t = setTimeout(function () { paused = false; }, 4000); }, { passive: true });
+  start();
+})();

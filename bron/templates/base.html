@@ -52,7 +52,9 @@
     <nav class="nav" id="nav" aria-label="{{ t.menu }}">
       <a href="{{ href('personal-training') }}"{{ ' aria-current="page"'|safe if page == 'personal-training' }}>{{ t.nav['personal-training'] }}</a>
       <a href="{{ href('muay-thai') }}"{{ ' aria-current="page"'|safe if page == 'muay-thai' }}>{{ t.nav['muay-thai'] }}</a>
+      {%- if site.show_scan %}
       <a href="{{ href('performance-scan') }}"{{ ' aria-current="page"'|safe if page == 'performance-scan' }}>{{ t.nav['performance-scan'] }}</a>
+      {%- endif %}
       <a href="{{ href('home', 'prices') }}">{{ t.nav['prices'] }}</a>
       <a class="nav__about" href="{{ href('about') }}"{{ ' aria-current="page"'|safe if page == 'about' }}>{{ t.nav['about'] }}</a>
       <a class="nav__contact" href="{{ href('contact') }}"{{ ' aria-current="page"'|safe if page == 'contact' }}>{{ t.nav['contact'] }}</a>
@@ -85,12 +87,14 @@
         <span class="logo__mark" aria-hidden="true"><span class="logo__c">C</span><span class="logo__b">B</span></span>
         <span class="logo__text" aria-hidden="true">{{ t.logo_sub[0] }}<br>{{ t.logo_sub[1] }}</span>
       </a>
-      <p>{{ site.name }}<br>{{ site.gym }}, {{ site.street }}, {{ site.postcode }} {{ site.city }}</p>
+      <p>{{ site.name }}<br>{% if site.gym %}{{ site.gym }}, {% endif %}{% if site.street %}{{ site.street }}, {{ site.postcode }} {% endif %}{{ site.city }}</p>
     </div>
     <nav class="site-footer__nav" aria-label="Footer">
       <a href="{{ href('personal-training') }}">{{ t.nav['personal-training'] }}</a>
       <a href="{{ href('muay-thai') }}">{{ t.nav['muay-thai'] }}</a>
+      {%- if site.show_scan %}
       <a href="{{ href('performance-scan') }}">{{ t.nav['performance-scan'] }}</a>
+      {%- endif %}
       <a href="{{ href('home', 'prices') }}">{{ t.nav['prices'] }}</a>
       <a href="{{ href('about') }}">{{ t.nav['about'] }}</a>
       <a href="{{ href('method') }}">{{ t.nav['method'] }}</a>

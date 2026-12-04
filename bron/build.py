@@ -49,6 +49,11 @@ REDIRECTS = {
 
 env = Environment(loader=FileSystemLoader(HERE / "templates"), undefined=StrictUndefined, autoescape=True,
                   trim_blocks=False, lstrip_blocks=False)
+# Performance Scan verborgen: pagina niet bouwen, oude adressen doorsturen naar Personal Training.
+if not SITE["show_scan"]:
+    PAGES.pop("performance-scan")
+    REDIRECTS["performance-scan"] = ("personal-training", "")
+    REDIRECTS["service-page/performance-scan"] = ("personal-training", "")
 IMAGES = json.loads((HERE / "static/img/meta.json").read_text())
 # Bestandsnamen met naam en vak erin, zodat Google Afbeeldingen ze aan "Casper Boekee" koppelt.
 IMG_PREFIX = "casper-boekee-personal-trainer-"
@@ -95,7 +100,6 @@ def jsonld(lang, page, t):
         "priceRange": "€€",
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": SITE["street"],
             "addressLocality": SITE["city"],
             "addressCountry": "NL",
         },
@@ -105,16 +109,18 @@ def jsonld(lang, page, t):
                     "knowsAbout": ["Muay Thai", "Personal training", "Strength and conditioning", "Functional training"],
                     "worksFor": {"@id": SITE["base_url"] + "#business"},
                     "sameAs": [SITE["instagram"]]},
-        "sameAs": [SITE["instagram"]],
+        "sameAs": [SITE["instagram"], SITE["maps"]],
     }
+    if SITE["street"]:
+        biz["address"]["streetAddress"] = SITE["street"]
     if SITE["postcode"]:
         biz["address"]["postalCode"] = SITE["postcode"]
     graph = [biz]
     faq_keys = {
-        "home": ["results", "one", "coaching", "mt", "mt_expect", "beginners", "where", "book", "pay"],
+        "home": ["coaching", "beginners", "where", "book", "pay"],
         "personal-training": t["pt"]["faq"],
         "muay-thai": t["mt"]["faq"],
-        "faq": [k for _, ks in t["faq_page"]["groups"] for k in ks],
+        "faq": [k for _, ks in t["faq_page"]["groups"] for k in ks if SITE["show_scan"] or k != "scan_what"],
         **{k: v["faq"] for k, v in t["lp"].items()},
     }.get(page)
     if faq_keys:

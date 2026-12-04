@@ -6,7 +6,7 @@
 
 <section class="section about">
   <div class="wrap about__grid">
-    <div class="about__media">{{ m.img('about', t.about.alt, '(min-width: 900px) 40vw, 100vw') }}</div>
+    <div class="about__media about__media--duo"><div class="duo__main">{{ m.img('n-smile', t.gallery_alts['n-smile'], '(min-width: 900px) 26vw, 62vw') }}</div><div class="duo__second">{{ m.img('about', t.about.alt, '(min-width: 900px) 18vw, 44vw') }}</div></div>
     <div class="about__body">
       <h2 class="h-xl">{{ d.story_h }}</h2>
       {%- for p in d.story %}

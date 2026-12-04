@@ -461,3 +461,53 @@ h3 .badge { margin-left: .5rem; position: relative; top: -.15em; }
   .site-footer__nav:not(.site-footer__more), .site-footer__contact { grid-template-columns: 1fr 1fr; column-gap: 1.5rem; }
   .site-footer__legal { margin-top: 1.5rem; padding-block: 1rem 1.5rem; }
 }
+
+/* Hero met fotocollage (dec 2026) */
+.hero--mosaic .hero__mosaic { display: grid; grid-template-columns: 1.2fr 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 4px; height: clamp(19rem, 88vw, 30rem); padding-top: var(--header-h); }
+.hm { overflow: hidden; background: var(--surface); }
+.hm img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.hm--a { grid-row: 1 / span 2; }
+.hm--a img { object-position: 50% 25%; }
+.hero--mosaic .hero__body { margin-top: 0; padding-top: 1.75rem; }
+.rating { display: inline-flex; align-items: center; gap: .5rem; margin-top: 1rem; color: var(--fg); font: 600 .95rem/1.2 var(--f-label); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; }
+.rating .stars, .review__stars { color: var(--accent); letter-spacing: .1em; }
+.review__stars { margin: 0 0 .6rem; font-size: 1rem; }
+.reviews__more { margin-top: 1.5rem; }
+@media (min-width: 900px) {
+  .hero--mosaic { display: flex; align-items: center; min-height: clamp(40rem, 52vw, 50rem); }
+  .hero--mosaic .hero__mosaic { position: absolute; top: calc(var(--header-h) + 1rem); bottom: 2rem; left: 50%; right: var(--gutter); height: auto; padding-top: 0; gap: 6px; }
+  .hero--mosaic .hero__body { padding-block: calc(var(--header-h) + 2rem) 3rem; }
+  .hero--mosaic .hero__body > * { max-width: 44%; }
+  .hero--mosaic .lockup__a { font-size: clamp(4.2rem, 6.9vw, 7rem); }
+  .hero--mosaic .lockup__b { font-size: clamp(1.8rem, 2.9vw, 3rem); }
+  .hero--mosaic .lockup__c { font-size: clamp(3.2rem, 5.2vw, 5.4rem); }
+}
+.hm--c img { object-position: 30% 50%; }
+
+/* App-sectie (dec 2026) */
+.app__grid { display: grid; gap: clamp(2rem, 5vw, 4rem); }
+.app__list { display: grid; gap: 1.25rem; margin-top: 1.75rem; }
+.app__list li { padding-left: 1rem; border-left: 2px solid var(--accent); }
+.app__list p { margin-top: .35rem; color: var(--soft); }
+.app__note { margin-top: 1.5rem; font-size: .9rem; color: var(--soft); }
+.app__shots { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-content: start; }
+.phone { margin: 0; }
+.phone__screen { border: 6px solid #1c1c1c; border-radius: 1.6rem; overflow: hidden; background: #0b0b0b; box-shadow: 0 20px 50px rgba(0,0,0,.5); }
+.phone__screen img { display: block; width: 100%; height: auto; }
+.phone figcaption { margin-top: .75rem; text-align: center; font: 600 .85rem/1.2 var(--f-label); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.app__credit { grid-column: 1 / -1; font-size: .72rem; color: var(--soft); opacity: .7; }
+@media (min-width: 900px) { .app__grid { grid-template-columns: 1.1fr 1fr; align-items: center; } .app__shots { gap: 1.5rem; } .phone:nth-child(2) { margin-top: 3rem; } }
+
+/* Automatische fotocarrousel onder de kop (dec 2026) */
+.car { margin: 0 calc(var(--gutter) * -1) clamp(2rem, 5vw, 3rem); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.car::-webkit-scrollbar { display: none; }
+.car__track { display: flex; gap: .6rem; width: max-content; padding-inline: var(--gutter); }
+.car__item { flex: none; height: clamp(16rem, 62vw, 26rem); scroll-snap-align: start; overflow: hidden; background: var(--surface); }
+.car__item img { display: block; height: 100%; width: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+@media (min-width: 900px) { .car { margin-inline: 0; } .car__track { padding-inline: 0; } }
+
+/* Over mij: gymfoto groot, padsfoto als tweede (dec 2026) */
+.about__media--duo { display: grid; grid-template-columns: 1.3fr 1fr; gap: .75rem; align-items: start; }
+.about__media--duo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.duo__main { aspect-ratio: 4 / 5; overflow: hidden; }
+.duo__second { aspect-ratio: 4 / 5; overflow: hidden; margin-top: 30%; }

@@ -76,7 +76,9 @@
       </article>
     </div>
     <div class="price-notes">
+      {%- if site.show_scan %}
       <p><a href="{{ href('performance-scan') }}">{{ t.scan_soon.prices if site.scan_soon else t.prices.scan }}</a></p>
+      {%- endif %}
       <p>{{ t.prices.vat }} {{ t.prices.pay }}</p>
       <p>{{ t.prices.valid }} <a href="{{ href('terms') }}">{{ t.prices.terms_link }}</a></p>
     </div>
@@ -129,7 +131,7 @@
   <div class="field">
     <label for="f-interest">{{ t.contact.form.interest }}</label>
     <select id="f-interest" name="interest">
-      {%- for o in t.contact.form.options %}
+      {%- for o in t.contact.form.options if site.show_scan or o != 'Performance Scan' %}
       <option{{ ' selected' if loop.index0 == interest_default }}>{{ t.scan_soon.option if (site.scan_soon and o == 'Performance Scan') else o }}</option>
       {%- endfor %}
     </select>
@@ -149,7 +151,7 @@
 <dl class="details">
   <div><dt>{{ t.contact.labels.whatsapp }}</dt><dd><a href="{{ wa_href }}" data-goatcounter-click="whatsapp" target="_blank" rel="noopener">{{ site.phone_display }}</a></dd></div>
   <div><dt>{{ t.contact.labels.email }}</dt><dd><a href="mailto:{{ site.email }}" data-goatcounter-click="email">{{ site.email }}</a></dd></div>
-  <div><dt>{{ t.contact.labels.location }}</dt><dd>{{ site.gym }}<br>{{ site.street }}, {{ site.postcode }} {{ site.city }}<br><a href="{{ site.maps }}" target="_blank" rel="noopener">{{ t.contact.labels.route }}</a></dd></div>
+  <div><dt>{{ t.contact.labels.location }}</dt><dd>{% if site.gym %}{{ site.gym }}<br>{% endif %}{% if site.street %}{{ site.street }}, {{ site.postcode }} {% endif %}{{ site.city }}<br><a href="{{ site.maps }}" target="_blank" rel="noopener">{{ t.contact.labels.route }}</a></dd></div>
   <div><dt>{{ t.contact.labels.instagram }}</dt><dd><a href="{{ site.instagram }}" target="_blank" rel="noopener">@casperboekee</a></dd></div>
 </dl>
 {%- endmacro %}
@@ -227,4 +229,31 @@
     {%- endfor %}
   </ul>
 </div>
+{%- endmacro %}
+
+{% macro app_section() -%}
+<section class="section app" id="app">
+  <div class="wrap app__grid">
+    <div class="app__body">
+      <p class="eyebrow">{{ t.app.eyebrow }}</p>
+      <h2 class="h-xl">{{ t.app.h }}</h2>
+      <p class="lead">{{ t.app.p }}</p>
+      <ul class="app__list">
+        {%- for title, text in t.app['items'] %}
+        <li><h3 class="h-md">{{ title }}</h3><p>{{ text }}</p></li>
+        {%- endfor %}
+      </ul>
+      <p class="app__note">{{ t.app.note }}</p>
+    </div>
+    <div class="app__shots">
+      {%- for name, alt, cap in t.app.shots %}
+      <figure class="phone">
+        <div class="phone__screen">{{ img(name, alt, '(min-width: 900px) 16rem, 45vw') }}</div>
+        <figcaption>{{ cap }}</figcaption>
+      </figure>
+      {%- endfor %}
+      <p class="app__credit">{{ t.app.credit }}</p>
+    </div>
+  </div>
+</section>
 {%- endmacro %}

@@ -21,6 +21,9 @@
       <a class="btn btn--ghost" href="{{ wa_href }}" data-goatcounter-click="whatsapp" target="_blank" rel="noopener">{{ m.icon('chat') }}<span>{{ t.cta_wa }}</span></a>
     </div>
     <p class="cta-note">{{ t.cta_note }}</p>
+    {%- if site.reviews %}
+    <a class="rating" href="#reviews"><span class="stars" aria-hidden="true">★★★★★</span> {{ site.google_rating }} · {{ site.google_count }} {{ t.home.reviews_line }}</a>
+    {%- endif %}
     <ul class="chips">
       {%- for c in t.chips %}
       <li>{{ c }}</li>
@@ -32,6 +35,13 @@
 <section class="section services" id="training">
   <div class="wrap">
     {{ m.head(t.home.services_eyebrow, t.home.services_h) }}
+    <div class="car" data-auto>
+      <ul class="car__track">
+        {%- for n in ['n-carry', 'g-elbowside', 'n-ohpress', 'g-gloveclose', 'n-lunge', 'g-clinch', 'n-cable', 'g-elbowcorner', 'n-lungecue', 'n-spotwide', 'g-intense', 'n-observe', 'n-cablesmile', 'n-cue', 'n-reps', 'n-overhead', 'n-back'] %}
+        <li class="car__item">{{ m.img(n, t.gallery_alts[n], '(min-width: 900px) 24rem, 70vw') }}</li>
+        {%- endfor %}
+      </ul>
+    </div>
     <div class="svc-grid">
       <a class="svc" href="{{ href('personal-training') }}">
         <div class="svc__media">{{ m.img('card-pt', t.services.pt.alt, '(min-width: 900px) 50vw, 100vw') }}</div>
@@ -54,6 +64,7 @@
         </div>
       </a>
     </div>
+    {%- if site.show_scan %}
     <a class="scan-strip" href="{{ href('performance-scan') }}">
       <div>
         <h3 class="h-lg">{{ t.services.scan.title }}{% if site.scan_soon %} <span class="badge">{{ t.soon }}</span>{% endif %}</h3>
@@ -64,15 +75,24 @@
         <span class="link">{{ t.services.scan.link }}{{ m.icon('arrow') }}</span>
       </div>
     </a>
+    {%- endif %}
   </div>
 </section>
 
-<section class="section gallery" id="strength">
+
+{% if site.reviews %}
+<section class="section reviews" id="reviews">
   <div class="wrap">
-    {{ m.head(t.home.strength_eyebrow, t.home.strength_h) }}
+    {{ m.head(t.home.reviews_eyebrow, t.home.reviews_h) }}
+    <ul class="reviews__grid">
+      {%- for r in site.reviews %}
+      <li class="review"><p class="review__stars" aria-label="5/5">★★★★★</p><blockquote><p>{{ r.text[t.lang] if r.text is mapping else r.text }}</p></blockquote><p class="review__name">{{ r.name }}</p></li>
+      {%- endfor %}
+    </ul>
+    <p class="reviews__more"><a class="link" href="{{ site.maps }}" target="_blank" rel="noopener">{{ site.google_rating }} ★ · {{ site.google_count }} {{ t.home.reviews_line }} · {{ t.home.reviews_all }}{{ m.icon('arrow') }}</a></p>
   </div>
-  {{ m.portrait_gallery(['n-carry', 'n-ohpress', 'n-lunge', 'n-cable', 'n-lungecue', 'n-spotwide', 'n-observe', 'n-cablesmile', 'n-cue', 'n-reps', 'n-guard', 'n-back'], 4) }}
 </section>
+{% endif %}
 
 <section class="band">
   <div class="band__media">{{ m.img('band', t.home.band_alt, '100vw') }}</div>
@@ -90,11 +110,13 @@
   </div>
 </section>
 
+{{ m.app_section() }}
+
 {{ m.prices() }}
 
 <section class="section about" id="about">
   <div class="wrap about__grid">
-    <div class="about__media">{{ m.img('about', t.about.alt, '(min-width: 900px) 40vw, 100vw') }}</div>
+    <div class="about__media about__media--duo"><div class="duo__main">{{ m.img('n-smile', t.gallery_alts['n-smile'], '(min-width: 900px) 26vw, 62vw') }}</div><div class="duo__second">{{ m.img('about', t.about.alt, '(min-width: 900px) 18vw, 44vw') }}</div></div>
     <div class="about__body">
       <p class="eyebrow">{{ t.about.eyebrow }}</p>
       <h2 class="h-xl">{{ t.about.h }}</h2>
@@ -127,20 +149,8 @@
   {{ m.credit() }}
 </section>
 
-{% if site.reviews %}
-<section class="section reviews" id="reviews">
-  <div class="wrap">
-    {{ m.head(t.home.reviews_eyebrow, t.home.reviews_h) }}
-    <ul class="reviews__grid">
-      {%- for r in site.reviews %}
-      <li class="review"><blockquote><p>{{ r.text[t.lang] if r.text is mapping else r.text }}</p></blockquote><p class="review__name">{{ r.name }}</p></li>
-      {%- endfor %}
-    </ul>
-  </div>
-</section>
-{% endif %}
 
-{{ m.faq(['results', 'one', 'coaching', 'mt', 'mt_expect', 'beginners', 'where', 'book', 'pay']) }}
+{{ m.faq(['coaching', 'beginners', 'where', 'book', 'pay']) }}
 
 {{ m.contact_section() }}
 {% endblock %}
