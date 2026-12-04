@@ -15,8 +15,9 @@ SITE = {
     # Locatie: alleen de stad tonen (geen gymnaam). Oud: "Patrick's Gym", Marius Bauerstraat 28, 1062 AR.
     "gym": "",
     # Credit voor Mory (trainingsmaatje op de foto's). Leeg = geen vermelding.
-    "credit_name": "Mory",
-    "credit_url": "",
+    "credit_name": "Morry",
+    "credit_url": "https://open.spotify.com/artist/1CXa8YMTen75u0n1rvtk0u",
+    "credit_instagram": "https://www.instagram.com/morryofficial/",
     "photo_name": "Elisabeth Melchior",
     "photo_url": "https://www.elisabethmelchior.com/",
     "street": "",
