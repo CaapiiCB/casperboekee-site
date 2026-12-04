@@ -28,6 +28,9 @@ Website van Casper Boekee Personal Training (personal trainer in Amsterdam; Muay
 - Performance Scan staat verborgen (`show_scan: False`); alle teksten blijven in content.py.
 - Op de site staat geen gymnaam meer, alleen "Amsterdam". NASM alleen als "NASM" tot Casper geslaagd is.
 - `credit_url` in `SITE`: Spotify-link van Mory (trainingsmaatje op de foto's, producer/DJ). Leeg = geen vermelding onder de foto's.
+- Bedrijven (`prices.biz.packs`): teambuilding-bootcamp €495 excl. btw tot 12 p. (+€35 p.p., max 20), vaste bedrijfsbootcamp €175 per les excl. btw (min. 3 maanden).
+- PT aan huis: landingspagina `/personal-training-at-home/` (in `lp`), zelfde prijzen, reistijd binnen Amsterdam inbegrepen; blok bij de prijzen.
+- Trainingsschema €35 (`/training-plan/`): visuele vragenlijst (6 stappen, JS in site.js), betaling via Moneybird-factuur.
 - Niet aankomen: `CNAME` (www.casperboekee.com), DNS (staat bij Wix; MX-records zijn Google Workspace-mail).
 
 ## Gerelateerd
