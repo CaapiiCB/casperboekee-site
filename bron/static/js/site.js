@@ -142,3 +142,16 @@
   car.addEventListener('touchend', function () { car._t = setTimeout(function () { paused = false; }, 4000); }, { passive: true });
   start();
 })();
+
+/* Reviews: meer/minder tonen */
+(function () {
+  var btn = document.querySelector('.reviews__toggle');
+  if (!btn) return;
+  var sec = btn.closest('.reviews');
+  btn.addEventListener('click', function () {
+    var open = !sec.classList.contains('is-open');
+    sec.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? btn.dataset.less : btn.dataset.more;
+  });
+})();

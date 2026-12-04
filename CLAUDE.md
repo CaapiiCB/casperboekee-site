@@ -24,7 +24,9 @@ Website van Casper Boekee Personal Training (personal trainer in Amsterdam; Muay
 - Casper is PT, geen arts: geen medische claims of diagnoses; de scan is screening, geen medisch onderzoek. Disclaimer-pagina bestaat (`/disclaimer/`).
 - Huisstijl: zwart + oranje.
 - Contactformulier: Web3Forms (`form_key` in `SITE`). Statistieken: GoatCounter (`casperboekee`), cookieloos.
-- Reviews komen later via Google Bedrijfsprofiel (lijst `reviews` in `SITE`, sectie verschijnt vanzelf als die gevuld is).
+- Reviews: staan in `bron/reviews.json` (score, aantal, reviews). `bron/update_reviews.py` werkt dit dagelijks bij via GitHub Actions (`.github/workflows/reviews.yml`, geheim `GOOGLE_PLACES_KEY`). Op de homepage 3 zichtbaar, rest via knop.
+- Performance Scan staat verborgen (`show_scan: False`); alle teksten blijven in content.py.
+- Op de site staat geen gymnaam meer, alleen "Amsterdam". NASM alleen als "NASM" tot Casper geslaagd is.
 - `credit_url` in `SITE`: Spotify-link van Mory (trainingsmaatje op de foto's, producer/DJ). Leeg = geen vermelding onder de foto's.
 - Niet aankomen: `CNAME` (www.casperboekee.com), DNS (staat bij Wix; MX-records zijn Google Workspace-mail).
 

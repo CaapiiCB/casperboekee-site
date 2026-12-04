@@ -25,8 +25,8 @@ SITE = {
     "kvk": "89761286",
     # Google Bedrijfsprofiel "Casper Boekee Personal Training" (Maps + reviews)
     "maps": "https://www.google.com/maps?cid=5846212850580504025",
-    "google_rating": "5.0",
-    "google_count": 11,
+    "google_rating": "",
+    "google_count": 0,
     "year": "2026",
     # Contactformulier (Web3Forms). Leeg = formulier staat in testmodus en verstuurt niets.
     "form_key": "a7fcf73f-2766-4a95-b37b-6831a1db2fb0",
@@ -56,17 +56,20 @@ SITE = {
     # GoatCounter (cookievrije bezoekersteller): alleen de accountnaam, bv. "casperboekee". Leeg = uit.
     "goatcounter": "casperboekee",
     # Reviews en clips: leeg = blok wordt niet getoond.
-    # Echte Google-reviews (letterlijk overgenomen, dec 2026). Score en aantal staan bij google_rating/google_count.
-    "reviews": [
-        {"name": "Kaylin C.", "text": "Casper heeft me echt enorm geholpen met Muay Thai. Wat hij in Thailand heeft geleerd, kan hij goed uitleggen. Ik doe ook functional strength bij hem en daar pusht hij me tot het uiterste. Je leert veel van hem."},
-        {"name": "Ron B.", "text": "I have trained with Casper for a few years now. Overall a great experience in strength and Muay Thai training. Helpful tips on posture, balance and functional strength training, all super important when aging and getting fit"},
-        {"name": "Sydney", "text": "Casper is een technisch goede trainer. Hij let op details en kan verbeteringen goed overbrengen. Hij voelt goed aan hoe de training verloopt en luistert naar je. Al met al toptrainer!"},
-        {"name": "Andrea C.", "text": "Heel leuk om met Casper als PT voor thai boxing aan de slag te gaan. Heel mooi hoe hij een comfortabele en vertrouwde setting creëert om vanuit daaruit te doceren. Duidelijk een passie voor de sport, en kent daarbij ook de achtergronden en verschillen tussen verschillende benaderingen in de sport. Ik doe deze training samen met m'n kinderen, die dit helemaal geweldig vinden. Aanrader!"},
-        {"name": "Ivan B.", "text": "Casper zorgt voor een kalme neutrale setting. Hij neemt de tijd om na te denken met je en zorgt voor duidelijk advies. Zeker aan te raden als je hulp zoekt met trainen!!!"},
-        {"name": "Peet", "text": "Casper geeft een goede professionele training, is duidelijk en stelt je zeer op je gemak, ik heb heel veel gehad aan zijn personal training"},
-    ],
+    # Google-reviews: staan in reviews.json (wordt dagelijks automatisch bijgewerkt door update_reviews.py).
+    "reviews": [],
     "clips": [{"src": "assets/video/padwork.mp4", "poster": "assets/img/casper-boekee-personal-trainer-padwork-poster.jpg", "w": 720, "h": 1280}],
 }
+
+# Reviews uit reviews.json laden (score, aantal en de reviews zelf).
+import json as _json, pathlib as _pl
+try:
+    _rv = _json.loads((_pl.Path(__file__).parent / "reviews.json").read_text())
+    SITE["reviews"] = _rv.get("reviews", [])
+    SITE["google_rating"] = _rv.get("rating", "")
+    SITE["google_count"] = _rv.get("count", 0)
+except FileNotFoundError:
+    pass
 
 # Zin over de bezoekersteller in de privacyverklaring (alleen als GoatCounter aanstaat).
 _GC_EN = " To see how the website is used, I count visits with GoatCounter. It uses no cookies and stores no personal data or full IP addresses, so you can't be identified." if SITE["goatcounter"] else ""
@@ -146,6 +149,8 @@ EN = {
         "reviews_h": "What clients say",
         "reviews_line": "Google reviews",
         "reviews_all": "Read all reviews on Google",
+        "reviews_more": "Show more reviews",
+        "reviews_less": "Show fewer reviews",
         "reviews_note": "Reviews shown in their original language.",
         "mosaic_alt": "Personal training and Muay Thai with Casper Boekee",
     },
@@ -219,7 +224,7 @@ EN = {
             ("3D anatomy, built on your screening", "Not just a model of the body: the anatomy is linked to your own screening. On the iPad you see which muscle groups we need to strengthen and which we need to stretch, specifically for you."),
             ("Plan & re-tests", "Your plan as a PDF, goals we tick off together and re-tests along the way."),
         ],
-        "shots": [("app-opt", "The five OPT phases in the app", "OPT phases"), ("app-anatomy", "3D anatomy in the app", "3D anatomy")],
+        "shots": [("app-opt", "The five OPT phases in the app", "OPT phases"), ("app-anatomy", "3D anatomy in the app: overactive muscles in orange, underactive muscles in blue", "Orange = stretch · Blue = strengthen")],
         "note": "Single sessions are personal coaching without the app system.",
         "credit": "3D anatomy: BodyParts3D © DBCLS (CC BY 4.0), Z-Anatomy (CC BY-SA 4.0).",
     },
@@ -521,6 +526,8 @@ NL = {
         "reviews_h": "Wat klanten zeggen",
         "reviews_line": "Google-reviews",
         "reviews_all": "Lees alle reviews op Google",
+        "reviews_more": "Meer reviews tonen",
+        "reviews_less": "Minder reviews tonen",
         "reviews_note": "Reviews in de taal waarin ze geschreven zijn.",
         "mosaic_alt": "Personal training en Muay Thai met Casper Boekee",
     },
@@ -594,7 +601,7 @@ NL = {
             ("3D-anatomie, op basis van jouw screening", "Niet zomaar een skelet of spiermodel: de anatomie is gekoppeld aan jouw eigen screening. Op de iPad zie je welke spiergroepen we bij jou moeten versterken en welke we moeten rekken."),
             ("Plan & hertests", "Je plan als pdf, doelen die we samen afvinken en hertests onderweg."),
         ],
-        "shots": [("app-opt", "De vijf OPT-fases in de app", "OPT-fases"), ("app-anatomy", "3D-anatomie in de app", "3D-anatomie")],
+        "shots": [("app-opt", "De vijf OPT-fases in de app", "OPT-fases"), ("app-anatomy", "3D-anatomie in de app: overactieve spieren in oranje, onderactieve spieren in blauw", "Oranje = rekken · Blauw = versterken")],
         "note": "Losse sessies zijn persoonlijke coaching zonder het app-systeem.",
         "credit": "3D-anatomie: BodyParts3D © DBCLS (CC BY 4.0), Z-Anatomy (CC BY-SA 4.0).",
     },

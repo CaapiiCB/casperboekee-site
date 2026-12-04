@@ -511,3 +511,10 @@ h3 .badge { margin-left: .5rem; position: relative; top: -.15em; }
 .about__media--duo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .duo__main { aspect-ratio: 4 / 5; overflow: hidden; }
 .duo__second { aspect-ratio: 4 / 5; overflow: hidden; margin-top: 30%; }
+
+/* Reviews: 3 zichtbaar, rest via knop (dec 2026) */
+.reviews__score { margin: -.5rem 0 1.5rem; font: 600 1rem/1.2 var(--f-label); letter-spacing: .08em; text-transform: uppercase; color: var(--soft); }
+.reviews__score b { color: var(--fg); }
+.reviews__score .stars { color: var(--accent); }
+.reviews:not(.is-open) .review--extra { display: none; }
+.reviews__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 1.5rem; }
