@@ -268,6 +268,10 @@ a:hover > .link .ico, a:hover .link .ico { transform: translateX(4px); }
   .gallery__grid--port .g { height: auto; width: 100%; }
 }
 .gallery__grid--port .g { aspect-ratio: 4 / 5; height: min(90vw, 26rem); }
+@media (max-width: 899px) {
+  .gallery__grid--four { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; width: auto; }
+  .gallery__grid--four .g { height: auto; width: 100%; }
+}
 
 /* Reviews */
 .reviews__grid { display: grid; gap: 1.25rem; }
