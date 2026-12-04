@@ -218,3 +218,13 @@
 <p class="wrap gallery__credit">{{ t.home.credit[0] }}<strong>{{ site.credit_name }}</strong>{{ t.home.credit[1] }} <a href="{{ site.credit_url }}" target="_blank" rel="noopener">{{ t.home.credit[2] }} &rarr;</a></p>
 {%- endif %}
 {%- endmacro %}
+
+{% macro portrait_gallery(names) -%}
+<div class="gallery__scroller">
+  <ul class="gallery__grid gallery__grid--three gallery__grid--port">
+    {%- for n in names %}
+    <li class="g">{{ img(n, t.gallery_alts[n], '(min-width: 900px) 33vw, 72vw') }}</li>
+    {%- endfor %}
+  </ul>
+</div>
+{%- endmacro %}

@@ -264,7 +264,9 @@ a:hover > .link .ico, a:hover .link .ico { transform: translateX(4px); }
   .g { height: auto; }
   .g--tall { grid-column: 3; grid-row: 1 / span 2; aspect-ratio: auto; }
   .gallery__grid--three { grid-template-columns: repeat(3, 1fr); }
+  .gallery__grid--port .g { height: auto; width: 100%; }
 }
+.gallery__grid--port .g { aspect-ratio: 4 / 5; height: min(90vw, 26rem); }
 
 /* Reviews */
 .reviews__grid { display: grid; gap: 1.25rem; }
