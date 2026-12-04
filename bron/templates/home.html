@@ -35,6 +35,8 @@
 <section class="section services" id="training">
   <div class="wrap">
     {{ m.head(t.home.services_eyebrow, t.home.services_h) }}
+    <div class="car-wrap">
+    <button type="button" class="car__pause" aria-pressed="false" aria-label="{{ t.car_pause }}" data-play="{{ t.car_play }}" data-pause="{{ t.car_pause }}"><span aria-hidden="true">❚❚</span></button>
     <div class="car" data-auto>
       <ul class="car__track">
         {%- for n in ['n-carry', 'g-elbowside', 'n-ohpress', 'g-gloveclose', 'n-lunge', 'g-clinch', 'n-cable', 'g-elbowcorner', 'n-lungecue', 'n-spotwide', 'g-intense', 'n-observe', 'n-cablesmile', 'n-cue', 'n-reps', 'n-overhead', 'n-back'] %}
@@ -42,9 +44,10 @@
         {%- endfor %}
       </ul>
     </div>
+    </div>
     <div class="svc-grid">
       <a class="svc" href="{{ href('personal-training') }}">
-        <div class="svc__media">{{ m.img('card-pt', t.services.pt.alt, '(min-width: 900px) 50vw, 100vw') }}</div>
+        <div class="svc__media">{{ m.img('card-pt2', t.gallery_alts['card-pt2'], '(min-width: 900px) 50vw, 100vw') }}</div>
         <div class="svc__body">
           <p class="svc__sub">{{ t.services.pt.sub }}</p>
           <h3 class="h-lg">{{ t.services.pt.title }}</h3>
@@ -87,7 +90,7 @@
     <p class="reviews__score"><span class="stars" aria-hidden="true">★★★★★</span> <b>{{ site.google_rating }}</b> · {{ site.google_count }} {{ t.home.reviews_line }}</p>
     <ul class="reviews__grid" id="review-list">
       {%- for r in site.reviews %}
-      <li class="review{{ ' review--extra' if loop.index > 3 }}"><p class="review__stars" aria-label="{{ r.stars|default(5) }}/5">{{ '★' * (r.stars|default(5)) }}</p><blockquote><p>{{ r.text[t.lang] if r.text is mapping else r.text }}</p></blockquote><p class="review__name">{{ r.name }}</p></li>
+      <li class="review{{ ' review--extra' if loop.index > 3 }}"><p class="review__stars" aria-label="{{ r.stars|default(5) }}/5">{{ '★' * (r.stars|default(5)) }}</p><blockquote><p>{{ r.text[t.lang] if r.text is mapping else r.text }}</p></blockquote><p class="review__name">{{ r.name }} <span class="review__via">· {{ t.home.review_via }}</span></p></li>
       {%- endfor %}
     </ul>
     <div class="reviews__actions">
@@ -119,6 +122,21 @@
 {{ m.app_section() }}
 
 {{ m.prices() }}
+
+<section class="section biz">
+  <div class="wrap">
+    <a class="scan-strip" href="{{ cta_href }}">
+      <div>
+        <p class="eyebrow">{{ t.prices.biz.eyebrow }}</p>
+        <h3 class="h-lg">{{ t.prices.biz.h }}</h3>
+        <p>{{ t.prices.biz.text }}</p>
+      </div>
+      <div class="scan-strip__side">
+        <span class="link">{{ t.prices.biz.cta }}{{ m.icon('arrow') }}</span>
+      </div>
+    </a>
+  </div>
+</section>
 
 <section class="section about" id="about">
   <div class="wrap about__grid">

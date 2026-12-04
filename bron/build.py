@@ -35,6 +35,7 @@ PAGES = {  # pagina -> sjabloon
     "muay-thai-beginners": "lp.html",
     "personal-training-amsterdam-west": "lp.html",
     "pain-free-strength": "lp.html",
+    "training-plan": "plan.html",
 }
 
 # Oude Wix-adressen -> nieuwe pagina (alleen in de echte site)

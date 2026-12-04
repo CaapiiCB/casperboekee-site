@@ -135,7 +135,13 @@
     if (next === null || x + car.clientWidth >= car.scrollWidth - 4) next = 0;
     car.scrollTo({ left: next, behavior: 'smooth' });
   }
-  function start() { clearInterval(timer); timer = setInterval(step, 3000); }
+  function start() { clearInterval(timer); timer = setInterval(function () { step(); }, 3000); }
+  var btn = document.querySelector('.car__pause'), stopped = false;
+  if (btn) btn.addEventListener('click', function () {
+    stopped = !stopped; btn.setAttribute('aria-pressed', stopped ? 'true' : 'false');
+    btn.setAttribute('aria-label', stopped ? btn.dataset.play : btn.dataset.pause);
+  });
+  var oldStep = step; step = function () { if (!stopped) oldStep(); };
   car.addEventListener('mouseenter', function () { paused = true; });
   car.addEventListener('mouseleave', function () { paused = false; });
   car.addEventListener('touchstart', function () { paused = true; clearTimeout(car._t); }, { passive: true });

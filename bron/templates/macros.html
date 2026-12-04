@@ -75,6 +75,16 @@
         </ul>
       </article>
     </div>
+    <a class="scan-strip plan-strip" href="{{ href('training-plan') }}">
+      <div>
+        <h3 class="h-lg">{{ t.prices.plan.title }}</h3>
+        <p>{{ t.prices.plan.text }}</p>
+      </div>
+      <div class="scan-strip__side">
+        <p class="svc__meta">{{ t.prices.plan.meta }} · {{ site.price_plan }}</p>
+        <span class="link">{{ t.prices.plan.cta }}{{ icon('arrow') }}</span>
+      </div>
+    </a>
     <div class="price-notes">
       {%- if site.show_scan %}
       <p><a href="{{ href('performance-scan') }}">{{ t.scan_soon.prices if site.scan_soon else t.prices.scan }}</a></p>

@@ -39,6 +39,7 @@ SITE = {
     "price_single": "€95",
     "price_ten": "€850",
     "price_scan": "€250",
+    "price_plan": "€35",
     # Btw: "btw" = btw-plichtig (prijzen incl. 21% btw, btw-id in de footer); "kor" = kleineondernemersregeling (geen btw).
     "vat_mode": "btw",
     "vat_rate": "21",
@@ -97,7 +98,7 @@ EN = {
     "logo_sub": ["Personal", "Trainer"],
     "whatsapp_text": "Hi Casper, I'm interested in personal training",
     "more": "More",
-    "chips": ["Certified (Fitvak A&B)", "NASM", "100% 1-on-1"],
+    "chips": ["Certified (Fitvak A&B)", "NASM-trained", "100% 1-on-1"],
     "meta": {
         "home": {
             "title": "Personal Trainer Amsterdam | Muay Thai | Casper Boekee",
@@ -138,17 +139,18 @@ EN = {
         "lead": "1-on-1 personal training in Amsterdam. We work towards getting you stronger, fitter and moving with less pain, with a clear plan and measurable progress.",
         "hero_alt": "Casper Boekee holding Thai pads for a client in the ring",
         "services_eyebrow": "Training",
-        "services_h": "Muay Thai & Functional Strength, 1-on-1",
-        "band": "Whether you want to learn Muay Thai, build muscle, lose weight or get stronger: together we'll work towards your goal.",
+        "services_h": "Two disciplines, one plan for you",
+        "band": "Muay Thai, muscle, fat loss or strength: we work towards your goal.",
         "band_alt": "Clinch work during a Muay Thai session",
         "gallery_eyebrow": "In the ring",
         "gallery_h": "Muay Thai, up close",
-        "strength_eyebrow": "Functional strength",
+        "strength_eyebrow": "Functional Strength",
         "strength_h": "Coaching on every rep",
         "credit": ("In the photos: ", ", DJ/artist.", "Listen on Spotify"),
         "reviews_eyebrow": "Reviews",
         "reviews_h": "What clients say",
         "reviews_line": "Google reviews",
+        "review_via": "Google review",
         "reviews_all": "Read all reviews on Google",
         "reviews_more": "Show more reviews",
         "reviews_less": "Show fewer reviews",
@@ -158,7 +160,7 @@ EN = {
     "services": {
         "pt": {
             "title": "Personal Training",
-            "sub": "Functional strength",
+            "sub": "Functional Strength",
             "text": "Increase your strength, balance and endurance with functional strength training, built around your goal.",
             "meta": "60 min · 1-on-1",
             "link": "More about personal training",
@@ -184,15 +186,17 @@ EN = {
         "h": "From first meeting to measurable progress",
         "steps": [
             ("Free intro", "We meet at the gym for 30 minutes and talk about your goals, your background and what has or hasn't worked before."),
-            ("Assessment", "I measure your starting point: strength, mobility, conditioning and posture."),
+            ("Screening", "With a 10-session package I measure your starting point: movement, strength, mobility and posture. For a single session we do a short check."),
             ("Your plan", "You get a clear training plan built around your goal, schedule and body."),
             ("Train & track", "We train 1-on-1 and re-test regularly, so you see your progress in numbers."),
         ],
     },
     "prices": {
         "eyebrow": "Prices",
+        "plan": {"title": "Training plan without PT", "meta": "Personal plan as a PDF · you train on your own", "text": "Prefer to train on your own? Fill in a short questionnaire and I put together a personal training plan for you. Not generated, but checked and adjusted by me.", "cta": "Request a plan"},
+        "biz": {"eyebrow": "For companies", "h": "Corporate training & bootcamps", "text": "Energy and team spirit at work: Muay Thai or functional bootcamps for your team, at your location or in the gym.", "cta": "Ask about the options"},
         "h": "Clear prices",
-        "single": {"qty": "1", "unit": ["PT", "session"], "meta": "60 minutes · 1-on-1 · Muay Thai or functional strength"},
+        "single": {"qty": "1", "unit": ["PT", "session"], "meta": "60 minutes · 1-on-1 · Muay Thai or Functional Strength"},
         "ten": {
             "qty": "10", "unit": ["PT", "sessions"], "tag": "Most chosen",
             "meta": "€85 per session · save €100 · 60 minutes · 1-on-1 · including:",
@@ -208,25 +212,25 @@ EN = {
         "eyebrow": "About me",
         "h": "I'm Casper.",
         "p": [
-            "I'm a certified personal trainer and fitness instructor from Amsterdam (Fitvak A&B, NASM). I combine Muay Thai, strength & conditioning and functional performance training to help you build real power, endurance and conditioning.",
+            "I'm a certified personal trainer and fitness instructor from Amsterdam (Fitvak A&B certified, NASM-trained). I combine Muay Thai, strength & conditioning and functional performance training to help you build real power, endurance and conditioning.",
             "My goal is for you to become stronger, fitter, more confident and more disciplined, physically and mentally. I coach complete beginners as well as advanced athletes, and everyone gets a plan with progress you can measure.",
             "I've been coaching personal training, strength & conditioning and Muay Thai in Amsterdam for over three years.",
         ],
         "alt": "Casper Boekee with Thai pads and belly pad",
-        "chips": ["3+ years coaching", "Beginners to advanced", "NASM"],
+        "chips": ["3+ years coaching", "Beginners to advanced", "NASM-trained"],
     },
     "app": {
         "eyebrow": "Included with the 10-session package",
-        "h": "Your training, in my own coaching app",
-        "p": "I built my own app to plan and track every client. With a 10-session package you get the full system: we screen how you move, place you in the right training phase and I show you exactly what we work on and why.",
+        "h": "My own coaching app",
+        "p": "Included with the 10-session package: my own coaching app, so you see what we work on and why.",
         "items": [
-            ("Movement screening", "A squat analysis and a few targeted tests show where your body compensates, and what we strengthen and stretch."),
-            ("Your training phase", "Based on the NASM OPT model I place you in one of five phases, from stability to power, so every block has a clear goal."),
-            ("3D anatomy, built on your screening", "Not just a model of the body: the anatomy is linked to your own screening. On the iPad you see which muscle groups we need to strengthen and which we need to stretch, specifically for you."),
-            ("Plan & re-tests", "Your plan as a PDF, goals we tick off together and re-tests along the way."),
+            ("Movement screening", "A squat analysis shows what we strengthen and stretch."),
+            ("Your training phase", "Your phase in the NASM OPT model, from stability to power."),
+            ("3D anatomy, built on your screening", "Your own screening in 3D: orange = stretch, blue = strengthen."),
+            ("Plan & re-tests", "Your plan as a PDF, goals and re-tests along the way."),
         ],
         "shots": [("app-opt", "The five OPT phases in the app", "OPT phases"), ("app-anatomy", "3D anatomy in the app: overactive muscles in orange, underactive muscles in blue", "Orange = stretch · Blue = strengthen")],
-        "note": "Single sessions are personal coaching without the app system.",
+        "note": "Single sessions: personal coaching without the app.",
         "credit": "3D anatomy: BodyParts3D © DBCLS (CC BY 4.0), Z-Anatomy (CC BY-SA 4.0).",
     },
     "gallery_alts": {
@@ -235,6 +239,7 @@ EN = {
         "g-intense": "Casper Boekee looking through raised Thai pads",
         "g-elbowcorner": "Elbow drill in the corner of the ring",
         "g-clinch": "Clinch drill in the ring",
+        "card-pt2": "Casper Boekee and a client during a mobility exercise in the gym",
         "n-carry": "Casper Boekee explaining technique during a kettlebell carry",
         "n-ohpress": "Casper Boekee guiding a client's arms during a dumbbell overhead press",
         "n-lunge": "Coaching a split squat with a Bulgarian bag",
@@ -282,7 +287,7 @@ EN = {
             "email": "Email",
             "phone": "Phone (optional)",
             "interest": "What would you like to train? (all 1-on-1)",
-            "options": ["Functional strength", "Muay Thai", "Both: Muay Thai & functional strength", "Performance Scan", "Something else / not sure yet"],
+            "options": ["Functional Strength", "Muay Thai", "Both: Muay Thai & Functional Strength", "Training plan without PT (€35)", "Corporate training", "Performance Scan", "Something else / not sure yet"],
             "message": "Your goal",
             "placeholder": "Tell me briefly what you want to achieve",
             "submit": "Free intro",
@@ -423,10 +428,11 @@ EN = {
     "privacy": {
         "eyebrow": "Privacy",
         "h1": "Privacy statement",
-        "updated": "Last updated: 3 October 2026",
+        "updated": "Last updated: 4 December 2026",
         "sections": [
             ("Who I am", ["Casper Boekee Personal Training, Marius Bauerstraat 28, 1062 AR Amsterdam. Chamber of Commerce number 89761286. I'm responsible for how your data is handled. Questions about your data: info@casperboekee.com."]),
             ("When you send the contact form", ["I receive your name, email address, phone number (if you fill it in), what you're interested in and your message. I use these only to reply to your request and to plan your intro or session. Legal basis: the steps you ask me to take before we enter into an agreement (article 6(1)(b) GDPR).", "Please don't share medical details in the form. We discuss those in person during the intake.", "I don't use your details for newsletters or advertising."]),
+            ("When you request a training plan", ["Through the questionnaire I receive your name, email, phone number (if you fill it in), age, goal, training experience and schedule, and any injuries or complaints. I only use health information with your explicit consent and only to make your plan. Legal basis: the agreement and your consent. I keep the data until 1 year after delivering the plan, or shorter if you ask."]),
             ("When you become a client", ["I keep your contact details, your intake, your training plan, what we trained and your test results, so I can coach you and send invoices. Legal basis: the agreement we have. I'm legally required to keep invoices for 7 years.", "Details about your health, such as injuries, complaints or medication, are special-category data. I record them only with your explicit consent and only to make your training safe and suitable. You can withdraw that consent at any time; I'll then delete them."]),
             ("How long", ["A request through the form: until it has been handled. If you don't become a client, I delete it within 12 months.", "Client details: up to 2 years after your last session, so we can pick up where we left off if you return. Invoices: 7 years, as required by tax law."]),
             ("Who else processes your data", ["Web3Forms delivers the contact form to my mailbox. My email and calendar are hosted by Google. This website is hosted by GitHub Pages, which logs visitors' IP addresses for security." + _GC_EN, "Web3Forms and Google may process data outside the EU, for example in the United States. That only happens with the safeguards the GDPR requires, such as the EU-US Data Privacy Framework or the European Commission's standard contractual clauses.", "The fonts of this website are hosted on my own site, so no data is sent to Google Fonts. This website doesn't use tracking cookies."]),
@@ -474,14 +480,14 @@ NL = {
     "logo_sub": ["Personal", "Trainer"],
     "whatsapp_text": "Hoi Casper, ik heb interesse in personal training",
     "more": "Meer",
-    "chips": ["Gecertificeerd (Fitvak A&B)", "NASM", "100% 1-op-1"],
+    "chips": ["Gecertificeerd (Fitvak A&B)", "NASM-opgeleid", "100% 1-op-1"],
     "meta": {
         "home": {
             "title": "Personal Trainer Amsterdam | Muay Thai | Casper Boekee",
             "desc": "1-op-1 personal training in Amsterdam: Muay Thai, strength & conditioning en functionele training. Gecertificeerd personal trainer in Amsterdam. Plan een gratis kennismaking van 30 minuten.",
         },
         "personal-training": {
-            "title": "Personal Training Amsterdam | Functionele Kracht | Casper Boekee",
+            "title": "Personal Training Amsterdam | Functional Strength | Casper Boekee",
             "desc": "1-op-1 personal training in Amsterdam. Werk aan sterker en fitter worden en bewegen met minder pijn, met een duidelijk plan en meetbare progressie. Gratis kennismaking.",
         },
         "muay-thai": {
@@ -511,21 +517,22 @@ NL = {
     },
     "home": {
         "eyebrow": "Personal trainer · Amsterdam",
-        "lockup": ["Muay Thai", "& Functionele Kracht", "Personal Training"],
+        "lockup": ["Muay Thai", "& Functional Strength", "Personal Training"],
         "lead": "1-op-1 personal training in Amsterdam. Samen werken we eraan dat je sterker en fitter wordt en met minder pijn beweegt, met een duidelijk plan en meetbare progressie.",
         "hero_alt": "Casper Boekee houdt Thai pads vast voor een klant in de ring",
         "services_eyebrow": "Training",
-        "services_h": "Muay Thai & Functional Strength, 1-op-1",
-        "band": "Of je nu Muay Thai wilt leren, spieren wilt opbouwen, wilt afvallen of sterker wilt worden: samen werken we aan jouw doel.",
+        "services_h": "Twee disciplines, één plan voor jou",
+        "band": "Muay Thai, spieren, afvallen of sterker worden: samen werken we aan jouw doel.",
         "band_alt": "Clinchwerk tijdens een Muay Thai-training",
         "gallery_eyebrow": "In de ring",
         "gallery_h": "Muay Thai van dichtbij",
-        "strength_eyebrow": "Functional strength",
+        "strength_eyebrow": "Functional Strength",
         "strength_h": "Coaching bij elke herhaling",
         "credit": ("Op de foto's: ", ", DJ/artiest.", "Luister op Spotify"),
         "reviews_eyebrow": "Reviews",
         "reviews_h": "Wat klanten zeggen",
         "reviews_line": "Google-reviews",
+        "review_via": "Google-review",
         "reviews_all": "Lees alle reviews op Google",
         "reviews_more": "Meer reviews tonen",
         "reviews_less": "Minder reviews tonen",
@@ -535,7 +542,7 @@ NL = {
     "services": {
         "pt": {
             "title": "Personal Training",
-            "sub": "Functionele kracht",
+            "sub": "Functional Strength",
             "text": "Word sterker en verbeter je balans en uithoudingsvermogen met functionele krachttraining, afgestemd op jouw doel.",
             "meta": "60 min · 1-op-1",
             "link": "Meer over personal training",
@@ -561,15 +568,17 @@ NL = {
         "h": "Van eerste kennismaking tot meetbare progressie",
         "steps": [
             ("Gratis kennismaking", "We spreken 30 minuten af in de gym en bespreken je doelen, je achtergrond en wat eerder wel of niet werkte."),
-            ("Assessment", "Ik meet je startpunt: kracht, mobiliteit, conditie en houding."),
+            ("Screening", "Bij de 10-rittenkaart meet ik je startpunt: beweging, kracht, mobiliteit en houding. Bij een losse sessie doen we een korte check."),
             ("Jouw plan", "Je krijgt een duidelijk trainingsplan, afgestemd op je doel, je agenda en je lichaam."),
             ("Trainen & meten", "We trainen 1-op-1 en testen regelmatig opnieuw, zodat je je vooruitgang in cijfers ziet."),
         ],
     },
     "prices": {
         "eyebrow": "Prijzen",
+        "plan": {"title": "Trainingsschema zonder PT", "meta": "Persoonlijk schema als pdf · je traint zelfstandig", "text": "Liever zelf trainen? Vul een korte vragenlijst in en ik stel een persoonlijk trainingsschema voor je op. Niet zomaar gegenereerd, maar door mij nagekeken en aangepast.", "cta": "Vraag een schema aan"},
+        "biz": {"eyebrow": "Voor bedrijven", "h": "Bedrijfstrainingen & bootcamps", "text": "Energie en teamgevoel op het werk: Muay Thai of functionele bootcamps voor je team, op jullie locatie of in de gym.", "cta": "Vraag de mogelijkheden"},
         "h": "Duidelijke prijzen",
-        "single": {"qty": "1", "unit": ["PT-", "sessie"], "meta": "60 minuten · 1-op-1 · Muay Thai of functionele kracht"},
+        "single": {"qty": "1", "unit": ["PT-", "sessie"], "meta": "60 minuten · 1-op-1 · Muay Thai of Functional Strength"},
         "ten": {
             "qty": "10", "unit": ["PT-", "sessies"], "tag": "Meest gekozen",
             "meta": "€85 per sessie · bespaar €100 · 60 minuten · 1-op-1 · inclusief:",
@@ -585,25 +594,25 @@ NL = {
         "eyebrow": "Over mij",
         "h": "Ik ben Casper.",
         "p": [
-            "Ik ben gecertificeerd personal trainer en fitnessinstructeur uit Amsterdam (Fitvak A&B, NASM). Ik combineer Muay Thai, strength & conditioning en functionele performancetraining, zodat jij echte kracht, uithoudingsvermogen en conditie opbouwt.",
+            "Ik ben gecertificeerd personal trainer en fitnessinstructeur uit Amsterdam (gecertificeerd via Fitvak A&B, opgeleid via NASM). Ik combineer Muay Thai, strength & conditioning en functionele performancetraining, zodat jij echte kracht, uithoudingsvermogen en conditie opbouwt.",
             "Mijn doel is dat je sterker, fitter, zelfverzekerder en gedisciplineerder wordt, fysiek én mentaal. Ik coach complete beginners en gevorderden, en iedereen krijgt een plan met progressie die je kunt meten.",
             "Ik geef al ruim drie jaar personal training, strength & conditioning en Muay Thai in Amsterdam.",
         ],
         "alt": "Casper Boekee met Thai pads en buikpad",
-        "chips": ["3+ jaar ervaring", "Van beginner tot gevorderd", "NASM"],
+        "chips": ["3+ jaar ervaring", "Van beginner tot gevorderd", "NASM-opgeleid"],
     },
     "app": {
         "eyebrow": "Inbegrepen bij de 10-rittenkaart",
-        "h": "Jouw training, in mijn eigen coaching-app",
-        "p": "Ik heb mijn eigen app gebouwd om elke klant te plannen en te volgen. Met een 10-rittenkaart krijg je het hele systeem: we screenen hoe je beweegt, bepalen in welke trainingsfase je zit en ik laat je precies zien waar we aan werken en waarom.",
+        "h": "Mijn eigen coaching-app",
+        "p": "Inbegrepen bij de 10-rittenkaart: mijn eigen coaching-app, zodat je ziet waar we aan werken en waarom.",
         "items": [
-            ("Bewegingsscreening", "Een squatanalyse en een paar gerichte tests laten zien waar je lichaam compenseert, en wat we versterken en rekken."),
-            ("Jouw trainingsfase", "Op basis van het NASM OPT-model plaats ik je in een van de vijf fases, van stabiliteit tot power, zodat elk blok een duidelijk doel heeft."),
-            ("3D-anatomie, op basis van jouw screening", "Niet zomaar een skelet of spiermodel: de anatomie is gekoppeld aan jouw eigen screening. Op de iPad zie je welke spiergroepen we bij jou moeten versterken en welke we moeten rekken."),
-            ("Plan & hertests", "Je plan als pdf, doelen die we samen afvinken en hertests onderweg."),
+            ("Bewegingsscreening", "Een squatanalyse laat zien wat we versterken en rekken."),
+            ("Jouw trainingsfase", "Jouw fase in het NASM OPT-model, van stabiliteit tot power."),
+            ("3D-anatomie, op basis van jouw screening", "Jouw eigen screening in 3D: oranje = rekken, blauw = versterken."),
+            ("Plan & hertests", "Je plan als pdf, doelen en hertests onderweg."),
         ],
         "shots": [("app-opt", "De vijf OPT-fases in de app", "OPT-fases"), ("app-anatomy", "3D-anatomie in de app: overactieve spieren in oranje, onderactieve spieren in blauw", "Oranje = rekken · Blauw = versterken")],
-        "note": "Losse sessies zijn persoonlijke coaching zonder het app-systeem.",
+        "note": "Losse sessies: persoonlijke coaching zonder de app.",
         "credit": "3D-anatomie: BodyParts3D © DBCLS (CC BY 4.0), Z-Anatomy (CC BY-SA 4.0).",
     },
     "gallery_alts": {
@@ -612,6 +621,7 @@ NL = {
         "g-intense": "Casper Boekee kijkt tussen opgeheven Thai pads door",
         "g-elbowcorner": "Elleboog-oefening in de hoek van de ring",
         "g-clinch": "Clinch-oefening in de ring",
+        "card-pt2": "Casper Boekee en een klant tijdens een mobiliteitsoefening in de gym",
         "n-carry": "Casper Boekee legt techniek uit tijdens een kettlebell carry",
         "n-ohpress": "Casper Boekee begeleidt de armen van een klant bij een dumbbell overhead press",
         "n-lunge": "Coaching bij een split squat met een Bulgarian bag",
@@ -659,7 +669,7 @@ NL = {
             "email": "E-mail",
             "phone": "Telefoon (optioneel)",
             "interest": "Wat wil je trainen? (alles 1-op-1)",
-            "options": ["Functional strength", "Muay Thai", "Allebei: Muay Thai & functional strength", "Performance Scan", "Iets anders / weet ik nog niet"],
+            "options": ["Functional Strength", "Muay Thai", "Allebei: Muay Thai & Functional Strength", "Trainingsschema zonder PT (€35)", "Bedrijfstraining", "Performance Scan", "Iets anders / weet ik nog niet"],
             "message": "Je doel",
             "placeholder": "Vertel kort wat je wilt bereiken",
             "submit": "Gratis kennismaking",
@@ -696,7 +706,7 @@ NL = {
     "pt": {
         "eyebrow": "Personal training · Amsterdam",
         "h1": "Personal Training",
-        "sub": "Functionele Kracht",
+        "sub": "Functional Strength",
         "lead": "Werken aan sterker, fitter en bewegen met minder pijn. Je traint 1-op-1 met een plan dat past bij je doel, je agenda en je lichaam.",
         "hero_alt": "Casper Boekee coacht een klant op de pads",
         "feat_eyebrow": "Waar we aan werken",
@@ -800,10 +810,11 @@ NL = {
     "privacy": {
         "eyebrow": "Privacy",
         "h1": "Privacyverklaring",
-        "updated": "Laatst bijgewerkt: 3 oktober 2026",
+        "updated": "Laatst bijgewerkt: 4 december 2026",
         "sections": [
             ("Wie ik ben", ["Casper Boekee Personal Training, Marius Bauerstraat 28, 1062 AR Amsterdam. KvK-nummer 89761286. Ik ben verantwoordelijk voor de verwerking van je gegevens. Vragen over je gegevens: info@casperboekee.com."]),
             ("Als je het contactformulier verstuurt", ["Ik ontvang je naam, e-mailadres, telefoonnummer (als je dat invult), waar je interesse in hebt en je bericht. Die gebruik ik alleen om op je aanvraag te reageren en je kennismaking of training te plannen. Grondslag: de stappen die je mij vraagt te zetten voordat we een overeenkomst sluiten (artikel 6 lid 1 onder b AVG).", "Deel in het formulier liever geen medische gegevens. Die bespreken we persoonlijk tijdens de intake.", "Ik gebruik je gegevens niet voor nieuwsbrieven of advertenties."]),
+            ("Als je een trainingsschema aanvraagt", ["Via de vragenlijst ontvang ik je naam, e-mail, telefoonnummer (als je dat invult), leeftijd, doel, trainingservaring en planning, en eventuele blessures of klachten. Gezondheidsinformatie gebruik ik alleen met je uitdrukkelijke toestemming en alleen om je schema te maken. Grondslag: de overeenkomst en je toestemming. Ik bewaar de gegevens tot 1 jaar na levering van het schema, of korter als je dat vraagt."]),
             ("Als je klant wordt", ["Ik bewaar je contactgegevens, je intake, je trainingsplan, wat we getraind hebben en je testresultaten, zodat ik je kan coachen en facturen kan sturen. Grondslag: de overeenkomst die we hebben. Facturen moet ik volgens de wet 7 jaar bewaren.", "Gegevens over je gezondheid, zoals blessures, klachten of medicijngebruik, zijn bijzondere persoonsgegevens. Die leg ik alleen vast met jouw uitdrukkelijke toestemming en alleen om je training veilig en passend te maken. Je kunt die toestemming altijd intrekken; dan verwijder ik ze."]),
             ("Hoe lang", ["Een aanvraag via het formulier: tot hij is afgehandeld. Word je geen klant, dan verwijder ik hem binnen 12 maanden.", "Klantgegevens: tot 2 jaar na je laatste training, zodat we verder kunnen waar we gebleven waren als je terugkomt. Facturen: 7 jaar, zoals de belastingwet voorschrijft."]),
             ("Wie verwerkt je gegevens nog meer", ["Web3Forms levert het contactformulier af in mijn mailbox. Mijn e-mail en agenda staan bij Google. Deze website staat bij GitHub Pages, dat voor de beveiliging IP-adressen van bezoekers vastlegt." + _GC_NL, "Web3Forms en Google kunnen gegevens buiten de EU verwerken, bijvoorbeeld in de Verenigde Staten. Dat gebeurt alleen met de waarborgen die de AVG eist, zoals het EU-VS Data Privacy Framework of de standaardcontractbepalingen van de Europese Commissie.", "De lettertypes van deze website staan op mijn eigen site, dus er gaan geen gegevens naar Google Fonts. Deze website gebruikt geen tracking-cookies."]),
@@ -845,6 +856,10 @@ NL["nav"]["faq"] = "FAQ"
 EN["footer"]["more_h"] = "Training in Amsterdam"
 NL["footer"]["more_h"] = "Trainen in Amsterdam"
 EN["faq_all"] = "All questions"
+EN["car_pause"] = "Pause photos"
+EN["car_play"] = "Play photos"
+NL["car_pause"] = "Foto's pauzeren"
+NL["car_play"] = "Foto's afspelen"
 NL["faq_all"] = "Alle vragen"
 EN["how_more"] = "Read how I work"
 NL["how_more"] = "Lees hoe ik werk"
@@ -1104,7 +1119,7 @@ EN["lp"] = {
         "steps_h": "How to start",
         "steps": [
             ("Free intro", "30 minutes to talk about your goal."),
-            ("Assessment", "I measure your starting point: strength, mobility and conditioning."),
+            ("Screening", "With a 10-session package I measure your starting point: movement, strength and mobility. For a single session we do a short check."),
             ("Training", "We train 1-on-1 and track your progress."),
         ],
         "faq": ["where", "intro_what", "how_often", "price", "english"],
@@ -1207,7 +1222,7 @@ NL["lp"] = {
         "steps_h": "Zo begin je",
         "steps": [
             ("Gratis kennismaking", "30 minuten om je doel te bespreken."),
-            ("Assessment", "Ik meet je startpunt: kracht, mobiliteit en conditie."),
+            ("Screening", "Bij de 10-rittenkaart meet ik je startpunt: beweging, kracht en mobiliteit. Bij een losse sessie doen we een korte check."),
             ("Trainen", "We trainen 1-op-1 en houden je progressie bij."),
         ],
         "faq": ["where", "intro_what", "how_often", "price", "english"],
@@ -1285,7 +1300,7 @@ EN["terms"] = {
     "updated": "Last updated: 3 October 2026",
     "lead": "In plain language: what you can expect from me, and what I expect from you.",
     "sections": [
-        ("1. Who and what", ["These terms apply to all personal training, Muay Thai sessions, the Performance Scan and coaching by Casper Boekee Personal Training (Chamber of Commerce 89761286), Marius Bauerstraat 28, 1062 AR Amsterdam. By booking a session, package or scan you agree to these terms. The latest version is always on casperboekee.com."]),
+        ("1. Who and what", ["These terms apply to all personal training, Muay Thai sessions, training plans, the Performance Scan and coaching by Casper Boekee Personal Training (Chamber of Commerce 89761286), Marius Bauerstraat 28, 1062 AR Amsterdam. By booking a session, package or scan you agree to these terms. The latest version is always on casperboekee.com."]),
         ("2. Free intro", ["The 30-minute intro is free and without obligation."]),
         ("3. Booking sessions", ["We plan sessions together, through WhatsApp, email or the contact form. A session is booked once I've confirmed it. If you arrive late, the session still ends at the agreed time."]),
         ("4. Cancelling or rescheduling", ["You can cancel or reschedule a session free of charge up to 24 hours in advance. If you cancel later or don't show up, the session is charged or deducted from your package.", "Ill? Let me know as early as you can. With sudden illness or circumstances beyond your control I'll look for a fair solution, but that's at my discretion.", "If I have to cancel, we reschedule the session at no extra cost."]),
@@ -1307,7 +1322,7 @@ NL["terms"] = {
     "updated": "Laatst bijgewerkt: 3 oktober 2026",
     "lead": "In gewone taal: wat je van mij kunt verwachten, en wat ik van jou verwacht.",
     "sections": [
-        ("1. Voor wie en waarvoor", ["Deze voorwaarden gelden voor alle personal training, Muay Thai-trainingen, de Performance Scan en coaching van Casper Boekee Personal Training (KvK 89761286), Marius Bauerstraat 28, 1062 AR Amsterdam. Door een sessie, pakket of scan te boeken, ga je akkoord met deze voorwaarden. De actuele versie staat altijd op casperboekee.com."]),
+        ("1. Voor wie en waarvoor", ["Deze voorwaarden gelden voor alle personal training, Muay Thai-trainingen, trainingsschema's, de Performance Scan en coaching van Casper Boekee Personal Training (KvK 89761286), Marius Bauerstraat 28, 1062 AR Amsterdam. Door een sessie, pakket of scan te boeken, ga je akkoord met deze voorwaarden. De actuele versie staat altijd op casperboekee.com."]),
         ("2. Gratis kennismaking", ["De kennismaking van 30 minuten is gratis en vrijblijvend."]),
         ("3. Sessies boeken", ["We plannen sessies samen, via WhatsApp, e-mail of het contactformulier. Een sessie staat vast zodra ik hem heb bevestigd. Kom je te laat, dan eindigt de sessie toch op de afgesproken tijd."]),
         ("4. Afzeggen of verzetten", ["Tot 24 uur van tevoren kun je een sessie kosteloos afzeggen of verzetten. Zeg je later af of kom je niet, dan wordt de sessie in rekening gebracht of van je rittenkaart afgeboekt.", "Ziek? Laat het zo vroeg mogelijk weten. Bij plotselinge ziekte of overmacht zoek ik een redelijke oplossing, maar dat is geen recht.", "Moet ik zelf afzeggen, dan verzetten we de sessie zonder extra kosten."]),
@@ -1331,5 +1346,58 @@ if SITE["vat_mode"] == "kor":
 else:
     EN["prices"]["vat"] = f"All prices include {SITE['vat_rate']}% VAT."
     NL["prices"]["vat"] = f"Alle prijzen zijn inclusief {SITE['vat_rate']}% btw."
+
+
+# ---------- Los trainingsschema (zonder PT) ----------
+EN["meta"]["training-plan"] = {"title": "Personal Training Plan without PT (€35) | Casper Boekee", "desc": "A personal training plan from personal trainer Casper Boekee for €35. Fill in the questionnaire and get a 6-week plan as a PDF, checked and adjusted by hand."}
+NL["meta"]["training-plan"] = {"title": "Persoonlijk trainingsschema zonder PT (€35) | Casper Boekee", "desc": "Een persoonlijk trainingsschema van personal trainer Casper Boekee voor €35. Vul de vragenlijst in en ontvang een schema van 6 weken als pdf, door mij nagekeken en aangepast."}
+EN["plan_page"] = {
+    "eyebrow": "Training plan · €35",
+    "h1": "Your personal training plan",
+    "lead": "Want to train on your own, but with a plan that actually fits you? Fill in the questionnaire and I put together a 6-week training plan for you. Not a template: I check and adjust every plan myself.",
+    "steps": [("Questionnaire", "Tell me about your goal, experience, schedule and where you train. Takes about 5 minutes."),
+              ("Payment", "Within 1 working day you receive an invoice with an iDEAL payment link (€35 incl. VAT)."),
+              ("Your plan", "Within 3 working days after payment you get your plan as a PDF, with 1 free adjustment after your feedback.")],
+    "includes": ["6-week plan, built around your goal and level", "Warm-up, sets, reps and rest per exercise", "Progression: how to make it harder week by week", "1 free adjustment after your feedback"],
+    "form_h": "Questionnaire",
+    "f": {
+        "name": "Name", "email": "Email", "phone": "Phone (optional)", "age": "Age",
+        "goal": "Main goal", "goals": ["Get stronger", "Build muscle", "Lose fat", "Improve fitness / conditioning", "Move better, with less discomfort", "Support my Muay Thai / combat sport"],
+        "level": "Training experience", "levels": ["Beginner (less than 6 months)", "Some experience (6 months – 2 years)", "Experienced (more than 2 years)"],
+        "days": "How many days per week can you train?", "minutes": "How long per session?", "minutes_opts": ["30–45 minutes", "45–60 minutes", "60–90 minutes"],
+        "where": "Where do you train?", "where_opts": ["Fully equipped gym", "Basic gym / few machines", "At home with some equipment", "At home without equipment"],
+        "equipment": "What equipment do you have? (if at home)",
+        "health": "Injuries, complaints or medical conditions I should know about?", "health_ph": "For example: knee pain when squatting, old shoulder injury. Leave empty if none.",
+        "notes": "Anything else? Exercises you love or hate, sports you do", 
+        "consent_health": "I agree that Casper uses the health information I share only to make my training plan.",
+        "consent_terms": "I agree to the terms and conditions. I want my plan to be made right after payment, so the 14-day cooling-off period ends once I receive it.",
+        "submit": "Send questionnaire", "subject": "Training plan request (€35)",
+    },
+    "disclaimer": "A training plan is not medical advice. Do you have complaints or a medical condition? Check with your doctor or physio first.",
+}
+NL["plan_page"] = {
+    "eyebrow": "Trainingsschema · €35",
+    "h1": "Jouw persoonlijk trainingsschema",
+    "lead": "Wil je zelfstandig trainen, maar met een plan dat echt bij jou past? Vul de vragenlijst in en ik stel een trainingsschema van 6 weken voor je op. Geen standaardschema: elk schema kijk ik zelf na en pas ik aan.",
+    "steps": [("Vragenlijst", "Vertel over je doel, ervaring, planning en waar je traint. Duurt ongeveer 5 minuten."),
+              ("Betalen", "Binnen 1 werkdag ontvang je een factuur met een iDEAL-betaallink (€35 incl. btw)."),
+              ("Jouw schema", "Binnen 3 werkdagen na betaling krijg je je schema als pdf, met 1 gratis aanpassing na je feedback.")],
+    "includes": ["Schema van 6 weken, afgestemd op je doel en niveau", "Warming-up, sets, herhalingen en rust per oefening", "Progressie: hoe je het week na week zwaarder maakt", "1 gratis aanpassing na je feedback"],
+    "form_h": "Vragenlijst",
+    "f": {
+        "name": "Naam", "email": "E-mail", "phone": "Telefoon (optioneel)", "age": "Leeftijd",
+        "goal": "Belangrijkste doel", "goals": ["Sterker worden", "Spiermassa opbouwen", "Vet verliezen", "Conditie verbeteren", "Beter bewegen, met minder klachten", "Mijn Muay Thai / vechtsport ondersteunen"],
+        "level": "Trainingservaring", "levels": ["Beginner (korter dan 6 maanden)", "Enige ervaring (6 maanden – 2 jaar)", "Ervaren (langer dan 2 jaar)"],
+        "days": "Hoeveel dagen per week kun je trainen?", "minutes": "Hoe lang per training?", "minutes_opts": ["30–45 minuten", "45–60 minuten", "60–90 minuten"],
+        "where": "Waar train je?", "where_opts": ["Volledig uitgeruste gym", "Kleine gym / weinig machines", "Thuis met wat materiaal", "Thuis zonder materiaal"],
+        "equipment": "Welk materiaal heb je? (als je thuis traint)",
+        "health": "Blessures, klachten of medische aandoeningen die ik moet weten?", "health_ph": "Bijvoorbeeld: kniepijn bij squatten, oude schouderblessure. Laat leeg als er niets is.",
+        "notes": "Nog iets? Oefeningen die je leuk of niet leuk vindt, sporten die je doet",
+        "consent_health": "Ik geef toestemming dat Casper de gezondheidsinformatie die ik deel alleen gebruikt om mijn schema te maken.",
+        "consent_terms": "Ik ga akkoord met de algemene voorwaarden. Ik wil dat mijn schema direct na betaling wordt gemaakt, waardoor de bedenktijd van 14 dagen vervalt zodra ik het ontvang.",
+        "submit": "Vragenlijst versturen", "subject": "Aanvraag trainingsschema (€35)",
+    },
+    "disclaimer": "Een trainingsschema is geen medisch advies. Heb je klachten of een medische aandoening? Overleg eerst met je huisarts of fysiotherapeut.",
+}
 
 LANGS = {"en": EN, "nl": NL}

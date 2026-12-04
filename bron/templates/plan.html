@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+{% import "macros.html" as m with context %}
+{% set d = t.plan_page %}
+{% set f = d.f %}
+{% block main %}
+<div class="page-top"></div>
+<section class="section plan">
+  <div class="wrap plan__grid">
+    <div class="plan__intro">
+      {{ m.head(d.eyebrow, d.h1, 'h1') }}
+      <p class="lead">{{ d.lead }}</p>
+      <ul class="checks plan__includes">
+        {%- for i in d.includes %}
+        <li>{{ i }}</li>
+        {%- endfor %}
+      </ul>
+      <ol class="plan__steps">
+        {%- for title, text in d.steps %}
+        <li><span class="plan__n" aria-hidden="true">{{ loop.index }}</span><div><h2 class="h-md">{{ title }}</h2><p>{{ text }}</p></div></li>
+        {%- endfor %}
+      </ol>
+      <p class="disclaimer">{{ d.disclaimer }}</p>
+    </div>
+
+    <form class="form plan__form" id="intro-form" method="post"{% if not preview %} action="{{ site.form_endpoint }}"{% endif %} data-endpoint="{{ site.form_endpoint }}" data-key="{{ site.form_key }}" novalidate>
+      <h2 class="h-lg">{{ d.form_h }}</h2>
+      <input type="hidden" name="access_key" value="{{ site.form_key }}">
+      <input type="hidden" name="subject" value="{{ f.subject }}">
+      <input type="hidden" name="from_name" value="casperboekee.com">
+      <input type="hidden" name="language" value="{{ t.lang }}">
+      <input type="hidden" name="interest" value="{{ f.subject }}">
+      <input type="checkbox" name="botcheck" class="form__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="field">
+        <label for="p-name">{{ f.name }}</label>
+        <input id="p-name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="p-email">{{ f.email }}</label>
+          <input id="p-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+        </div>
+        <div class="field">
+          <label for="p-phone">{{ f.phone }}</label>
+          <input id="p-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="p-age">{{ f.age }}</label>
+          <input id="p-age" name="age" type="number" min="16" max="99" inputmode="numeric" required>
+        </div>
+        <div class="field">
+          <label for="p-days">{{ f.days }}</label>
+          <select id="p-days" name="days_per_week" required>
+            {%- for n in ['2', '3', '4', '5'] %}<option{{ ' selected' if n == '3' }}>{{ n }}</option>{%- endfor %}
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="p-goal">{{ f.goal }}</label>
+        <select id="p-goal" name="goal" required>
+          {%- for o in f.goals %}<option>{{ o }}</option>{%- endfor %}
+        </select>
+      </div>
+      <div class="field">
+        <div class="field">
+          <label for="p-level">{{ f.level }}</label>
+          <select id="p-level" name="experience" required>
+            {%- for o in f.levels %}<option>{{ o }}</option>{%- endfor %}
+          </select>
+        </div>
+        <div class="field">
+          <label for="p-min">{{ f.minutes }}</label>
+          <select id="p-min" name="minutes" required>
+            {%- for o in f.minutes_opts %}<option{{ ' selected' if loop.index == 2 }}>{{ o }}</option>{%- endfor %}
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="p-where">{{ f.where }}</label>
+        <select id="p-where" name="location" required>
+          {%- for o in f.where_opts %}<option>{{ o }}</option>{%- endfor %}
+        </select>
+      </div>
+      <div class="field">
+        <label for="p-eq">{{ f.equipment }}</label>
+        <input id="p-eq" name="equipment" type="text">
+      </div>
+      <div class="field">
+        <label for="p-health">{{ f.health }}</label>
+        <textarea id="p-health" name="health" rows="3" placeholder="{{ f.health_ph }}"></textarea>
+      </div>
+      <div class="field">
+        <label for="p-notes">{{ f.notes }}</label>
+        <textarea id="p-notes" name="message" rows="3"></textarea>
+      </div>
+      <label class="check-field"><input type="checkbox" name="consent_health" value="ja" required> <span>{{ f.consent_health }}</span></label>
+      <label class="check-field"><input type="checkbox" name="consent_terms" value="ja" required> <span>{{ f.consent_terms }} <a href="{{ href('terms') }}">{{ t.contact.form.terms_link }}</a></span></label>
+      <button class="btn btn--block" type="submit" data-label="{{ f.submit }}" data-sending="{{ t.contact.form.sending }}">{{ f.submit }}</button>
+      <p class="form__status" role="status" aria-live="polite" hidden
+         data-success="{{ t.contact.form.success }}" data-error="{{ t.contact.form.error }}" data-demo="{{ t.contact.form.demo }}" data-invalid="{{ t.contact.form.invalid }}"></p>
+      <p class="form__fine">{{ t.contact.form.privacy }} <a href="{{ href('privacy') }}">{{ t.contact.form.privacy_link }}</a></p>
+    </form>
+  </div>
+</section>
+{% endblock %}

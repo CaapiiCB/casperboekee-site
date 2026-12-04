@@ -518,3 +518,32 @@ h3 .badge { margin-left: .5rem; position: relative; top: -.15em; }
 .reviews__score .stars { color: var(--accent); }
 .reviews:not(.is-open) .review--extra { display: none; }
 .reviews__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 1.5rem; }
+
+/* Verbeterpunten dec 2026 */
+.plan-strip { margin-top: 1rem; }
+.biz { padding-top: 0; }
+.biz .eyebrow { margin-bottom: .4rem; }
+.review__via { font-weight: 500; color: var(--soft); letter-spacing: .06em; }
+.car-wrap { position: relative; }
+.car__pause { position: absolute; z-index: 2; right: .75rem; bottom: .75rem; width: 2.75rem; height: 2.75rem; border: 1px solid rgba(255,255,255,.35); border-radius: 50%; background: rgba(10,10,10,.65); color: #fff; font-size: .8rem; cursor: pointer; }
+.car__pause[aria-pressed="true"] span { font-size: 0; }
+.car__pause[aria-pressed="true"] span::before { content: "▶"; font-size: .9rem; }
+@media (min-width: 900px) { .car__pause { right: 0; } }
+@media (max-width: 599px) {
+  .app__shots { grid-template-columns: 1fr; justify-items: center; }
+  .phone { width: min(100%, 21rem); }
+  .app__credit { text-align: center; }
+}
+
+/* Trainingsschema-pagina */
+.plan__grid { display: grid; gap: clamp(2rem, 5vw, 4rem); }
+.plan__includes { margin-top: 1.5rem; }
+.plan__steps { list-style: none; padding: 0; margin: 2rem 0 1.5rem; display: grid; gap: 1.1rem; }
+.plan__steps li { display: grid; grid-template-columns: 2.25rem 1fr; gap: .9rem; align-items: start; }
+.plan__n { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--accent); color: #0a0a0a; font: 700 1rem/1 var(--f-label); }
+.plan__steps p { color: var(--soft); margin-top: .25rem; }
+.plan__form { padding: clamp(1.25rem, 3.4vw, 2rem); background: var(--surface); align-self: start; }
+.plan__form h2 { margin-bottom: 1rem; }
+.check-field { display: flex; gap: .6rem; align-items: flex-start; margin: .8rem 0; font-size: .92rem; color: var(--soft); }
+.check-field input { margin-top: .2rem; width: 1.1rem; height: 1.1rem; flex: none; accent-color: var(--accent); }
+@media (min-width: 900px) { .plan__grid { grid-template-columns: 1fr 1.05fr; } .plan__form { position: sticky; top: calc(var(--header-h) + 1rem); } }
