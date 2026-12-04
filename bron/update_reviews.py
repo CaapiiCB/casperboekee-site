@@ -43,10 +43,15 @@ def main():
         if not place_id:
             res = call("POST", "https://places.googleapis.com/v1/places:searchText", KEY, "places.id,places.displayName",
                        {"textQuery": QUERY})
-            if not res.get("places"):
-                print("Bedrijf niet gevonden.")
+            # Alleen het bedrijf met precies deze naam, nooit "het eerste resultaat" (dat kan een andere gym zijn).
+            hits = [p for p in res.get("places", [])
+                    if "casper boekee" in ((p.get("displayName") or {}).get("text") or "").lower()]
+            if not hits:
+                print("Bedrijf 'Casper Boekee' niet gevonden; niets aangepast. Gevonden:",
+                      [(p.get("displayName") or {}).get("text") for p in res.get("places", [])][:5])
                 return 1
-            place_id = res["places"][0]["id"]
+            place_id = hits[0]["id"]
+            print("Gevonden:", hits[0]["displayName"]["text"])
         r = call("GET", f"https://places.googleapis.com/v1/places/{place_id}?languageCode=nl", KEY,
                  "rating,userRatingCount,reviews")
     except urllib.error.HTTPError as e:
