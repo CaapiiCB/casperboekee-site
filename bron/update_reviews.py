@@ -15,7 +15,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 FILE = HERE / "reviews.json"
 KEY = os.environ.get("GOOGLE_PLACES_KEY", "").strip()
-QUERY = "Casper Boekee Personal Training Amsterdam"
+QUERY = "Casper Boekee Personal Training"
 MAX_REVIEWS = 12
 
 
@@ -42,7 +42,7 @@ def main():
     try:
         if not place_id:
             res = call("POST", "https://places.googleapis.com/v1/places:searchText", KEY, "places.id,places.displayName",
-                       {"textQuery": QUERY})
+                       {"textQuery": QUERY, "includePureServiceAreaBusinesses": True})
             # Alleen het bedrijf met precies deze naam, nooit "het eerste resultaat" (dat kan een andere gym zijn).
             hits = [p for p in res.get("places", [])
                     if "casper boekee" in ((p.get("displayName") or {}).get("text") or "").lower()]
