@@ -39,7 +39,7 @@
     <button type="button" class="car__pause" aria-pressed="false" aria-label="{{ t.car_pause }}" data-play="{{ t.car_play }}" data-pause="{{ t.car_pause }}"><span aria-hidden="true">❚❚</span></button>
     <div class="car" data-auto>
       <ul class="car__track">
-        {%- for n in ['n-carry', 'g-elbowside', 'n-ohpress', 'g-gloveclose', 'n-lunge', 'g-clinch', 'n-cable', 'g-elbowcorner', 'n-lungecue', 'n-spotwide', 'g-intense', 'n-observe', 'n-cablesmile', 'n-cue', 'n-reps', 'n-overhead', 'n-back'] %}
+        {%- for n in ['n-carry', 'g-elbowside', 'n-ohpress', 'g-gloveclose', 'n-lunge', 'n-guard', 'n-cable', 'g-elbowcorner', 'n-lungecue', 'n-spotwide', 'g-intense', 'n-observe', 'n-cablesmile', 'n-cue', 'n-reps', 'n-overhead', 'n-back'] %}
         <li class="car__item">{{ m.img(n, t.gallery_alts[n], '(min-width: 900px) 24rem, 70vw') }}</li>
         {%- endfor %}
       </ul>
@@ -57,7 +57,7 @@
         </div>
       </a>
       <a class="svc" href="{{ href('muay-thai') }}">
-        <div class="svc__media">{{ m.img('card-mt', t.services.mt.alt, '(min-width: 900px) 50vw, 100vw') }}</div>
+        <div class="svc__media">{{ m.img('g-smile', t.gallery_alts['g-smile'], '(min-width: 900px) 50vw, 100vw') }}</div>
         <div class="svc__body">
           <p class="svc__sub">{{ t.services.mt.sub }}</p>
           <h3 class="h-lg">{{ t.services.mt.title }}</h3>
@@ -166,8 +166,7 @@
       <li class="g g--a">{{ m.img('g-elbowside', t.gallery_alts['g-elbowside'], '(min-width: 900px) 36vw, 82vw') }}</li>
       <li class="g g--b">{{ m.img('g-gloveclose', t.gallery_alts['g-gloveclose'], '(min-width: 900px) 36vw, 82vw') }}</li>
       <li class="g g--tall">{{ m.img('g-intense', t.gallery_alts['g-intense'], '(min-width: 900px) 26vw, 60vw') }}</li>
-      <li class="g g--c">{{ m.img('g-elbowcorner', t.gallery_alts['g-elbowcorner'], '(min-width: 900px) 36vw, 82vw') }}</li>
-      <li class="g g--d">{{ m.img('g-clinch', t.gallery_alts['g-clinch'], '(min-width: 900px) 36vw, 82vw') }}</li>
+      <li class="g g--c g--wide">{{ m.img('g-elbowcorner', t.gallery_alts['g-elbowcorner'], '(min-width: 900px) 36vw, 82vw') }}</li>
     </ul>
   </div>
   {{ m.credit() }}

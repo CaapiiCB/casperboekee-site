@@ -547,3 +547,5 @@ h3 .badge { margin-left: .5rem; position: relative; top: -.15em; }
 .check-field { display: flex; gap: .6rem; align-items: flex-start; margin: .8rem 0; font-size: .92rem; color: var(--soft); }
 .check-field input { margin-top: .2rem; width: 1.1rem; height: 1.1rem; flex: none; accent-color: var(--accent); }
 @media (min-width: 900px) { .plan__grid { grid-template-columns: 1fr 1.05fr; } .plan__form { position: sticky; top: calc(var(--header-h) + 1rem); } }
+
+@media (min-width: 900px) { .g--wide { grid-column: 1 / span 2; aspect-ratio: 5 / 2; } .g--wide img { object-position: 50% 20%; } }
