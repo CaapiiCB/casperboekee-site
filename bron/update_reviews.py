@@ -27,7 +27,12 @@ def call(method, url, key, mask, body=None):
         return json.load(r)
 
 
+MIN_CHARS = 45  # te korte reviews (één regel) slaan we over
+
+
 def short_name(full):
+    full = full.strip()
+    full = full[:1].upper() + full[1:]
     parts = full.split()
     if len(parts) < 2:
         return full
@@ -59,21 +64,24 @@ def main():
         return 1
     data = json.loads(FILE.read_text()) if FILE.exists() else {"reviews": []}
     old = data.get("reviews", [])
-    known = {(x.get("name"), (x.get("text") or "")[:40]) for x in old}
+    known = {(x.get("text") or "")[:40].lower() for x in old}
     new = []
     for g in r.get("reviews", []):
         text = ((g.get("originalText") or g.get("text") or {}).get("text") or "").strip()
-        if g.get("rating", 0) < 4 or not text:
+        if g.get("rating", 0) < 4 or len(text) < MIN_CHARS:
             continue
         name = short_name((g.get("authorAttribution") or {}).get("displayName", "Google-gebruiker"))
-        if (name, text[:40]) in known:
+        if text[:40].lower() in known:
             continue
         new.append({"name": name, "text": text, "stars": int(g.get("rating", 5)), "source": "google",
                     "time": g.get("publishTime", "")})
     rating = r.get("rating")
     data["rating"] = f"{rating:.1f}" if isinstance(rating, (int, float)) else data.get("rating", "")
     data["count"] = r.get("userRatingCount", data.get("count", 0))
-    data["reviews"] = (sorted(new, key=lambda x: x.get("time") or "", reverse=True) + old)[:MAX_REVIEWS]
+    # Vastgezette favorieten (pinned) blijven bovenaan, daarna de nieuwste.
+    pinned = [x for x in old if x.get("pinned")]
+    rest = sorted(new, key=lambda x: x.get("time") or "", reverse=True) + [x for x in old if not x.get("pinned")]
+    data["reviews"] = (pinned + rest)[:MAX_REVIEWS]
     data["updated"] = date.today().isoformat()
     FILE.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     print(f"Score {data['rating']} · {data['count']} reviews · {len(new)} nieuw")
