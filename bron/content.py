@@ -544,7 +544,7 @@ NL = {
         "mt": {
             "title": "Muay Thai",
             "sub": "Techniek & padwork",
-            "text": "Leer authentiek, traditioneel Muay Thai en verfijn je techniek. Van je eerste jab tot fightconditie.",
+            "text": "Leer authentiek, traditioneel Muay Thai en verfijn je techniek. Van je eerste jab tot gevorderde techniek.",
             "meta": "60 min · 1-op-1",
             "link": "Meer over Muay Thai",
             "alt": "Trap-oefening op de pads tijdens een Muay Thai-training",
