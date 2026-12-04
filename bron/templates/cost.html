@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% import "macros.html" as m with context %}
+{% set d = t.cost %}
+{% block main %}
+<div class="page-top"></div>
+<article class="section prose-page">
+  <div class="wrap wrap--narrow">
+    <p class="eyebrow">{{ d.eyebrow }}</p>
+    <h1 class="h-xl">{{ d.h1 }}</h1>
+    <p class="lead">{{ d.lead }}</p>
+    {%- for title, paras in d.sections %}
+    <h2 class="h-md">{{ title }}</h2>
+    {%- if loop.index in (1, 2, 5) %}
+    <ul class="checks">
+      {%- for p in paras %}
+      <li>{{ p }}</li>
+      {%- endfor %}
+    </ul>
+    {%- else %}
+    {%- for p in paras %}
+    <p>{{ p }}</p>
+    {%- endfor %}
+    {%- endif %}
+    {%- endfor %}
+    <div class="prose-page__links">
+      <p class="eyebrow">{{ d.links_h }}</p>
+      <p><a href="{{ href('personal-training') }}">{{ t.nav['personal-training'] }}</a> · <a href="{{ href('muay-thai') }}">{{ t.nav['muay-thai'] }}</a> · <a href="{{ href('personal-training-at-home') }}">{{ t.lp['personal-training-at-home'].h1 }}</a> · <a href="{{ href('training-plan') }}">{{ t.prices.plan.title }}</a> · <a href="{{ href('terms') }}">{{ t.footer.terms }}</a></p>
+    </div>
+  </div>
+</article>
+{{ m.prices() }}
+{{ m.reviews() }}
+{{ m.faq(d.faq) }}
+{{ m.cta_band() }}
+{% endblock %}

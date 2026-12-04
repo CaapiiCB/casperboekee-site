@@ -37,6 +37,7 @@ PAGES = {  # pagina -> sjabloon
     "pain-free-strength": "lp.html",
     "personal-training-at-home": "lp.html",
     "training-plan": "plan.html",
+    "personal-trainer-cost-amsterdam": "cost.html",
 }
 
 # Oude Wix-adressen -> nieuwe pagina (alleen in de echte site)
@@ -128,7 +129,22 @@ def jsonld(lang, page, t):
         "muay-thai": t["mt"]["faq"],
         "faq": [k for _, ks in t["faq_page"]["groups"] for k in ks if SITE["show_scan"] or k != "scan_what"],
         **{k: v["faq"] for k, v in t["lp"].items()},
+        "personal-trainer-cost-amsterdam": t["cost"]["faq"],
     }.get(page)
+    if page == "personal-trainer-cost-amsterdam":
+        graph.append({
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": t["cost"]["h1"],
+            "description": t["cost"]["meta_desc"],
+            "inLanguage": lang,
+            "url": abs_url(lang, page),
+            "image": SITE["base_url"] + "assets/img/" + IMG_PREFIX + "og.jpg",
+            "author": {"@type": "Person", "name": SITE["person"], "url": abs_url(lang, "about")},
+            "publisher": {"@id": SITE["base_url"] + "#business"},
+            "datePublished": "2026-12-04",
+            "dateModified": "2026-12-04",
+        })
     if faq_keys:
         graph.append({
             "@context": "https://schema.org",

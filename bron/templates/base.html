@@ -109,6 +109,7 @@
       {%- for k, v in t.lp.items() %}
       <a href="{{ href(k) }}">{{ v.h1 }}</a>
       {%- endfor %}
+      <a href="{{ href('personal-trainer-cost-amsterdam') }}">{{ t.cost.nav }}</a>
     </nav>
     <div class="site-footer__contact">
       <a href="mailto:{{ site.email }}" data-goatcounter-click="email">{{ site.email }}</a>

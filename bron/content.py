@@ -1512,3 +1512,88 @@ for _L in (EN, NL):
         _L["meta"][_k] = {"title": _v["meta_title"], "desc": _v["meta_desc"]}
 
 LANGS = {"en": EN, "nl": NL}
+
+# ---------------------------------------------------------------------------
+# Artikel: wat kost een personal trainer in Amsterdam? (SEO-pagina)
+EN["cost"] = {
+    "eyebrow": "Prices · Amsterdam",
+    "h1": "What does a personal trainer cost in Amsterdam?",
+    "lead": "Short answer: a 60-minute 1-on-1 session with an independent personal trainer in Amsterdam usually costs somewhere between €40 and €120. With me it's €95 for a single session, or €850 for 10 sessions (€85 per session). Below I explain where the differences come from and what you get for that price.",
+    "sections": [
+        ("Why prices differ so much", [
+            "Experience and education. A trainer who has just started often charges less than someone with years of experience and extra certifications.",
+            "Specialisation. Training for a specific goal, such as Muay Thai, strength training with complaints or training for seniors, asks more knowledge than a standard gym session.",
+            "What's included. Some trainers only charge for the hour on the floor. Others include an intake, assessments, a training plan and progress tests. Always check what you actually get.",
+            "Session length and format. 30 or 45 minutes is cheaper per session than a full hour. Duo or small-group training is cheaper per person, but less personal.",
+            "Location. Training in a gym, at a studio or at your home makes a difference in costs, for example because of rent or travel time.",
+        ]),
+        ("What you pay with me", [
+            "Single session: €95 for 60 minutes, 1-on-1.",
+            "10-session pass: €850, so €85 per session and €100 cheaper than 10 single sessions. The pass is valid for 6 months.",
+            "Training at home in Amsterdam: same prices, travel time within Amsterdam included.",
+            "Training plan without PT: €35 one-off, if you prefer to train on your own.",
+            "All prices include 21% VAT. The first meeting of 30 minutes is free and without obligation.",
+        ]),
+        ("What's included", [
+            "With the 10-session pass you get an assessment at the start, a personal training plan and re-tests along the way, so you can see your progress in numbers. You also get access to my coaching app, where your plan and progress are kept.",
+            "Every session is 1-on-1. You choose Muay Thai, Functional Strength or a mix of both. I adjust the training to your level and to any complaints you have.",
+        ]),
+        ("Is a personal trainer worth the money?", [
+            "That depends on what you want. If you train regularly but don't make progress, want to learn a technique properly, or want to start again safely after a period of complaints or inactivity, a trainer helps you avoid mistakes and keep going.",
+            "Tip: start with a free intro and a few sessions. Then decide whether a package suits you. A package is cheaper per session, but only if you actually use it.",
+        ]),
+        ("How to choose a personal trainer", [
+            "Ask what's included in the price: intake, plan, tests, contact between sessions.",
+            "Check qualifications and read reviews from other clients.",
+            "Ask about the cancellation policy and how long a package is valid.",
+            "Book an intro and see whether it clicks. A good trainer asks about your goal before talking about prices.",
+        ]),
+    ],
+    "links_h": "Read more",
+    "faq": ["price", "pay", "valid", "cancel", "how_often"],
+    "meta_title": "What Does a Personal Trainer Cost in Amsterdam? | Casper Boekee",
+    "meta_desc": "What a personal trainer costs in Amsterdam, why prices differ and what's included. Single session €95, 10 sessions €850 (incl. VAT). Free 30-minute intro.",
+    "nav": "What does a personal trainer cost?",
+}
+NL["cost"] = {
+    "eyebrow": "Prijzen · Amsterdam",
+    "h1": "Wat kost een personal trainer in Amsterdam?",
+    "lead": "Kort antwoord: een 1-op-1 sessie van 60 minuten bij een zelfstandige personal trainer in Amsterdam kost meestal ergens tussen de €40 en €120. Bij mij is dat €95 voor een losse sessie, of €850 voor 10 sessies (€85 per sessie). Hieronder leg ik uit waar de verschillen vandaan komen en wat je voor dat geld krijgt.",
+    "sections": [
+        ("Waarom de prijzen zo verschillen", [
+            "Ervaring en opleiding. Een trainer die net begint, vraagt vaak minder dan iemand met jaren ervaring en extra certificaten.",
+            "Specialisatie. Trainen voor een specifiek doel, zoals Muay Thai, krachttraining met klachten of training voor ouderen, vraagt meer kennis dan een standaard sportschoolsessie.",
+            "Wat er inbegrepen is. Sommige trainers rekenen alleen het uur op de vloer. Anderen rekenen ook een intake, metingen, een trainingsplan en voortgangstests mee. Kijk dus altijd wat je echt krijgt.",
+            "Duur en vorm van de sessie. 30 of 45 minuten is per sessie goedkoper dan een vol uur. Duo- of groepstraining is per persoon goedkoper, maar minder persoonlijk.",
+            "Locatie. Trainen in een sportschool, in een studio of bij je thuis maakt verschil in kosten, bijvoorbeeld door huur of reistijd.",
+        ]),
+        ("Wat je bij mij betaalt", [
+            "Losse sessie: €95 voor 60 minuten, 1-op-1.",
+            "10-rittenkaart: €850, dus €85 per sessie en €100 goedkoper dan 10 losse sessies. De kaart is 6 maanden geldig.",
+            "Training aan huis in Amsterdam: zelfde prijzen, reistijd binnen Amsterdam inbegrepen.",
+            "Trainingsschema zonder PT: eenmalig €35, als je liever zelf traint.",
+            "Alle prijzen zijn inclusief 21% btw. De eerste kennismaking van 30 minuten is gratis en vrijblijvend.",
+        ]),
+        ("Wat er inbegrepen is", [
+            "Bij de 10-rittenkaart krijg je een assessment bij de start, een persoonlijk trainingsplan en hertests onderweg, zodat je je vooruitgang in cijfers ziet. Je krijgt ook toegang tot mijn coaching-app, waarin je plan en je progressie bijgehouden worden.",
+            "Elke sessie is 1-op-1. Je kiest Muay Thai, Functional Strength of een mix van allebei. Ik stem de training af op jouw niveau en op eventuele klachten.",
+        ]),
+        ("Is een personal trainer het geld waard?", [
+            "Dat hangt af van wat je wilt. Train je wel, maar kom je niet vooruit, wil je een techniek goed leren, of wil je na een periode met klachten of weinig bewegen veilig opnieuw beginnen? Dan helpt een trainer je fouten te voorkomen en vol te houden.",
+            "Tip: begin met een gratis kennismaking en een paar sessies. Kies daarna of een pakket bij je past. Een pakket is per sessie goedkoper, maar alleen als je het ook echt gebruikt.",
+        ]),
+        ("Zo kies je een personal trainer", [
+            "Vraag wat er in de prijs zit: intake, plan, tests, contact tussen de sessies.",
+            "Check de opleiding en lees reviews van andere klanten.",
+            "Vraag naar de afzegregels en hoe lang een pakket geldig is.",
+            "Plan een kennismaking en kijk of het klikt. Een goede trainer vraagt eerst naar je doel en praat pas daarna over prijzen.",
+        ]),
+    ],
+    "links_h": "Lees verder",
+    "faq": ["price", "pay", "valid", "cancel", "how_often"],
+    "meta_title": "Wat kost een personal trainer in Amsterdam? | Casper Boekee",
+    "meta_desc": "Wat kost een personal trainer in Amsterdam, waarom verschillen prijzen en wat zit erbij? Losse sessie €95, 10 sessies €850 (incl. btw). Gratis kennismaking.",
+    "nav": "Wat kost een personal trainer?",
+}
+for _L in (EN, NL):
+    _L["meta"]["personal-trainer-cost-amsterdam"] = {"title": _L["cost"]["meta_title"], "desc": _L["cost"]["meta_desc"]}

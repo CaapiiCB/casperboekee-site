@@ -103,6 +103,9 @@
       {%- endif %}
       <p>{{ t.prices.vat }} {{ t.prices.pay }}</p>
       <p>{{ t.prices.valid }} <a href="{{ href('terms') }}">{{ t.prices.terms_link }}</a></p>
+      {%- if page != 'personal-trainer-cost-amsterdam' %}
+      <p><a href="{{ href('personal-trainer-cost-amsterdam') }}">{{ t.cost.nav }}</a></p>
+      {%- endif %}
     </div>
     <div class="price-cta">
       <p>{{ t.prices.start }}</p>
