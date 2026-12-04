@@ -20,11 +20,12 @@ JOBS = {
     'n-lunge':      ('36a6c316', 0.1667),  # IMG_0265 lunge met Bulgarian bag
     'n-cable':      ('85e4421c', 0.10),    # IMG_9825 kabel bijstellen
     'n-lungecue':   ('ba97a011', 0.1667),  # IMG_0280 lunge, coaching op ooghoogte
-    'n-bottle':     ('7fac0f4b', 0.10),    # IMG_0195 bidon, lach
     # Personal training-pagina
     'n-spot':       ('7ee8fdf1', 0.08),    # IMG_9737 spotten dumbbell press
     'n-cablesmile': ('1f547ff3', 0.12),    # IMG_9821 kabel, lach
     'n-cue':        ('920f6658', 0.08),    # IMG_9733 cue bij dumbbell press
+    'n-spotwide':   ('730ac92f', ('x', 0.24)), # IMG_9748 spotten, liggend bijgesneden
+    'n-stretch':    ('6a3958cb', 0.12),    # IMG_0312 stretch-rek
     # Muay Thai-pagina
     'n-guard':      ('ce4b8014', 0.05),    # IMG_01792 guard omhoog
     'n-back':       ('536b98cc', 0.15),    # IMG_9922 rugprint met kettlebells

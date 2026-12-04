@@ -219,11 +219,11 @@
 {%- endif %}
 {%- endmacro %}
 
-{% macro portrait_gallery(names) -%}
+{% macro portrait_gallery(names, cols=3) -%}
 <div class="gallery__scroller">
-  <ul class="gallery__grid gallery__grid--three gallery__grid--port">
+  <ul class="gallery__grid {{ 'gallery__grid--four' if cols == 4 else 'gallery__grid--three' }} gallery__grid--port">
     {%- for n in names %}
-    <li class="g">{{ img(n, t.gallery_alts[n], '(min-width: 900px) 33vw, 72vw') }}</li>
+    <li class="g">{{ img(n, t.gallery_alts[n], '(min-width: 900px) ' ~ (25 if cols == 4 else 33) ~ 'vw, 72vw') }}</li>
     {%- endfor %}
   </ul>
 </div>
