@@ -2,7 +2,7 @@
 {% import "macros.html" as m with context %}
 {% set d = t.lp[page] %}
 {% block main %}
-{{ m.page_hero(d.eyebrow, d.h1, d.sub, d.lead, d.img, d.hero_alt) }}
+{{ m.page_hero(d.eyebrow, d.h1, d.sub, d.lead, d.img, d.hero_alt, d.get('badge')) }}
 
 <section class="section">
   <div class="wrap">

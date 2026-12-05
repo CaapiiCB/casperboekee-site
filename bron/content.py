@@ -1477,7 +1477,7 @@ NL["faq"]["items"]["home_need"] = ("Wat heb ik thuis nodig?", "Een vrije plek va
 EN["lp"]["personal-training-at-home"] = {
     "eyebrow": "Personal training · at home", "h1": "Personal training at home", "sub": "For seniors and anyone who prefers not to go to a gym",
     "lead": "Stay strong, mobile and independent, without travelling to a gym. I come to your home in Amsterdam with everything we need.",
-    "hero_alt": "Casper Boekee smiling during a coaching session", "img": "n-smile",
+    "hero_alt": "Casper Boekee smiling during a coaching session", "img": "n-smile", "badge": "€95 per session · €850 for 10 · travel included",
     "why_eyebrow": "Why at home", "why_h": "Training that fits your daily life",
     "why": [["No travel, no crowds", "We train in your own living room, at a time that suits you."], ["Built up calmly", "We start at your level and build up step by step, with attention to safety."], ["I bring the equipment", "Bands, light weights and a mat. You don't need to buy anything."], ["Aimed at daily life", "We work on getting up from a chair, climbing stairs, lifting and balance."]],
     "who_eyebrow": "Who it's for", "who_h": "This is for you if",
@@ -1491,7 +1491,7 @@ EN["lp"]["personal-training-at-home"] = {
 NL["lp"]["personal-training-at-home"] = {
     "eyebrow": "Personal training · aan huis", "h1": "Personal training aan huis", "sub": "Voor ouderen en iedereen die liever niet naar de sportschool gaat",
     "lead": "Sterk, soepel en zelfstandig blijven, zonder naar een sportschool te hoeven. Ik kom bij je thuis in Amsterdam, met al het materiaal dat we nodig hebben.",
-    "hero_alt": "Casper Boekee lacht tijdens een coachingsessie", "img": "n-smile",
+    "hero_alt": "Casper Boekee lacht tijdens een coachingsessie", "img": "n-smile", "badge": "€95 per sessie · €850 voor 10 · reistijd inbegrepen",
     "why_eyebrow": "Waarom aan huis", "why_h": "Trainen dat past bij je dagelijks leven",
     "why": [["Geen reistijd, geen drukte", "We trainen gewoon in je eigen woonkamer, op een moment dat jou uitkomt."], ["Rustig opgebouwd", "We beginnen op jouw niveau en bouwen stap voor stap op, met aandacht voor veiligheid."], ["Ik neem het materiaal mee", "Banden, lichte gewichten en een mat. Je hoeft niets te kopen."], ["Gericht op het dagelijks leven", "We werken aan opstaan uit een stoel, traplopen, tillen en balans."]],
     "who_eyebrow": "Voor wie", "who_h": "Dit is voor jou als",
