@@ -189,7 +189,7 @@
     var ex = step.querySelector('.quiz__extra');
     if (!ex) return false;
     var sel = step.querySelector('input[type=radio]:checked');
-    var on = !!sel && ((ex.dataset.extra === 'equipment' && sel.dataset.i === '2') || (ex.dataset.extra === 'health' && sel.dataset.i === '1'));
+    var on = !!sel && ((ex.dataset.extra === 'equipment' && sel.dataset.i === '1') || (ex.dataset.extra === 'health' && sel.dataset.i === '1'));
     ex.classList.toggle('is-on', on);
     return on;
   }
@@ -219,7 +219,7 @@
     if (days) rows.push([d.lSchedule, split[days.value] + (min ? ' · ' + min.value : '')]);
     rows.push([d.lPhases, d.phases]);
     if (lvl) rows.push([d.lLevel, levels[+lvl.dataset.i]]);
-    if (where) rows.push([d.lWhere, where.value + (where.dataset.i === '2' && eq ? ' (' + eq + ')' : '')]);
+    if (where) rows.push([d.lWhere, where.value + (where.dataset.i === '1' && eq ? ' (' + eq + ')' : '')]);
     if (h && h.dataset.i === '1') rows.push([d.lHealth, d.health]);
     var sd = form.querySelector('[data-stat="days"]'), sm = form.querySelector('[data-stat="min"]');
     if (sd && days) sd.textContent = days.value + '×';
