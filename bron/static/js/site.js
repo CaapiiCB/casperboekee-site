@@ -248,3 +248,11 @@
     });
   });
 })();
+
+/* Footer: groepen open op desktop, dicht op mobiel */
+(function () {
+  var mq = window.matchMedia('(min-width: 800px)');
+  function set() { document.querySelectorAll('[data-fopen]').forEach(function (d) { d.open = mq.matches; }); }
+  set(); if (mq.addEventListener) mq.addEventListener('change', set);
+  document.querySelectorAll('[data-fopen] > summary').forEach(function (s) { s.addEventListener('click', function (e) { if (mq.matches) e.preventDefault(); }); });
+})();

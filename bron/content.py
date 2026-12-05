@@ -1736,3 +1736,6 @@ NL["prices"]["more_label"] = "Incl. 21% btw · betaling & voorwaarden"
 
 EN["nav_group"] = "Personal training"
 NL["nav_group"] = "Personal training"
+
+EN["footer"]["menu_h"] = "Menu"
+NL["footer"]["menu_h"] = "Menu"

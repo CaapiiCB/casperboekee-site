@@ -91,29 +91,31 @@
       </a>
       <p>{{ site.name }}<br>{% if site.gym %}{{ site.gym }}, {% endif %}{% if site.street %}{{ site.street }}, {{ site.postcode }} {% endif %}{{ site.city }}</p>
     </div>
-    <nav class="site-footer__nav" aria-label="Footer">
-      <a href="{{ href('personal-training') }}">{{ t.nav['personal-training'] }}</a>
-      <a href="{{ href('muay-thai') }}">{{ t.nav['muay-thai'] }}</a>
-      {%- if site.show_scan %}
-      <a href="{{ href('performance-scan') }}">{{ t.nav['performance-scan'] }}</a>
-      {%- endif %}
-      <a href="{{ href('home', 'prices') }}">{{ t.nav['prices'] }}</a>
-      <a href="{{ href('about') }}">{{ t.nav['about'] }}</a>
-      <a href="{{ href('business') }}">{{ t.nav['business'] }}</a>
-      <a href="{{ href('method') }}">{{ t.nav['method'] }}</a>
-      <a href="{{ href('faq') }}">{{ t.nav['faq'] }}</a>
-      <a href="{{ href('contact') }}">{{ t.nav['contact'] }}</a>
-      <a href="{{ href('privacy') }}">{{ t.footer.privacy }}</a>
-      <a href="{{ href('terms') }}">{{ t.footer.terms }}</a>
-      <a href="{{ href('disclaimer') }}">Disclaimer</a>
-    </nav>
-    <nav class="site-footer__nav site-footer__more" aria-label="{{ t.footer.more_h }}">
-      <p class="site-footer__h">{{ t.footer.more_h }}</p>
-      {%- for k, v in t.lp.items() %}
-      <a href="{{ href(k) }}">{{ v.h1 }}</a>
-      {%- endfor %}
-      <a href="{{ href('personal-trainer-cost-amsterdam') }}">{{ t.cost.nav }}</a>
-    </nav>
+    <details class="fgroup" data-fopen>
+      <summary class="site-footer__h">{{ t.footer.menu_h }}</summary>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <a href="{{ href('personal-training') }}">{{ t.nav['personal-training'] }}</a>
+        <a href="{{ href('muay-thai') }}">{{ t.nav['muay-thai'] }}</a>
+        {%- if site.show_scan %}
+        <a href="{{ href('performance-scan') }}">{{ t.nav['performance-scan'] }}</a>
+        {%- endif %}
+        <a href="{{ href('home', 'prices') }}">{{ t.nav['prices'] }}</a>
+        <a href="{{ href('business') }}">{{ t.nav['business'] }}</a>
+        <a href="{{ href('about') }}">{{ t.nav['about'] }}</a>
+        <a href="{{ href('method') }}">{{ t.nav['method'] }}</a>
+        <a href="{{ href('faq') }}">{{ t.nav['faq'] }}</a>
+        <a href="{{ href('contact') }}">{{ t.nav['contact'] }}</a>
+      </nav>
+    </details>
+    <details class="fgroup" data-fopen>
+      <summary class="site-footer__h">{{ t.footer.more_h }}</summary>
+      <nav class="site-footer__nav site-footer__more" aria-label="{{ t.footer.more_h }}">
+        {%- for k, v in t.lp.items() %}
+        <a href="{{ href(k) }}">{{ v.h1 }}</a>
+        {%- endfor %}
+        <a href="{{ href('personal-trainer-cost-amsterdam') }}">{{ t.cost.nav }}</a>
+      </nav>
+    </details>
     <div class="site-footer__contact">
       <a href="mailto:{{ site.email }}" data-goatcounter-click="email">{{ site.email }}</a>
       <a href="tel:{{ site.phone_tel }}" data-goatcounter-click="phone">{{ site.phone_display }}</a>
@@ -123,6 +125,7 @@
   </div>
   <div class="wrap site-footer__legal">
     <span>© {{ site.year }} Casper Boekee. {{ t.footer.rights }}</span>
+    <span class="site-footer__legal-links"><a href="{{ href('privacy') }}">{{ t.footer.privacy }}</a> · <a href="{{ href('terms') }}">{{ t.footer.terms }}</a> · <a href="{{ href('disclaimer') }}">Disclaimer</a></span>
     {%- if site.photo_url %}
     <span>{{ t.footer.photo }}: <a href="{{ site.photo_url }}" target="_blank" rel="noopener">{{ site.photo_name }}</a></span>
     {%- endif %}
