@@ -356,7 +356,7 @@ EN = {
         "session_eyebrow": "In the gym",
         "session_h": "What a session looks like",
         "session_p": "Every session takes 60 minutes and is fully 1-on-1. We follow your plan, I coach your technique on every exercise and we keep track of your progress, so each session builds on the last.",
-        "mid_alt": "Casper Boekee guiding a client during a dumbbell press",
+        "mid_alt": "Casper Boekee checking a client's knee position during a weighted lunge",
         "faq": ["results", "one", "coaching", "where", "book", "pay"],
     },
     "mt": {
@@ -747,7 +747,7 @@ NL = {
         "session_eyebrow": "In de gym",
         "session_h": "Zo ziet een sessie eruit",
         "session_p": "Elke sessie duurt 60 minuten en is volledig 1-op-1. We volgen jouw plan, ik coach je techniek bij elke oefening en we houden je progressie bij, zodat elke sessie voortbouwt op de vorige.",
-        "mid_alt": "Casper Boekee begeleidt een klant bij een dumbbell press",
+        "mid_alt": "Casper Boekee let op de kniestand van een klant tijdens een lunge met gewicht",
         "faq": ["results", "one", "coaching", "where", "book", "pay"],
     },
     "mt": {
