@@ -1,7 +1,7 @@
 {
  "rating": "5.0",
  "count": 11,
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "reviews": [
   {
    "name": "Kaylin C.",
@@ -57,5 +57,6 @@
    "stars": 5,
    "source": "handmatig"
   }
- ]
+ ],
+ "place_id": "ChIJVUESqazrQCQR2b0s8JzrIVE"
 }
