@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% import "macros.html" as m with context %}
+{% set d = t.biz_page %}
+{% block main %}
+{{ m.page_hero(d.eyebrow, d.h1, d.sub, d.lead, 'g-elbowside', d.hero_alt, d.badge, d.cta) }}
+
+<section class="section biz" id="packages">
+  <div class="wrap">
+    {{ m.head(d.packs_eyebrow, d.packs_h) }}
+    <div class="price-grid">
+      {%- for p in t.prices.biz.packs %}
+      <article class="price{% if loop.first %} price--top{% endif %}">
+        <p class="price__tag">{{ p.tag }}</p>
+        <h3 class="h-lg biz__name">{{ p.name }}</h3>
+        <p class="biz__amt"><span class="price__amt">{{ p.amt }}</span> <span class="biz__per">{{ p.per }}<br>{{ t.prices.biz.excl }}</span></p>
+        <p class="price__meta">{{ p.meta }}</p>
+        <ul class="price__plus">
+          {%- for x in p.plus %}
+          <li>{{ m.icon('plus') }}<span>{{ x }}</span></li>
+          {%- endfor %}
+        </ul>
+      </article>
+      {%- endfor %}
+    </div>
+    <div class="price-cta">
+      <p class="biz__note">{{ t.prices.biz.note }}</p>
+      <a class="link" href="{{ cta_href }}">{{ t.prices.biz.cta }}{{ m.icon('arrow') }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    {{ m.head(d.session_eyebrow, d.session_h) }}
+    {{ m.steps(d.session) }}
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    {{ m.head(d.why_eyebrow, d.why_h) }}
+    {{ m.features(d.why) }}
+  </div>
+</section>
+
+{{ m.contact_section('h2', d.contact_eyebrow, d.contact_h, d.contact_lead, 5, d.contact_points, d.cta, d.interest_label) }}
+{% endblock %}

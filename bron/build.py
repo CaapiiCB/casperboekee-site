@@ -37,6 +37,7 @@ PAGES = {  # pagina -> sjabloon
     "pain-free-strength": "lp.html",
     "personal-training-at-home": "lp.html",
     "training-plan": "plan.html",
+    "business": "business.html",
     "personal-trainer-cost-amsterdam": "cost.html",
 }
 
@@ -168,7 +169,7 @@ def render(lang, page, template, out_rel, depth, extra=None):
         "abs_url": abs_url(lang, page) if page in PAGES else SITE["base_url"],
         "alternates": [("en", abs_url("en", page)), ("nl", abs_url("nl", page)), ("x-default", abs_url("en", page))] if page in PAGES else [],
         "lang_href": (lambda l: href(page if page in PAGES else "home", lang=l)),
-        "cta_href": href("home", "contact") if page == "home" else href("contact", "contact"),
+        "cta_href": href("home", "contact") if page == "home" else ("#contact" if page == "business" else href("contact", "contact")),
         "wa_href": SITE["whatsapp"] + "?text=" + quote(t["whatsapp_text"]),
         "jsonld": jsonld(lang, page, t) if page in PAGES else "",
         "noindex": False,

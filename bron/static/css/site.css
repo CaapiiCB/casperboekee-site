@@ -634,3 +634,13 @@ h3 .badge { margin-left: .5rem; position: relative; top: -.15em; }
 .quiz__opts--five { grid-template-columns: repeat(5, 1fr); gap: .5rem; }
 .quiz__opts--five .opt, .quiz__opts--five .opt__box { min-width: 0; }
 @media (max-width: 480px) { .quiz__opts--five { gap: .35rem; } .quiz__opts--five .opt__box { padding: .7rem .15rem; font-size: .7rem; letter-spacing: .04em; } .quiz__opts--five .opt__week { gap: 2px; } .quiz__opts--five .opt__week i { width: 4px; height: 4px; } }
+
+/* Andere opties (kaarten onder de prijzen) */
+.others { margin-top: clamp(1.5rem, 3vw, 2rem); }
+.others__h { margin-bottom: .9rem; font: 600 .9375rem/1 var(--f-label); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.others__grid { display: grid; gap: .75rem; }
+@media (min-width: 760px) { .others__grid { grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); } }
+.other { display: flex; flex-direction: column; gap: .55rem; padding: 1.4rem 1.4rem 1.25rem; background: var(--surface); border: 1px solid var(--line); color: inherit; text-decoration: none; transition: border-color .15s; }
+.other:hover { border-color: var(--accent); }
+.other p { color: var(--soft); font-size: 1rem; }
+.other .svc__meta { margin-top: auto; padding-top: .35rem; color: var(--muted); }

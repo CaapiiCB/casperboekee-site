@@ -335,7 +335,7 @@ EN = {
         "h1": "Personal Training",
         "sub": "Functional Strength",
         "lead": "Working towards stronger, fitter and moving with less pain. You train 1-on-1 with a plan built around your goal, your schedule and your body.",
-        "hero_alt": "Casper Boekee coaching a client on the pads",
+        "hero_alt": "Casper Boekee coaching a client during a kettlebell lunge",
         "feat_eyebrow": "What we work on",
         "feat_h": "Strength you can use.",
         "features": [
@@ -356,7 +356,7 @@ EN = {
         "session_eyebrow": "In the gym",
         "session_h": "What a session looks like",
         "session_p": "Every session takes 60 minutes and is fully 1-on-1. We follow your plan, I coach your technique on every exercise and we keep track of your progress, so each session builds on the last.",
-        "mid_alt": "Casper Boekee holding pads during a 1-on-1 session",
+        "mid_alt": "Casper Boekee explaining technique during a kettlebell carry",
         "faq": ["results", "one", "coaching", "where", "book", "pay"],
     },
     "mt": {
@@ -726,7 +726,7 @@ NL = {
         "h1": "Personal Training",
         "sub": "Functional Strength",
         "lead": "Werken aan sterker, fitter en bewegen met minder pijn. Je traint 1-op-1 met een plan dat past bij je doel, je agenda en je lichaam.",
-        "hero_alt": "Casper Boekee coacht een klant op de pads",
+        "hero_alt": "Casper Boekee coacht een klant tijdens een kettlebell-lunge",
         "feat_eyebrow": "Waar we aan werken",
         "feat_h": "Kracht waar je iets aan hebt.",
         "features": [
@@ -747,7 +747,7 @@ NL = {
         "session_eyebrow": "In de gym",
         "session_h": "Zo ziet een sessie eruit",
         "session_p": "Elke sessie duurt 60 minuten en is volledig 1-op-1. We volgen jouw plan, ik coach je techniek bij elke oefening en we houden je progressie bij, zodat elke sessie voortbouwt op de vorige.",
-        "mid_alt": "Casper Boekee houdt pads vast tijdens een 1-op-1 sessie",
+        "mid_alt": "Casper Boekee legt techniek uit tijdens een kettlebell carry",
         "faq": ["results", "one", "coaching", "where", "book", "pay"],
     },
     "mt": {
@@ -1117,8 +1117,8 @@ EN["lp"] = {
         "h1": "Personal trainer in Amsterdam West",
         "sub": "In Amsterdam West",
         "lead": "1-on-1 personal training in Amsterdam West. Easy to reach from Oud-West, De Baarsjes, Bos en Lommer and Nieuw-West.",
-        "hero_alt": "Casper Boekee coaching a client on the pads",
-        "img": "hero-pt",
+        "hero_alt": "Casper Boekee guiding a client's arms during a dumbbell overhead press",
+        "img": "n-ohpress",
         "why_eyebrow": "What you get",
         "why_h": "Personal training with a plan",
         "why": [
@@ -1151,8 +1151,8 @@ EN["lp"] = {
         "h1": "Stronger with less pain",
         "sub": "Strength training at your level",
         "lead": "Back, knees or shoulders not cooperating? With the right exercises and a careful build-up, you can often get stronger with less pain.",
-        "hero_alt": "Casper Boekee holding pads during a 1-on-1 session",
-        "img": "pt-mid",
+        "hero_alt": "Casper Boekee guiding a hamstring stretch",
+        "img": "n-stretch",
         "why_eyebrow": "The approach",
         "why_h": "Careful and step by step",
         "why": [
@@ -1220,8 +1220,8 @@ NL["lp"] = {
         "h1": "Personal trainer in Amsterdam West",
         "sub": "In Amsterdam West",
         "lead": "1-op-1 personal training in Amsterdam West. Goed bereikbaar vanuit Oud-West, De Baarsjes, Bos en Lommer en Nieuw-West.",
-        "hero_alt": "Casper Boekee coacht een klant op de pads",
-        "img": "hero-pt",
+        "hero_alt": "Casper Boekee begeleidt de armen van een klant bij een dumbbell overhead press",
+        "img": "n-ohpress",
         "why_eyebrow": "Wat je krijgt",
         "why_h": "Personal training met een plan",
         "why": [
@@ -1254,8 +1254,8 @@ NL["lp"] = {
         "h1": "Sterker met minder pijn",
         "sub": "Krachttraining op jouw niveau",
         "lead": "Werken je rug, knieën of schouders niet mee? Met de juiste oefeningen en een zorgvuldige opbouw kun je vaak sterker worden met minder pijn.",
-        "hero_alt": "Casper Boekee houdt pads vast tijdens een 1-op-1 sessie",
-        "img": "pt-mid",
+        "hero_alt": "Casper Boekee begeleidt een hamstringstretch",
+        "img": "n-stretch",
         "why_eyebrow": "De aanpak",
         "why_h": "Zorgvuldig en stap voor stap",
         "why": [
@@ -1512,6 +1512,37 @@ NL["prices"]["home"] = {"title": "Personal training aan huis", "text": "Voor oud
 for _L in (EN, NL):
     for _k, _v in _L["lp"].items():
         _L["meta"][_k] = {"title": _v["meta_title"], "desc": _v["meta_desc"]}
+
+EN["prices"]["other_h"] = "Other options"
+NL["prices"]["other_h"] = "Andere opties"
+EN["prices"]["plan"].update({"short": "Prefer to train on your own? Answer a few questions and I'll build your plan.", "short_meta": "PDF · 6 weeks · €35"})
+NL["prices"]["plan"].update({"short": "Liever zelf trainen? Beantwoord een paar vragen en ik stel je schema op.", "short_meta": "Pdf · 6 weken · €35"})
+EN["prices"]["home"].update({"short": "For seniors and anyone who prefers not to go to a gym. I come to your home.", "short_meta": "Same prices · within Amsterdam"})
+NL["prices"]["home"].update({"short": "Voor ouderen en wie liever niet naar de sportschool gaat. Ik kom bij je thuis.", "short_meta": "Zelfde prijzen · binnen Amsterdam"})
+EN["prices"]["biz"].update({"title_short": "For companies", "short": "Team-building and weekly bootcamps for your team.", "short_meta": "Muay Thai or functional", "cta_short": "View packages"})
+NL["prices"]["biz"].update({"title_short": "Voor bedrijven", "short": "Teambuilding en vaste bootcamps voor je team.", "short_meta": "Muay Thai of functional", "cta_short": "Bekijk de pakketten"})
+EN["biz_page"] = {
+    "eyebrow": "For companies", "h1": "Corporate training", "sub": "Team-building & bootcamps", "badge": "Team-building from €495 · weekly from €175 · excl. VAT",
+    "lead": "Muay Thai or functional bootcamps for your team: at your location or outdoors, with all equipment included.", "hero_alt": "Muay Thai padwork during a training session", "cta": "Request a quote",
+    "packs_eyebrow": "Packages", "packs_h": "Choose what fits your team",
+    "session_eyebrow": "A session", "session_h": "What 60 minutes look like",
+    "session": [["Warm-up in pairs", "Mobility and short partner games, so colleagues work together straight away."], ["Muay Thai technique", "Jab, cross, knee and kick on the pads, taking turns in pairs. No sparring."], ["Team circuit", "Teams of 3–4 rotate past stations: pads, strength, sprint and core, with points per team."], ["Team challenge and cool-down", "A shared goal for the whole group, then stretching and one practical tip for the office."]],
+    "why_eyebrow": "Practical", "why_h": "Easy to organise",
+    "why": [["At your location or outdoors", "In a meeting room, the car park or a park nearby. No venue? We'll find one together."], ["All equipment included", "I bring gloves, pads, bands and everything else we need."], ["For every level", "Everyone joins at their own pace, from first-timers to sporty colleagues."], ["Safe", "Participants fill in a short health check beforehand, so I can take complaints into account."]],
+    "contact_eyebrow": "Quote", "contact_h": "Request a quote", "contact_points": ["Proposal within 1 working day", "Amsterdam and surroundings", "Prices excl. VAT"], "interest_label": "What are you interested in?", "contact_lead": "Tell me how many people, which package and where you'd like to train. You'll receive a proposal within 1 working day.",
+}
+NL["biz_page"] = {
+    "eyebrow": "Voor bedrijven", "h1": "Bedrijfstrainingen", "sub": "Teambuilding & bootcamps", "badge": "Teambuilding vanaf €495 · wekelijks vanaf €175 · excl. btw",
+    "lead": "Muay Thai of functionele bootcamps voor je team: op jullie locatie of buiten, met al het materiaal inbegrepen.", "hero_alt": "Muay Thai-padwork tijdens een training", "cta": "Vraag een offerte aan",
+    "packs_eyebrow": "Pakketten", "packs_h": "Kies wat bij je team past",
+    "session_eyebrow": "Een training", "session_h": "Zo zien 60 minuten eruit",
+    "session": [["Warming-up in duo's", "Mobiliteit en korte partnerspelletjes, zodat collega's meteen samenwerken."], ["Muay Thai-techniek", "Jab, cross, knie en trap op de pads, om de beurt in duo's. Geen sparring."], ["Teamcircuit", "Teams van 3–4 rouleren langs stations: pads, kracht, sprint en core, met punten per team."], ["Teamchallenge en cooling-down", "Een gezamenlijk doel voor de hele groep, daarna stretchen en één praktische tip voor op kantoor."]],
+    "why_eyebrow": "Praktisch", "why_h": "Makkelijk te regelen",
+    "why": [["Op jullie locatie of buiten", "In een vergaderzaal, op het parkeerterrein of in een park in de buurt. Geen ruimte? Dan zoeken we samen iets."], ["Alle materiaal inbegrepen", "Ik neem handschoenen, pads, banden en de rest mee."], ["Voor elk niveau", "Iedereen doet mee in zijn eigen tempo, van beginners tot sportieve collega's."], ["Veilig", "Deelnemers vullen vooraf een korte gezondheidscheck in, zodat ik rekening kan houden met klachten."]],
+    "contact_eyebrow": "Offerte", "contact_h": "Vraag een offerte aan", "contact_points": ["Voorstel binnen 1 werkdag", "Amsterdam en omgeving", "Prijzen excl. btw"], "interest_label": "Waar heb je interesse in?", "contact_lead": "Laat weten met hoeveel mensen, welk pakket en waar jullie willen trainen. Binnen 1 werkdag krijg je een voorstel.",
+}
+EN["meta"]["business"] = {"title": "Corporate Training & Team-building Bootcamps Amsterdam | Casper Boekee", "desc": "Muay Thai and functional bootcamps for companies in Amsterdam. Team-building from €495, weekly bootcamps from €175 per session (excl. VAT). Equipment included."}
+NL["meta"]["business"] = {"title": "Bedrijfstrainingen & teambuilding-bootcamps Amsterdam | Casper Boekee", "desc": "Muay Thai en functionele bootcamps voor bedrijven in Amsterdam. Teambuilding vanaf €495, vaste bootcamp vanaf €175 per les (excl. btw). Materiaal inbegrepen."}
 
 LANGS = {"en": EN, "nl": NL}
 
