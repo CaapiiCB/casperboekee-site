@@ -648,3 +648,4 @@ h3 .badge { margin-left: .5rem; position: relative; top: -.15em; }
 .other .svc__meta { margin-top: auto; padding-top: .35rem; color: var(--muted); }
 .phero__media img[src*="-n-carry-"] { object-position: 50% 20%; }
 @media (max-width: 899px) { .app__list { gap: .9rem; margin-top: 1.25rem; } }
+.phero__media img[src*="-n-mobility-"] { object-position: 50% 0%; }

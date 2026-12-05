@@ -1637,3 +1637,16 @@ EN["lp"]["personal-training-at-home"]["mid"] = "n-cablesmile"
 NL["lp"]["personal-training-amsterdam-west"]["mid"] = "n-cue"
 NL["lp"]["pain-free-strength"]["mid"] = "n-observe"
 NL["lp"]["personal-training-at-home"]["mid"] = "n-cablesmile"
+
+EN["gallery_alts"]["n-mobility"] = 'Casper Boekee coaching a laughing client during a mobility exercise with a stick'
+EN["gallery_alts"]["n-latpull"] = "Casper Boekee guiding a client's arms during a lat pulldown"
+EN["gallery_alts"]["n-overheadsmile"] = 'A client laughing during an overhead exercise with Casper Boekee'
+EN["gallery_alts"]["n-squatfront"] = 'Casper Boekee demonstrating a barbell squat to a client'
+EN["gallery_alts"]["n-squatlow"] = 'Casper Boekee demonstrating the bottom of a barbell squat'
+EN["gallery_alts"]["n-backpress"] = 'Casper Boekee supporting a client during a seated dumbbell press'
+NL["gallery_alts"]["n-mobility"] = 'Casper Boekee coacht een lachende klant bij een mobiliteitsoefening met een stok'
+NL["gallery_alts"]["n-latpull"] = 'Casper Boekee begeleidt de armen van een klant bij de lat pulldown'
+NL["gallery_alts"]["n-overheadsmile"] = 'Een klant lacht tijdens een overhead-oefening met Casper Boekee'
+NL["gallery_alts"]["n-squatfront"] = 'Casper Boekee doet een barbell squat voor aan een klant'
+NL["gallery_alts"]["n-squatlow"] = 'Casper Boekee laat het diepste punt van een barbell squat zien'
+NL["gallery_alts"]["n-backpress"] = 'Casper Boekee ondersteunt een klant bij een zittende dumbbell press'
