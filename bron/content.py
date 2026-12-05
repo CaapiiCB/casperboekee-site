@@ -1653,3 +1653,6 @@ NL["gallery_alts"]["n-backpress"] = 'Casper Boekee ondersteunt een klant bij een
 
 EN["nav"]["business"] = "For companies"
 NL["nav"]["business"] = "Bedrijven"
+
+EN["pt"]["home_link"] = "Prefer to train at home? I come to you"
+NL["pt"]["home_link"] = "Liever thuis trainen? Ik kom ook bij je thuis"
