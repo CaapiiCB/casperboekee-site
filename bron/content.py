@@ -1532,7 +1532,7 @@ EN["biz_page"] = {
     "contact_eyebrow": "Quote", "contact_h": "Request a quote", "contact_points": ["Proposal within 1 working day", "Amsterdam and surroundings", "Prices excl. VAT"], "interest_label": "What are you interested in?", "contact_lead": "Tell me how many people, which package and where you'd like to train. You'll receive a proposal within 1 working day.",
 }
 NL["biz_page"] = {
-    "eyebrow": "Voor bedrijven", "h1": "Bedrijfstrainingen", "sub": "Teambuilding & bootcamps", "badge": "Teambuilding vanaf €495 · wekelijks vanaf €175 · excl. btw",
+    "eyebrow": "Voor bedrijven", "h1": "Bedrijfs\u00adtrainingen", "sub": "Teambuilding & bootcamps", "badge": "Teambuilding vanaf €495 · wekelijks vanaf €175 · excl. btw",
     "lead": "Muay Thai of functionele bootcamps voor je team: op jullie locatie of buiten, met al het materiaal inbegrepen.", "hero_alt": "Muay Thai-padwork tijdens een training", "cta": "Vraag een offerte aan",
     "packs_eyebrow": "Pakketten", "packs_h": "Kies wat bij je team past",
     "session_eyebrow": "Een training", "session_h": "Zo zien 60 minuten eruit",
