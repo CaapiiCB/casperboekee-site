@@ -335,7 +335,7 @@ EN = {
         "h1": "Personal Training",
         "sub": "Functional Strength",
         "lead": "Working towards stronger, fitter and moving with less pain. You train 1-on-1 with a plan built around your goal, your schedule and your body.",
-        "hero_alt": "Casper Boekee coaching a client during a kettlebell lunge",
+        "hero_alt": "Casper Boekee explaining technique during a kettlebell carry",
         "feat_eyebrow": "What we work on",
         "feat_h": "Strength you can use.",
         "features": [
@@ -356,7 +356,7 @@ EN = {
         "session_eyebrow": "In the gym",
         "session_h": "What a session looks like",
         "session_p": "Every session takes 60 minutes and is fully 1-on-1. We follow your plan, I coach your technique on every exercise and we keep track of your progress, so each session builds on the last.",
-        "mid_alt": "Casper Boekee explaining technique during a kettlebell carry",
+        "mid_alt": "Casper Boekee guiding a client during a dumbbell press",
         "faq": ["results", "one", "coaching", "where", "book", "pay"],
     },
     "mt": {
@@ -726,7 +726,7 @@ NL = {
         "h1": "Personal Training",
         "sub": "Functional Strength",
         "lead": "Werken aan sterker, fitter en bewegen met minder pijn. Je traint 1-op-1 met een plan dat past bij je doel, je agenda en je lichaam.",
-        "hero_alt": "Casper Boekee coacht een klant tijdens een kettlebell-lunge",
+        "hero_alt": "Casper Boekee legt techniek uit tijdens een kettlebell carry",
         "feat_eyebrow": "Waar we aan werken",
         "feat_h": "Kracht waar je iets aan hebt.",
         "features": [
@@ -747,7 +747,7 @@ NL = {
         "session_eyebrow": "In de gym",
         "session_h": "Zo ziet een sessie eruit",
         "session_p": "Elke sessie duurt 60 minuten en is volledig 1-op-1. We volgen jouw plan, ik coach je techniek bij elke oefening en we houden je progressie bij, zodat elke sessie voortbouwt op de vorige.",
-        "mid_alt": "Casper Boekee legt techniek uit tijdens een kettlebell carry",
+        "mid_alt": "Casper Boekee begeleidt een klant bij een dumbbell press",
         "faq": ["results", "one", "coaching", "where", "book", "pay"],
     },
     "mt": {
