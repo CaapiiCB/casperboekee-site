@@ -39,7 +39,7 @@
     <button type="button" class="car__pause" aria-pressed="false" aria-label="{{ t.car_pause }}" data-play="{{ t.car_play }}" data-pause="{{ t.car_pause }}"><span aria-hidden="true">❚❚</span></button>
     <div class="car" data-auto>
       <ul class="car__track">
-        {%- for n in ['n-carry', 'g-elbowside', 'n-ohpress', 'g-gloveclose', 'n-lunge', 'n-cable', 'g-elbowcorner', 'n-lungecue', 'n-spotwide', 'g-intense', 'n-observe', 'n-cablesmile', 'n-cue', 'n-reps', 'n-overhead', 'n-back'] %}
+        {%- for n in ['n-carry', 'n-squatlaugh', 'g-elbowside', 'n-ohpress', 'g-gloveclose', 'n-lunge', 'n-cable', 'g-elbowcorner', 'n-lungecue', 'n-spotwide', 'g-intense', 'n-observe', 'n-cablesmile', 'n-cue', 'n-reps', 'n-overhead', 'n-back'] %}
         <li class="car__item">{{ m.img(n, t.gallery_alts[n], '(min-width: 900px) 24rem, 70vw') }}</li>
         {%- endfor %}
       </ul>

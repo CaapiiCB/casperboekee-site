@@ -1754,3 +1754,8 @@ NL["nav_group"] = "Personal training"
 
 EN["footer"]["menu_h"] = "Menu"
 NL["footer"]["menu_h"] = "Menu"
+
+EN["gallery_alts"]["n-portraitgym"] = "Portrait of personal trainer Casper Boekee in the gym"
+NL["gallery_alts"]["n-portraitgym"] = "Portret van personal trainer Casper Boekee in de gym"
+EN["gallery_alts"]["n-squatlaugh"] = "A client laughing during a barbell squat while Casper Boekee coaches"
+NL["gallery_alts"]["n-squatlaugh"] = "Een klant lacht tijdens een barbell squat terwijl Casper Boekee coacht"

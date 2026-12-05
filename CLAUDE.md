@@ -26,7 +26,7 @@ Website van Casper Boekee Personal Training (personal trainer in Amsterdam; Muay
 - Contactformulier: Web3Forms (`form_key` in `SITE`). Statistieken: GoatCounter (`casperboekee`), cookieloos.
 - Reviews: staan in `bron/reviews.json` (score, aantal, reviews). `bron/update_reviews.py` werkt dit dagelijks bij via GitHub Actions (`.github/workflows/reviews.yml`, geheim `GOOGLE_PLACES_KEY`). Op de homepage 3 zichtbaar, rest via knop.
 - Performance Scan staat verborgen (`show_scan: False`); alle teksten blijven in content.py.
-- Op de site staat geen gymnaam meer, alleen "Amsterdam". NASM alleen als "NASM" tot Casper geslaagd is.
+- Op de site staat geen gymnaam meer in tekst, alleen "Amsterdam" (2 foto's met het Patrick's Gym-bord mogen blijven: n-portraitgym, n-squatlaugh; Caspers keuze). NASM alleen als "NASM" tot Casper geslaagd is.
 - `credit_url` in `SITE`: Spotify-link van Mory (trainingsmaatje op de foto's, producer/DJ). Leeg = geen vermelding onder de foto's.
 - Bedrijven: eigen pagina `/business/` (`biz_page`, pakketten in `prices.biz.packs`); op andere pagina's alleen een kaart onder "Andere opties". wekelijkse teambuilding-bootcamp €150 per les excl. btw (tot 12 p., min. 3 maanden). Eenmalig teambuilding-evenement (Muay Thai Team Challenge) is van de site gehaald tot Casper het uitwerkt.
 - PT aan huis: landingspagina `/personal-training-at-home/` (in `lp`), zelfde prijzen, reistijd binnen Amsterdam inbegrepen; blok bij de prijzen.
