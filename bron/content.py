@@ -947,12 +947,13 @@ EN["about_page"] = {
     "story": [
         "My love for Muay Thai started in Thailand. There I saw and felt how the sport is practised in its home country: traditional, technical, and with a lot of respect and discipline. That's where I really got hooked on authentic Muay Thai, and that feeling has never gone away.",
         "I turned that passion into my work. For over three years I've been coaching personal training, strength & conditioning and Muay Thai in Amsterdam, from people who have never set foot in a gym to experienced athletes.",
-        "I'm a certified fitness instructor and personal trainer (Fitvak A&B), trained in the NASM Certified Personal Trainer programme, and I keep developing through courses at the Dutch HDA.",
+        "I'm a certified fitness instructor and personal trainer (Fitvak A&B), completed my training at the Dutch HDA and am trained in the NASM Certified Personal Trainer programme.",
         "In my sessions I pass on that authentic Muay Thai, combined with strength training that makes your body strong and resilient. That's how you become fitter, stronger and more confident, in the gym and outside it.",
     ],
     "creds_h": "Background",
     "creds": [
         "Certified fitness instructor and personal trainer (Fitvak A&B)",
+        "Dutch HDA training (completed)",
         "NASM Certified Personal Trainer programme",
         "3+ years coaching in Amsterdam",
         "Muay Thai, strength & conditioning and functional training",
@@ -978,12 +979,13 @@ NL["about_page"] = {
     "story": [
         "Mijn liefde voor Muay Thai begon in Thailand. Daar zag en voelde ik hoe de sport in zijn thuisland wordt beoefend: traditioneel, technisch en met veel respect en discipline. Daar kreeg ik de smaak van authentiek Muay Thai echt te pakken, en dat gevoel is nooit meer weggegaan.",
         "Van die passie heb ik mijn werk gemaakt. Al ruim drie jaar geef ik in Amsterdam personal training, strength & conditioning en Muay Thai, aan mensen die nog nooit in een sportschool zijn geweest tot gevorderde sporters.",
-        "Ik ben gecertificeerd fitnessinstructeur en personal trainer (Fitvak A&B), opgeleid via de NASM Certified Personal Trainer-opleiding en blijf me ontwikkelen met opleidingen bij de Dutch HDA.",
+        "Ik ben gecertificeerd fitnessinstructeur en personal trainer (Fitvak A&B), heb mijn opleiding bij de Dutch HDA afgerond en ben opgeleid via de NASM Certified Personal Trainer-opleiding.",
         "In mijn trainingen geef ik dat authentieke Muay Thai door, gecombineerd met krachttraining die je lichaam sterk en belastbaar maakt. Zo word je fitter, sterker en zelfverzekerder, in de gym en daarbuiten.",
     ],
     "creds_h": "Achtergrond",
     "creds": [
         "Gecertificeerd fitnessinstructeur en personal trainer (Fitvak A&B)",
+        "Opleiding Dutch HDA (afgerond)",
         "NASM Certified Personal Trainer-opleiding",
         "Ruim 3 jaar personal trainer in Amsterdam",
         "Muay Thai, strength & conditioning en functionele training",
