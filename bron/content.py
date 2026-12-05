@@ -1630,3 +1630,10 @@ NL["cost"] = {
 }
 for _L in (EN, NL):
     _L["meta"]["personal-trainer-cost-amsterdam"] = {"title": _L["cost"]["meta_title"], "desc": _L["cost"]["meta_desc"]}
+
+EN["lp"]["personal-training-amsterdam-west"]["mid"] = "n-cue"
+EN["lp"]["pain-free-strength"]["mid"] = "n-observe"
+EN["lp"]["personal-training-at-home"]["mid"] = "n-cablesmile"
+NL["lp"]["personal-training-amsterdam-west"]["mid"] = "n-cue"
+NL["lp"]["pain-free-strength"]["mid"] = "n-observe"
+NL["lp"]["personal-training-at-home"]["mid"] = "n-cablesmile"

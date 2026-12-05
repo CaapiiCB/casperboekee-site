@@ -13,7 +13,7 @@
 
 <section class="section split">
   <div class="wrap split__grid">
-    <div class="split__media">{{ m.img('about', t.about.alt, '(min-width: 900px) 50vw, 100vw') }}</div>
+    <div class="split__media">{{ m.img(d.get('mid', 'about'), t.gallery_alts[d.mid] if d.get('mid') else t.about.alt, '(min-width: 900px) 50vw, 100vw') }}</div>
     <div class="split__body">
       <p class="eyebrow">{{ d.who_eyebrow }}</p>
       <h2 class="h-xl">{{ d.who_h }}</h2>
