@@ -60,9 +60,9 @@
       <fieldset class="quiz__step" data-step="3">
         {{ pic('n-carry') }}
         <legend class="quiz__q">{{ q.q_days }}</legend>
-        <div class="quiz__opts quiz__opts--tiles">
-          {%- for n in ['2', '3', '4', '5'] %}
-          <label class="opt opt--tile"><input type="radio" name="days_per_week" value="{{ n }}" required><span class="opt__box"><b>{{ n }}</b>{{ q.days_unit }}<span class="opt__week" aria-hidden="true">{% for dd in range(7) %}<i{% if dd < n|int %} class="on"{% endif %}></i>{% endfor %}</span></span></label>
+        <div class="quiz__opts quiz__opts--tiles quiz__opts--five">
+          {%- for n in ['1', '2', '3', '4', '5'] %}
+          <label class="opt opt--tile"><input type="radio" name="days_per_week" value="{{ n }}" required><span class="opt__box"><b>{{ n }}</b>{{ q.days_unit_one if n == '1' else q.days_unit }}<span class="opt__week" aria-hidden="true">{% for dd in range(7) %}<i{% if dd < n|int %} class="on"{% endif %}></i>{% endfor %}</span></span></label>
           {%- endfor %}
         </div>
         {{ back() }}

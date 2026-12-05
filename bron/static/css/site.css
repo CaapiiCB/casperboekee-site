@@ -631,3 +631,6 @@ h3 .badge { margin-left: .5rem; position: relative; top: -.15em; }
 .quiz__pay { margin-top: 1rem; color: var(--soft); font-size: 1rem; }
 .quiz__disc { margin-top: 1.5rem; }
 @media (min-width: 640px) { .quiz__result .field-row { grid-template-columns: 1fr 1fr; } }
+.quiz__opts--five { grid-template-columns: repeat(5, 1fr); gap: .5rem; }
+.quiz__opts--five .opt, .quiz__opts--five .opt__box { min-width: 0; }
+@media (max-width: 480px) { .quiz__opts--five { gap: .35rem; } .quiz__opts--five .opt__box { padding: .7rem .15rem; font-size: .7rem; letter-spacing: .04em; } .quiz__opts--five .opt__week { gap: 2px; } .quiz__opts--five .opt__week i { width: 4px; height: 4px; } }
