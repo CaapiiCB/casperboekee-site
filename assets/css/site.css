@@ -439,6 +439,7 @@ h3 .badge { margin-left: .5rem; position: relative; top: -.15em; }
 .test__time { font-weight: 600; color: var(--accent); margin-top: .25rem; }
 .site-footer__h { font-weight: 600; color: var(--fg); margin-bottom: .25rem; }
 @media (min-width: 1100px) and (max-width: 1439px) { .nav .nav__about { display: none; } }
+@media (min-width: 1100px) and (max-width: 1279px) { .nav .nav__biz { display: none; } }
 
 /* Mobiel compacter: hero, contact en footer (okt 2026) */
 @media (max-width: 899px) {

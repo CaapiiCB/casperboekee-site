@@ -1650,3 +1650,6 @@ NL["gallery_alts"]["n-overheadsmile"] = 'Een klant lacht tijdens een overhead-oe
 NL["gallery_alts"]["n-squatfront"] = 'Casper Boekee doet een barbell squat voor aan een klant'
 NL["gallery_alts"]["n-squatlow"] = 'Casper Boekee laat het diepste punt van een barbell squat zien'
 NL["gallery_alts"]["n-backpress"] = 'Casper Boekee ondersteunt een klant bij een zittende dumbbell press'
+
+EN["nav"]["business"] = "For companies"
+NL["nav"]["business"] = "Bedrijven"
