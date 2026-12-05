@@ -531,8 +531,10 @@ h3 .badge { margin-left: .5rem; position: relative; top: -.15em; }
 .car__pause[aria-pressed="true"] span::before { content: "▶"; font-size: .9rem; }
 @media (min-width: 900px) { .car__pause { right: 0; } }
 @media (max-width: 599px) {
-  .app__shots { grid-template-columns: 1fr; justify-items: center; }
-  .phone { width: min(100%, 21rem); }
+  .app__shots { grid-template-columns: 1fr 1fr; gap: .75rem; max-width: 26rem; margin-inline: auto; }
+  .phone { width: 100%; }
+  .phone__screen { border-width: 4px; border-radius: 1.1rem; }
+  .phone figcaption { font-size: .72rem; letter-spacing: .08em; }
   .app__credit { text-align: center; }
 }
 
@@ -645,3 +647,4 @@ h3 .badge { margin-left: .5rem; position: relative; top: -.15em; }
 .other p { color: var(--soft); font-size: 1rem; }
 .other .svc__meta { margin-top: auto; padding-top: .35rem; color: var(--muted); }
 .phero__media img[src*="-n-carry-"] { object-position: 50% 20%; }
+@media (max-width: 899px) { .app__list { gap: .9rem; margin-top: 1.25rem; } }
