@@ -40,7 +40,8 @@
       <span class="logo__text" aria-hidden="true">Personal<br>Trainer</span>
     </a>
     <nav class="nav" id="nav" aria-label="Menu">
-      <a href="../personal-training/">Personal Training</a>
+      <span class="nav__group" aria-hidden="true">Personal training</span>
+      <a href="../personal-training/">Functional Strength</a>
       <a href="../muay-thai/">Muay Thai</a>
       <a href="../#prices">Prices</a>
       <a class="nav__biz" href="../business/">For companies</a>
@@ -100,7 +101,7 @@
     </ul>
     <div class="prose-page__links">
       <p class="eyebrow">Read more</p>
-      <p><a href="../personal-training/">Personal Training</a> · <a href="../muay-thai/">Muay Thai</a> · <a href="../personal-training-at-home/">Personal training at home</a> · <a href="../training-plan/">Training plan without PT</a> · <a href="../terms/">Terms</a></p>
+      <p><a href="../personal-training/">Functional Strength</a> · <a href="../muay-thai/">Muay Thai</a> · <a href="../personal-training-at-home/">Personal training at home</a> · <a href="../training-plan/">Training plan without PT</a> · <a href="../terms/">Terms</a></p>
     </div>
   </div>
 </article>
@@ -110,30 +111,47 @@
   <p class="eyebrow">Prices</p>
   <h2 class="h-xl">Clear prices</h2>
 </header>
-    <div class="price-grid">
-      <article class="price">
+    <div class="price-mode" role="group" aria-label="Who&#39;s training?" hidden>
+      <button type="button" class="price-mode__btn" data-mode="solo" aria-pressed="true">Just me</button>
+      <button type="button" class="price-mode__btn" data-mode="duo" aria-pressed="false">Duo (2 people)</button>
+    </div>
+    <div class="price-grid price-grid--three">
+      <article class="price ">
         <div class="price__row">
           <span class="price__qty">1</span>
           <span class="price__unit">PT<br>session</span>
           <span class="price__slash" aria-hidden="true"></span>
-          <span class="price__amt">€95</span>
+          <span class="price__amt" data-solo="€95" data-duo="€120">€95</span>
         </div>
-        <p class="price__meta">60 minutes · 1-on-1 · Muay Thai or Functional Strength</p>
+        <p class="price__meta" data-solo="60 minutes · 1-on-1 · Muay Thai or Functional Strength" data-duo="60 minutes · together with 2 people · €60 per person">60 minutes · 1-on-1 · Muay Thai or Functional Strength</p>
       </article>
-      <article class="price price--top">
-        <p class="price__tag">Most chosen</p>
+      <article class="price price--top"><p class="price__tag">Most chosen</p>
         <div class="price__row">
           <span class="price__qty">10</span>
           <span class="price__unit">PT<br>sessions</span>
           <span class="price__slash" aria-hidden="true"></span>
-          <span class="price__amt">€850</span>
+          <span class="price__amt" data-solo="€850" data-duo="€1.100">€850</span>
         </div>
-        <p class="price__meta">€85 per session · save €100 · 60 minutes · 1-on-1 · including:</p>
+        <p class="price__meta" data-solo="€85 per session · save €100 · 60 minutes · 1-on-1 · including:" data-duo="€110 per session · €55 per person · 60 minutes · includes:">€85 per session · save €100 · 60 minutes · 1-on-1 · including:</p>
         <ul class="price__plus">
           <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>Movement screening at the start (squat analysis and targeted tests)</span></li>
           <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>Personal training plan built around your goal and your OPT phase</span></li>
           <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>3D anatomy based on your screening: see which muscles we strengthen and stretch</span></li>
           <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>Re-tests along the way, so you see your progress in numbers</span></li>
+        </ul>
+      </article>
+      <article class="price "><p class="price__tag">Best rate</p>
+        <div class="price__row">
+          <span class="price__qty">4</span>
+          <span class="price__unit">per<br>month</span>
+          <span class="price__slash" aria-hidden="true"></span>
+          <span class="price__amt" data-solo="€320" data-duo="€440">€320</span>
+        </div>
+        <p class="price__meta" data-solo="€80 per session · 60 minutes · 1-on-1 · minimum 3 months" data-duo="€110 per session · €55 per person · minimum 3 months">€80 per session · 60 minutes · 1-on-1 · minimum 3 months</p>
+        <ul class="price__plus">
+          <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>A fixed training moment every week</span></li>
+          <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>Everything from the 10-session pass: screening, app, plan and re-tests</span></li>
+          <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>After 3 months: cancel monthly</span></li>
         </ul>
       </article>
     </div>
@@ -154,16 +172,19 @@
         </a>
         <a class="other" href="../business/">
           <h3 class="h-md">For companies</h3>
-          <p>Team-building and weekly bootcamps for your team.</p>
+          <p>A weekly team-building bootcamp for your team.</p>
           <p class="svc__meta">Muay Thai or functional</p>
           <span class="link">View packages<svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
         </a>
       </div>
     </div>
+    <details class="price-more">
+      <summary>Incl. 21% VAT · payment &amp; terms</summary>
     <div class="price-notes">
       <p>All prices include 21% VAT. You&#39;ll receive an invoice by email, payable within 14 days by iDEAL or bank transfer. A package is paid before the first session.</p>
       <p>A 10-session package is valid for 6 months. Cancel or reschedule free of charge up to 24 hours in advance. <a href="../terms/">Terms and conditions</a></p>
     </div>
+    </details>
     <div class="price-cta">
       <p>Not sure yet? Start with a free 30-minute intro.</p>
       <a class="btn" href="../contact/#contact">Free intro</a>
@@ -250,7 +271,7 @@
       <p>Casper Boekee Personal Training<br>Amsterdam</p>
     </div>
     <nav class="site-footer__nav" aria-label="Footer">
-      <a href="../personal-training/">Personal Training</a>
+      <a href="../personal-training/">Functional Strength</a>
       <a href="../muay-thai/">Muay Thai</a>
       <a href="../#prices">Prices</a>
       <a href="../about/">About</a>

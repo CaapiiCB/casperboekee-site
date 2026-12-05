@@ -49,31 +49,36 @@
 <section class="section prices" id="prices">
   <div class="wrap">
     {% if heading %}{{ head(t.prices.eyebrow, t.prices.h) }}{% endif %}
-    <div class="price-grid">
-      <article class="price">
+    <div class="price-mode" role="group" aria-label="{{ t.prices.mode.label }}" hidden>
+      <button type="button" class="price-mode__btn" data-mode="solo" aria-pressed="true">{{ t.prices.mode.solo }}</button>
+      <button type="button" class="price-mode__btn" data-mode="duo" aria-pressed="false">{{ t.prices.mode.duo }}</button>
+    </div>
+    <div class="price-grid price-grid--three">
+      {%- set cards = [
+        ('single', site.price_single, site.price_single_duo, ''),
+        ('ten', site.price_ten, site.price_ten_duo, 'price--top'),
+        ('month', site.price_month, site.price_month_duo, ''),
+      ] %}
+      {%- for key, solo, duo, cls in cards %}
+      {%- set c = t.prices[key] %}
+      <article class="price {{ cls }}">
+        {%- if c.get("tag") %}<p class="price__tag">{{ c.tag }}</p>{% endif %}
         <div class="price__row">
-          <span class="price__qty">{{ t.prices.single.qty }}</span>
-          <span class="price__unit">{{ t.prices.single.unit[0] }}<br>{{ t.prices.single.unit[1] }}</span>
+          <span class="price__qty">{{ c.qty }}</span>
+          <span class="price__unit">{{ c.unit[0] }}<br>{{ c.unit[1] }}</span>
           <span class="price__slash" aria-hidden="true"></span>
-          <span class="price__amt">{{ site.price_single }}</span>
+          <span class="price__amt" data-solo="{{ solo }}" data-duo="{{ duo }}">{{ solo }}</span>
         </div>
-        <p class="price__meta">{{ t.prices.single.meta }}</p>
-      </article>
-      <article class="price price--top">
-        <p class="price__tag">{{ t.prices.ten.tag }}</p>
-        <div class="price__row">
-          <span class="price__qty">{{ t.prices.ten.qty }}</span>
-          <span class="price__unit">{{ t.prices.ten.unit[0] }}<br>{{ t.prices.ten.unit[1] }}</span>
-          <span class="price__slash" aria-hidden="true"></span>
-          <span class="price__amt">{{ site.price_ten }}</span>
-        </div>
-        <p class="price__meta">{{ t.prices.ten.meta }}</p>
+        <p class="price__meta" data-solo="{{ c.meta }}" data-duo="{{ c.meta_duo }}">{{ c.meta }}</p>
+        {%- if c.get("plus") %}
         <ul class="price__plus">
-          {%- for p in t.prices.ten.plus %}
+          {%- for p in c.plus %}
           <li>{{ icon('plus') }}<span>{{ p }}</span></li>
           {%- endfor %}
         </ul>
+        {%- endif %}
       </article>
+      {%- endfor %}
     </div>
     <div class="others">
       <p class="others__h">{{ t.prices.other_h }}</p>
@@ -91,6 +96,8 @@
         {%- endfor %}
       </div>
     </div>
+    <details class="price-more">
+      <summary>{{ t.prices.more_label }}</summary>
     <div class="price-notes">
       {%- if site.show_scan %}
       <p><a href="{{ href('performance-scan') }}">{{ t.scan_soon.prices if site.scan_soon else t.prices.scan }}</a></p>
@@ -101,6 +108,7 @@
       <p><a href="{{ href('personal-trainer-cost-amsterdam') }}">{{ t.cost.nav }}</a></p>
       {%- endif %}
     </div>
+    </details>
     <div class="price-cta">
       <p>{{ t.prices.start }}</p>
       <a class="btn" href="{{ cta_href }}">{{ t.cta }}</a>

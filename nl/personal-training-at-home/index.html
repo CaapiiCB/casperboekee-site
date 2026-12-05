@@ -40,7 +40,8 @@
       <span class="logo__text" aria-hidden="true">Personal<br>Trainer</span>
     </a>
     <nav class="nav" id="nav" aria-label="Menu">
-      <a href="../../nl/personal-training/">Personal Training</a>
+      <span class="nav__group" aria-hidden="true">Personal training</span>
+      <a href="../../nl/personal-training/">Functional Strength</a>
       <a href="../../nl/muay-thai/">Muay Thai</a>
       <a href="../../nl/#prices">Prijzen</a>
       <a class="nav__biz" href="../../nl/business/">Bedrijven</a>
@@ -179,30 +180,47 @@
   <p class="eyebrow">Prijzen</p>
   <h2 class="h-xl">Duidelijke prijzen</h2>
 </header>
-    <div class="price-grid">
-      <article class="price">
+    <div class="price-mode" role="group" aria-label="Wie traint er?" hidden>
+      <button type="button" class="price-mode__btn" data-mode="solo" aria-pressed="true">Alleen ik</button>
+      <button type="button" class="price-mode__btn" data-mode="duo" aria-pressed="false">Duo (met z&#39;n tweeën)</button>
+    </div>
+    <div class="price-grid price-grid--three">
+      <article class="price ">
         <div class="price__row">
           <span class="price__qty">1</span>
           <span class="price__unit">PT-<br>sessie</span>
           <span class="price__slash" aria-hidden="true"></span>
-          <span class="price__amt">€95</span>
+          <span class="price__amt" data-solo="€95" data-duo="€120">€95</span>
         </div>
-        <p class="price__meta">60 minuten · 1-op-1 · Muay Thai of Functional Strength</p>
+        <p class="price__meta" data-solo="60 minuten · 1-op-1 · Muay Thai of Functional Strength" data-duo="60 minuten · met z&#39;n tweeën · €60 per persoon">60 minuten · 1-op-1 · Muay Thai of Functional Strength</p>
       </article>
-      <article class="price price--top">
-        <p class="price__tag">Meest gekozen</p>
+      <article class="price price--top"><p class="price__tag">Meest gekozen</p>
         <div class="price__row">
           <span class="price__qty">10</span>
           <span class="price__unit">PT-<br>sessies</span>
           <span class="price__slash" aria-hidden="true"></span>
-          <span class="price__amt">€850</span>
+          <span class="price__amt" data-solo="€850" data-duo="€1.100">€850</span>
         </div>
-        <p class="price__meta">€85 per sessie · bespaar €100 · 60 minuten · 1-op-1 · inclusief:</p>
+        <p class="price__meta" data-solo="€85 per sessie · bespaar €100 · 60 minuten · 1-op-1 · inclusief:" data-duo="€110 per sessie · €55 per persoon · 60 minuten · inclusief:">€85 per sessie · bespaar €100 · 60 minuten · 1-op-1 · inclusief:</p>
         <ul class="price__plus">
           <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>Bewegingsscreening bij de start (squatanalyse en gerichte tests)</span></li>
           <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>Persoonlijk trainingsplan, afgestemd op je doel en je OPT-fase</span></li>
           <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>3D-anatomie op basis van je screening: zie welke spieren we versterken en rekken</span></li>
           <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>Hertests onderweg, zodat je je progressie in cijfers ziet</span></li>
+        </ul>
+      </article>
+      <article class="price "><p class="price__tag">Laagste prijs</p>
+        <div class="price__row">
+          <span class="price__qty">4</span>
+          <span class="price__unit">per<br>maand</span>
+          <span class="price__slash" aria-hidden="true"></span>
+          <span class="price__amt" data-solo="€320" data-duo="€440">€320</span>
+        </div>
+        <p class="price__meta" data-solo="€80 per sessie · 60 minuten · 1-op-1 · minimaal 3 maanden" data-duo="€110 per sessie · €55 per persoon · minimaal 3 maanden">€80 per sessie · 60 minuten · 1-op-1 · minimaal 3 maanden</p>
+        <ul class="price__plus">
+          <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>Elke week een vast trainingsmoment</span></li>
+          <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>Alles van de 10-rittenkaart: screening, app, plan en hertests</span></li>
+          <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>Na 3 maanden maandelijks opzegbaar</span></li>
         </ul>
       </article>
     </div>
@@ -217,17 +235,20 @@
         </a>
         <a class="other" href="../../nl/business/">
           <h3 class="h-md">Voor bedrijven</h3>
-          <p>Teambuilding en vaste bootcamps voor je team.</p>
+          <p>Een wekelijkse teambuilding-bootcamp voor je team.</p>
           <p class="svc__meta">Muay Thai of functional</p>
           <span class="link">Bekijk de pakketten<svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
         </a>
       </div>
     </div>
+    <details class="price-more">
+      <summary>Incl. 21% btw · betaling &amp; voorwaarden</summary>
     <div class="price-notes">
       <p>Alle prijzen zijn inclusief 21% btw. Je ontvangt een factuur per e-mail, te betalen binnen 14 dagen met iDEAL of bankoverschrijving. Een pakket betaal je vóór de eerste sessie.</p>
       <p>Een 10-rittenkaart is 6 maanden geldig. Tot 24 uur van tevoren kun je kosteloos afzeggen of verzetten. <a href="../../nl/terms/">Algemene voorwaarden</a></p>
       <p><a href="../../nl/personal-trainer-cost-amsterdam/">Wat kost een personal trainer?</a></p>
     </div>
+    </details>
     <div class="price-cta">
       <p>Nog niet zeker? Begin met een gratis kennismaking van 30 minuten.</p>
       <a class="btn" href="../../nl/contact/#contact">Gratis kennismaking</a>
@@ -290,7 +311,7 @@
       <p>Casper Boekee Personal Training<br>Amsterdam</p>
     </div>
     <nav class="site-footer__nav" aria-label="Footer">
-      <a href="../../nl/personal-training/">Personal Training</a>
+      <a href="../../nl/personal-training/">Functional Strength</a>
       <a href="../../nl/muay-thai/">Muay Thai</a>
       <a href="../../nl/#prices">Prijzen</a>
       <a href="../../nl/about/">Over mij</a>

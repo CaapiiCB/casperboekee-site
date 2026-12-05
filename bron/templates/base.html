@@ -50,6 +50,7 @@
       <span class="logo__text" aria-hidden="true">{{ t.logo_sub[0] }}<br>{{ t.logo_sub[1] }}</span>
     </a>
     <nav class="nav" id="nav" aria-label="{{ t.menu }}">
+      <span class="nav__group" aria-hidden="true">{{ t.nav_group }}</span>
       <a href="{{ href('personal-training') }}"{{ ' aria-current="page"'|safe if page == 'personal-training' }}>{{ t.nav['personal-training'] }}</a>
       <a href="{{ href('muay-thai') }}"{{ ' aria-current="page"'|safe if page == 'muay-thai' }}>{{ t.nav['muay-thai'] }}</a>
       {%- if site.show_scan %}

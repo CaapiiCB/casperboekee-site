@@ -233,3 +233,18 @@
   }
   show(0);
 })();
+
+/* Prijzen: wissel tussen alleen en duo */
+(function () {
+  document.querySelectorAll('.price-mode').forEach(function (box) {
+    box.hidden = false;
+    var sec = box.closest('.prices');
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-mode]'); if (!b) return;
+      var mode = b.dataset.mode;
+      box.querySelectorAll('[data-mode]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      sec.querySelectorAll('[data-solo]').forEach(function (el) { el.textContent = el.dataset[mode]; });
+      if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'prices-' + mode, title: 'Prices ' + mode, event: true });
+    });
+  });
+})();

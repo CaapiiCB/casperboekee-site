@@ -28,7 +28,7 @@ Website van Casper Boekee Personal Training (personal trainer in Amsterdam; Muay
 - Performance Scan staat verborgen (`show_scan: False`); alle teksten blijven in content.py.
 - Op de site staat geen gymnaam meer, alleen "Amsterdam". NASM alleen als "NASM" tot Casper geslaagd is.
 - `credit_url` in `SITE`: Spotify-link van Mory (trainingsmaatje op de foto's, producer/DJ). Leeg = geen vermelding onder de foto's.
-- Bedrijven: eigen pagina `/business/` (`biz_page`, pakketten in `prices.biz.packs`); op andere pagina's alleen een kaart onder "Andere opties". teambuilding-bootcamp €495 excl. btw tot 12 p. (+€35 p.p., max 20), vaste bedrijfsbootcamp €175 per les excl. btw (min. 3 maanden).
+- Bedrijven: eigen pagina `/business/` (`biz_page`, pakketten in `prices.biz.packs`); op andere pagina's alleen een kaart onder "Andere opties". wekelijkse teambuilding-bootcamp €150 per les excl. btw (tot 12 p., min. 3 maanden). Eenmalig teambuilding-evenement (Muay Thai Team Challenge) is van de site gehaald tot Casper het uitwerkt.
 - PT aan huis: landingspagina `/personal-training-at-home/` (in `lp`), zelfde prijzen, reistijd binnen Amsterdam inbegrepen; blok bij de prijzen.
 - Trainingsschema €35 (`/training-plan/`): visuele vragenlijst (6 stappen, JS in site.js), betaling via Moneybird-factuur.
 - Niet aankomen: `CNAME` (www.casperboekee.com), DNS (staat bij Wix; MX-records zijn Google Workspace-mail).
@@ -36,3 +36,4 @@ Website van Casper Boekee Personal Training (personal trainer in Amsterdam; Muay
 ## Gerelateerd
 - `CaapiiCB/muaythaiamsterdam`: stuurt muaythaiamsterdam.com door naar /muay-thai/.
 - Google Search Console: domeineigendom `casperboekee.com`.
+- Prijzen PT: alleen/duo-schakelaar bij de prijzen. Alleen: €95 / €850 (10) / €320 per maand (4 sessies, min. 3 mnd). Duo: €120 / €1.100 / €440. Voorwaarden art. 7 (maandabonnement) en 8 (duotraining).

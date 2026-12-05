@@ -1656,3 +1656,83 @@ NL["nav"]["business"] = "Bedrijven"
 
 EN["pt"]["home_link"] = "Prefer to train at home? I come to you"
 NL["pt"]["home_link"] = "Liever thuis trainen? Ik kom ook bij je thuis"
+
+# Menu en paginakoppen: beide disciplines zijn personal training
+for _L in (EN, NL):
+    _L["nav"]["personal-training"] = "Functional Strength"
+    _L["pt"]["h1"] = "Functional Strength"
+    _L["mt"]["eyebrow"] = "Personal training · Amsterdam"
+EN["pt"]["sub"] = "Personal training: strength, movement & fitness"
+NL["pt"]["sub"] = "Personal training: kracht, beweging & conditie"
+EN["mt"]["sub"] = "Personal training: technique, padwork & conditioning"
+NL["mt"]["sub"] = "Personal training: techniek, padwork & conditie"
+
+# Bedrijvenpagina: zoekwoorden bedrijfsfitness & teambuilding
+EN["biz_page"]["h1"] = "Corporate fitness"
+NL["biz_page"]["h1"] = "Bedrijfs­fitness"
+EN["meta"]["business"]["title"] = "Corporate Fitness & Team-building Amsterdam | Casper Boekee"
+NL["meta"]["business"]["title"] = "Bedrijfsfitness & teambuilding Amsterdam | Casper Boekee"
+
+# Duotraining en maandabonnement
+SITE.update({"price_month": "€320", "price_single_duo": "€120", "price_ten_duo": "€1.100", "price_month_duo": "€440"})
+EN["prices"]["mode"] = {"label": "Who's training?", "solo": "Just me", "duo": "Duo (2 people)"}
+NL["prices"]["mode"] = {"label": "Wie traint er?", "solo": "Alleen ik", "duo": "Duo (met z'n tweeën)"}
+EN["prices"]["single"]["meta_duo"] = "60 minutes · together with 2 people · €60 per person"
+NL["prices"]["single"]["meta_duo"] = "60 minuten · met z'n tweeën · €60 per persoon"
+EN["prices"]["ten"]["meta_duo"] = "€110 per session · €55 per person · 60 minutes · includes:"
+NL["prices"]["ten"]["meta_duo"] = "€110 per sessie · €55 per persoon · 60 minuten · inclusief:"
+EN["prices"]["month"] = {"qty": "4", "unit": ["per", "month"], "tag": "Best rate", "meta": "€80 per session · 60 minutes · 1-on-1 · minimum 3 months",
+    "meta_duo": "€110 per session · €55 per person · minimum 3 months",
+    "plus": ["A fixed training moment every week", "Everything from the 10-session pass: screening, app, plan and re-tests", "After 3 months: cancel monthly"]}
+NL["prices"]["month"] = {"qty": "4", "unit": ["per", "maand"], "tag": "Laagste prijs", "meta": "€80 per sessie · 60 minuten · 1-op-1 · minimaal 3 maanden",
+    "meta_duo": "€110 per sessie · €55 per persoon · minimaal 3 maanden",
+    "plus": ["Elke week een vast trainingsmoment", "Alles van de 10-rittenkaart: screening, app, plan en hertests", "Na 3 maanden maandelijks opzegbaar"]}
+
+def _add_terms(L, month, duo):
+    secs = L["terms"]["sections"]
+    out = []
+    for h, body in secs:
+        out.append([h.split(". ", 1)[1], body])
+        if h.startswith("6. "):
+            out.append(month); out.append(duo)
+    L["terms"]["sections"] = [[f"{i}. {h}", b] for i, (h, b) in enumerate(out, 1)]
+_add_terms(NL, ["Maandabonnement", ["Het maandabonnement bestaat uit 4 sessies per maand. Je betaalt per maand vooraf. Het abonnement loopt minimaal 3 maanden; daarna kun je het elke maand opzeggen met een opzegtermijn van 1 maand.", "Sessies die je niet gebruikt, vervallen aan het einde van de maand. Zeg je op tijd af (meer dan 24 uur van tevoren), dan plannen we de sessie in dezelfde of de volgende maand in."]],
+                ["Duotraining", ["Bij duotraining trainen 2 personen samen in één sessie. De prijs geldt voor de sessie, niet per persoon. Kan één van jullie niet, dan gaat de sessie gewoon door met de ander of verzetten we hem samen, volgens de regels voor afzeggen."]])
+_add_terms(EN, ["Monthly membership", ["The monthly membership includes 4 sessions per month, paid monthly in advance. It runs for at least 3 months; after that you can cancel each month with 1 month's notice.", "Unused sessions expire at the end of the month. If you cancel in time (more than 24 hours ahead), we reschedule the session in the same or the following month."]],
+               ["Duo training", ["In duo training, 2 people train together in one session. The price is per session, not per person. If one of you can't make it, the session goes ahead with the other person or we reschedule it together, under the cancellation rules."]])
+NL["terms"]["updated"] = "5 december 2026"
+EN["terms"]["updated"] = "5 December 2026"
+
+# Bedrijven: alleen de wekelijkse teambuilding-bootcamp (eenmalig evenement komt later)
+EN["prices"]["biz"]["packs"] = [{"tag": "Every week", "name": "Team-building bootcamp", "amt": "€175", "per": "per session", "meta": "60 min · up to 12 people · minimum 3 months",
+    "plus": ["Work out together as a team, with team challenges", "A different theme every week: Muay Thai, strength or fitness", "At your location or outdoors · all equipment included", "Invoiced per quarter"]}]
+NL["prices"]["biz"]["packs"] = [{"tag": "Elke week", "name": "Teambuilding-bootcamp", "amt": "€175", "per": "per les", "meta": "60 min · tot 12 personen · minimaal 3 maanden",
+    "plus": ["Samen trainen als team, met teamchallenges", "Elke week een ander thema: Muay Thai, kracht of conditie", "Op jullie locatie of buiten · materiaal inbegrepen", "Facturatie per kwartaal"]}]
+EN["biz_page"].update({"badge": "Weekly from €175 per session · excl. VAT", "packs_h": "The weekly team-building bootcamp",
+    "lead": "A weekly Muay Thai or functional bootcamp for your team: train together, with team challenges, at your location or outdoors."})
+NL["biz_page"].update({"badge": "Wekelijks vanaf €175 per les · excl. btw", "packs_h": "De wekelijkse teambuilding-bootcamp",
+    "lead": "Een wekelijkse Muay Thai- of functionele bootcamp voor je team: samen trainen, met teamchallenges, op jullie locatie of buiten."})
+EN["prices"]["biz"]["short"] = "A weekly team-building bootcamp for your team."
+NL["prices"]["biz"]["short"] = "Een wekelijkse teambuilding-bootcamp voor je team."
+EN["prices"]["biz"]["note"] = "Business prices are excl. 21% VAT. Venue hire and travel outside Amsterdam by arrangement."
+NL["prices"]["biz"]["note"] = "Prijzen voor bedrijven zijn excl. 21% btw. Locatiehuur en reistijd buiten Amsterdam in overleg."
+EN["meta"]["business"]["desc"] = "Weekly team-building bootcamps for companies in Amsterdam: Muay Thai or functional, at your location or outdoors. From €175 per session (excl. VAT)."
+NL["meta"]["business"]["desc"] = "Wekelijkse teambuilding-bootcamps voor bedrijven in Amsterdam: Muay Thai of functional, op jullie locatie of buiten. Vanaf €175 per les (excl. btw)."
+NL["biz_page"]["contact_lead"] = "Laat weten met hoeveel mensen, hoe vaak en waar jullie willen trainen. Binnen 1 werkdag krijg je een voorstel."
+EN["biz_page"]["contact_lead"] = "Tell me how many people, how often and where you'd like to train. You'll receive a proposal within 1 working day."
+
+# Wekelijkse teambuilding-bootcamp: €150 per les
+for _L in (EN, NL):
+    _L["prices"]["biz"]["packs"][0]["amt"] = "€150"
+EN["biz_page"]["badge"] = "Weekly from €150 per session · excl. VAT"
+NL["biz_page"]["badge"] = "Wekelijks vanaf €150 per les · excl. btw"
+EN["meta"]["business"]["desc"] = EN["meta"]["business"]["desc"].replace("€175", "€150")
+NL["meta"]["business"]["desc"] = NL["meta"]["business"]["desc"].replace("€175", "€150")
+
+EN["prices"]["more_label"] = "Payment & terms"
+NL["prices"]["more_label"] = "Betaling & voorwaarden"
+EN["prices"]["more_label"] = "Incl. 21% VAT · payment & terms"
+NL["prices"]["more_label"] = "Incl. 21% btw · betaling & voorwaarden"
+
+EN["nav_group"] = "Personal training"
+NL["nav_group"] = "Personal training"
