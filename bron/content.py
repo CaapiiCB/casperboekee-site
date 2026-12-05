@@ -26,6 +26,9 @@ SITE = {
     "kvk": "89761286",
     # Google Bedrijfsprofiel "Casper Boekee Personal Training" (Maps + reviews)
     "maps": "https://www.google.com/maps?cid=5846212850580504025",
+    # Link "Schrijf een review". Leeg = automatisch (Google-reviewformulier via de place_id uit reviews.json,
+    # anders het Google-profiel). Plak hier de link uit je Bedrijfsprofiel ("Vraag om reviews") om die te gebruiken.
+    "review_url": "",
     "google_rating": "",
     "google_count": 0,
     "year": "2026",
@@ -70,8 +73,11 @@ try:
     SITE["reviews"] = _rv.get("reviews", [])
     SITE["google_rating"] = _rv.get("rating", "")
     SITE["google_count"] = _rv.get("count", 0)
+    if not SITE["review_url"] and _rv.get("place_id"):
+        SITE["review_url"] = "https://search.google.com/local/writereview?placeid=" + _rv["place_id"]
 except FileNotFoundError:
     pass
+SITE["review_url"] = SITE["review_url"] or SITE["maps"]
 
 # Zin over de bezoekersteller in de privacyverklaring (alleen als GoatCounter aanstaat).
 _GC_EN = " To see how the website is used, I count visits with GoatCounter. It uses no cookies and stores no personal data or full IP addresses, so you can't be identified." if SITE["goatcounter"] else ""
@@ -152,6 +158,7 @@ EN = {
         "reviews_line": "Google reviews",
         "review_via": "Google review",
         "reviews_all": "Read all reviews on Google",
+        "reviews_write": "Write a review",
         "reviews_more": "Show more reviews",
         "reviews_less": "Show fewer reviews",
         "reviews_note": "Reviews shown in their original language.",
@@ -543,6 +550,7 @@ NL = {
         "reviews_line": "Google-reviews",
         "review_via": "Google-review",
         "reviews_all": "Lees alle reviews op Google",
+        "reviews_write": "Schrijf een review",
         "reviews_more": "Meer reviews tonen",
         "reviews_less": "Minder reviews tonen",
         "reviews_note": "Reviews in de taal waarin ze geschreven zijn.",

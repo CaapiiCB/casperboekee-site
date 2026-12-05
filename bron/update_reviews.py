@@ -83,6 +83,7 @@ def main():
     rest = sorted(new, key=lambda x: x.get("time") or "", reverse=True) + [x for x in old if not x.get("pinned")]
     data["reviews"] = (pinned + rest)[:MAX_REVIEWS]
     data["updated"] = date.today().isoformat()
+    data["place_id"] = place_id  # voor de knop "Schrijf een review"
     FILE.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     print(f"Score {data['rating']} · {data['count']} reviews · {len(new)} nieuw")
     return 0

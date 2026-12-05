@@ -300,6 +300,7 @@
       {%- if site.reviews|length > 3 %}
       <button type="button" class="btn btn--ghost reviews__toggle" aria-controls="review-list" aria-expanded="false" data-more="{{ t.home.reviews_more }}" data-less="{{ t.home.reviews_less }}">{{ t.home.reviews_more }}</button>
       {%- endif %}
+      <a class="btn" href="{{ site.review_url }}" target="_blank" rel="noopener">{{ t.home.reviews_write }}</a>
       <a class="link" href="{{ site.maps }}" target="_blank" rel="noopener">{{ t.home.reviews_all }}{{ icon('arrow') }}</a>
     </div>
   </div>
