@@ -693,3 +693,6 @@ h3 .badge { margin-left: .5rem; position: relative; top: -.15em; }
 }
 .site-footer__legal-links a { color: inherit; }
 .site-footer__legal a:not(.logo) { display: inline; min-height: 0; }
+
+.contact__book { margin: 1.75rem 0; padding: 1.25rem; border: 1px solid rgba(245, 243, 239, .18); }
+.contact__book p { margin: 0 0 .9rem; font-weight: 600; }

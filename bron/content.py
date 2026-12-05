@@ -26,6 +26,9 @@ SITE = {
     "kvk": "89761286",
     # Google Bedrijfsprofiel "Casper Boekee Personal Training" (Maps + reviews)
     "maps": "https://www.google.com/maps?cid=5846212850580504025",
+    # Online agenda voor de gratis kennismaking (bv. Google Agenda-afsprakenplanning of Cal.com).
+    # Leeg = knop "Kies direct een tijd" wordt niet getoond.
+    "booking_url": "",
     # Link "Schrijf een review". Leeg = automatisch (Google-reviewformulier via de place_id uit reviews.json,
     # anders het Google-profiel). Plak hier de link uit je Bedrijfsprofiel ("Vraag om reviews") om die te gebruiken.
     "review_url": "",
@@ -297,6 +300,8 @@ EN = {
         "lead": "Request a free 30-minute intro. We talk about your goal and see if we're a match. No strings attached.",
         "points": ["Free, 30 minutes", "In Amsterdam", "Personal reply within 24 hours"],
         "direct": "Prefer to get in touch directly?",
+        "book_q": "Rather pick a time yourself?",
+        "book_btn": "Choose a time in my calendar",
         "alt": "Casper Boekee with Thai pads",
         "form": {
             "name": "Name",
@@ -689,6 +694,8 @@ NL = {
         "lead": "Vraag een gratis kennismaking van 30 minuten aan. We bespreken je doel en kijken of het klikt. Je zit nergens aan vast.",
         "points": ["Gratis, 30 minuten", "In Amsterdam", "Persoonlijk antwoord binnen 24 uur"],
         "direct": "Liever direct contact?",
+        "book_q": "Liever zelf direct een tijd kiezen?",
+        "book_btn": "Kies een tijd in mijn agenda",
         "alt": "Casper Boekee met Thai pads",
         "form": {
             "name": "Naam",

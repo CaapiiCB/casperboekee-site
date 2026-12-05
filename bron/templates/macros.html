@@ -195,6 +195,12 @@
         <li>{{ p }}</li>
         {%- endfor %}
       </ul>
+      {%- if site.booking_url %}
+      <div class="contact__book">
+        <p>{{ t.contact.book_q }}</p>
+        <a class="btn" href="{{ site.booking_url }}" data-goatcounter-click="agenda" target="_blank" rel="noopener">{{ t.contact.book_btn }}</a>
+      </div>
+      {%- endif %}
       <p class="contact__direct">{{ t.contact.direct }}</p>
       {{ contact_details() }}
     </div>
