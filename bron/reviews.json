@@ -1,7 +1,7 @@
 {
  "rating": "5.0",
  "count": 13,
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "reviews": [
   {
    "name": "Kaylin C.",
@@ -23,6 +23,13 @@
    "stars": 5,
    "source": "handmatig",
    "pinned": true
+  },
+  {
+   "name": "J R.",
+   "text": "Casper was eerst een van de trainers bij groepslessen en kickbokslessen die ik heb gevolgd. Nu is hij mijn persoonlijke trainer die mij helpt om mijn arthroseklachten zoveel mogelijk weg te krijgen.\nHij weet altijd een oplossing als iets niet lukt.\nHij is vriendelijk en geduldig.",
+   "stars": 5,
+   "source": "google",
+   "time": "2026-11-30T12:40:59.182779474Z"
   },
   {
    "name": "Tessa G.",
