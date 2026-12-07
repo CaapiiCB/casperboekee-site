@@ -320,6 +320,19 @@ a:hover > .link .ico, a:hover .link .ico { transform: translateX(4px); }
 .field input::placeholder, .field textarea::placeholder { color: #8f8a82; }
 .field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent); }
 .field .is-invalid { border-color: var(--accent); }
+.start-choice { margin: 0; padding: 0; border: 0; }
+.start-choice legend { margin-bottom: .4rem; padding: 0; font: 600 .9375rem/1.2 var(--f-label); letter-spacing: .12em; text-transform: uppercase; color: var(--soft); }
+.start-choice__opts { display: grid; gap: .6rem; }
+@media (min-width: 560px) { .start-choice__opts { grid-template-columns: 1fr 1fr; } }
+.field .start-opt { position: relative; display: block; cursor: pointer; font: 400 1rem/1.35 var(--f-body); letter-spacing: 0; text-transform: none; color: var(--fg); }
+.start-opt input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.start-opt__box { display: grid; gap: .2rem; height: 100%; padding: .85rem 1rem .85rem 2.6rem; background: var(--surface); border: 1px solid #706a62; position: relative; }
+.start-opt__box::before { content: ""; position: absolute; left: 1rem; top: 1.05rem; width: 1rem; height: 1rem; border: 2px solid #8f8a82; border-radius: 50%; }
+.start-opt__box b { font: 600 1.0625rem/1.25 var(--f-body); color: var(--fg); }
+.start-opt__box small { color: var(--muted); font-size: .9375rem; }
+.start-opt input:checked + .start-opt__box { border-color: var(--accent); }
+.start-opt input:checked + .start-opt__box::before { border-color: var(--accent); background: radial-gradient(circle, var(--accent) 0 40%, transparent 46%); }
+.start-opt input:focus-visible + .start-opt__box { outline: 2px solid var(--accent); outline-offset: 0; }
 .form__status { padding: .9rem 1rem; border: 1px solid var(--accent); color: var(--fg); }
 .form__fine { color: var(--muted); font-size: .9375rem; }
 .form__fine a { text-decoration-color: var(--accent); text-underline-offset: 3px; }

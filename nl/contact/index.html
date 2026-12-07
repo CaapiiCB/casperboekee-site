@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Contact &amp; gratis kennismaking | Casper Boekee</title>
-<meta name="description" content="Vraag een gratis kennismaking van 30 minuten aan met personal trainer Casper Boekee in Amsterdam. Via het formulier, WhatsApp of e-mail.">
+<title>Contact &amp; gratis kennismakingsgesprek | Casper Boekee</title>
+<meta name="description" content="Plan een gratis kennismakingsgesprek van 15 minuten met personal trainer Casper Boekee in Amsterdam. Via het formulier, WhatsApp of e-mail.">
 <link rel="canonical" href="https://www.casperboekee.com/nl/contact/">
 <link rel="alternate" hreflang="en" href="https://www.casperboekee.com/contact/">
 <link rel="alternate" hreflang="nl" href="https://www.casperboekee.com/nl/contact/">
 <link rel="alternate" hreflang="x-default" href="https://www.casperboekee.com/contact/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Casper Boekee">
-<meta property="og:title" content="Contact &amp; gratis kennismaking | Casper Boekee">
-<meta property="og:description" content="Vraag een gratis kennismaking van 30 minuten aan met personal trainer Casper Boekee in Amsterdam. Via het formulier, WhatsApp of e-mail.">
+<meta property="og:title" content="Contact &amp; gratis kennismakingsgesprek | Casper Boekee">
+<meta property="og:description" content="Plan een gratis kennismakingsgesprek van 15 minuten met personal trainer Casper Boekee in Amsterdam. Via het formulier, WhatsApp of e-mail.">
 <meta property="og:url" content="https://www.casperboekee.com/nl/contact/">
 <meta property="og:image" content="https://www.casperboekee.com/assets/img/casper-boekee-personal-trainer-og.jpg">
 <meta property="og:locale" content="nl_NL">
@@ -47,14 +47,14 @@
       <a class="nav__biz" href="../../nl/business/">Bedrijven</a>
       <a class="nav__about" href="../../nl/about/">Over mij</a>
       <a class="nav__contact" href="../../nl/contact/" aria-current="page">Contact</a>
-      <a class="btn nav__cta" href="#contact">Gratis kennismaking</a>
+      <a class="btn nav__cta" href="#contact">Gratis kennismakingsgesprek</a>
     </nav>
     <div class="site-header__tools">
       <div class="lang" aria-label="Language">
         <a href="../../contact/" lang="en" hreflang="en">EN</a>
         <a href="../../nl/contact/" lang="nl" hreflang="nl" aria-current="true">NL</a>
       </div>
-      <a class="btn btn--sm site-header__cta" href="#contact">Gratis kennismaking</a>
+      <a class="btn btn--sm site-header__cta" href="#contact">Gratis belafspraak</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="Menu" data-close="Sluiten">
         <span class="menu-btn__bars" aria-hidden="true"></span><span class="menu-btn__label">Menu</span>
       </button>
@@ -70,10 +70,10 @@
     <div class="contact__intro">
       <p class="eyebrow">Contact</p>
       <h1 class="h-xl">Neem contact op</h1>
-      <p class="lead">Vraag een gratis kennismaking van 30 minuten aan. We bespreken je doel en kijken of het klikt. Je zit nergens aan vast.</p>
+      <p class="lead">Begin met een gratis telefoongesprek van 15 minuten. We bespreken je doel en kijken of het klikt. Zo ja, dan plannen we een gratis proeftraining van 30 minuten in de gym. Je zit nergens aan vast.</p>
       <ul class="checks">
-        <li>Gratis, 30 minuten</li>
-        <li>In Amsterdam</li>
+        <li>Gratis telefoongesprek van 15 minuten</li>
+        <li>Daarna een gratis proeftraining in Amsterdam</li>
         <li>Persoonlijk antwoord binnen 24 uur</li>
       </ul>
       <p class="contact__direct">Liever direct contact?</p>
@@ -87,10 +87,23 @@
     <div class="contact__form">
       <form class="form" id="intro-form" method="post" action="https://api.web3forms.com/submit" data-endpoint="https://api.web3forms.com/submit" data-key="a7fcf73f-2766-4a95-b37b-6831a1db2fb0" novalidate>
   <input type="hidden" name="access_key" value="a7fcf73f-2766-4a95-b37b-6831a1db2fb0">
-  <input type="hidden" name="subject" value="Nieuwe kennismakingsaanvraag via casperboekee.com">
+  <input type="hidden" name="subject" value="Nieuwe aanvraag kennismakingsgesprek via casperboekee.com">
   <input type="hidden" name="from_name" value="casperboekee.com">
   <input type="hidden" name="language" value="nl">
   <input type="checkbox" name="botcheck" id="f-botcheck" class="form__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <fieldset class="field start-choice">
+    <legend>Hoe wil je beginnen?</legend>
+    <div class="start-choice__opts">
+      <label class="start-opt">
+        <input type="radio" name="start" value="Gratis kennismakingsgesprek" data-kind="call" checked>
+        <span class="start-opt__box"><b>Gratis kennismakingsgesprek</b><small>15 min bellen · aanbevolen</small></span>
+      </label>
+      <label class="start-opt">
+        <input type="radio" name="start" value="Direct een gratis proeftraining" data-kind="trial">
+        <span class="start-opt__box"><b>Direct een gratis proeftraining</b><small>30 min in de gym</small></span>
+      </label>
+    </div>
+  </fieldset>
   <div class="field">
     <label for="f-name">Naam</label>
     <input id="f-name" name="name" type="text" autocomplete="name" required>
@@ -101,9 +114,18 @@
       <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required>
     </div>
     <div class="field">
-      <label for="f-phone">Telefoon (optioneel)</label>
-      <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+      <label for="f-phone" data-req="Telefoon" data-opt="Telefoon (optioneel)">Telefoon</label>
+      <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
     </div>
+  </div>
+  <div class="field" id="f-when-wrap">
+    <label for="f-when">Beste moment om te bellen</label>
+    <select id="f-when" name="best_time_to_call">
+      <option>Maakt niet uit</option>
+      <option>Ochtend</option>
+      <option>Middag</option>
+      <option>Avond</option>
+    </select>
   </div>
   <div class="field">
     <label for="f-interest">Wat wil je trainen? (alles 1-op-1)</label>
@@ -121,7 +143,7 @@
     <label for="f-message">Je doel</label>
     <textarea id="f-message" name="message" rows="4" placeholder="Vertel kort wat je wilt bereiken" required></textarea>
   </div>
-  <button class="btn btn--block" type="submit" data-label="Gratis kennismaking" data-sending="Versturen…">Gratis kennismaking</button>
+  <button class="btn btn--block" type="submit" data-label="Verstuur aanvraag" data-sending="Versturen…">Verstuur aanvraag</button>
   <p class="form__status" role="status" aria-live="polite" hidden
      data-success="Bedankt! Je aanvraag is binnen. Ik neem persoonlijk contact met je op." data-error="Er ging iets mis. Stuur een WhatsApp of mail naar info@casperboekee.com." data-demo="Testmodus: het formulier is nog niet gekoppeld, dus er is niets verstuurd." data-invalid="Controleer de gemarkeerde velden."></p>
   <p class="form__fine">Ik gebruik je gegevens alleen om op je aanvraag te reageren. Jonger dan 16? Vraag je ouder of voogd om de aanvraag te versturen. <a href="../../nl/privacy/">Privacyverklaring</a> · <a href="../../nl/terms/">Algemene voorwaarden</a></p>
@@ -180,7 +202,7 @@
 </footer>
 
 <div class="cta-bar" data-cta-bar>
-  <a class="btn cta-bar__main" href="#contact">Gratis kennismaking</a>
+  <a class="btn cta-bar__main" href="#contact">Gratis belafspraak</a>
   <a class="btn btn--ghost cta-bar__wa" href="https://wa.me/31615524981?text=Hoi%20Casper%2C%20ik%20heb%20interesse%20in%20personal%20training" data-goatcounter-click="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.5L3.5 20.5l1.4-4.6a8.4 8.4 0 1 1 15.6-4.3z"/></svg><span>WhatsApp</span></a>
 </div>
 </div>

@@ -87,6 +87,22 @@
         el.setAttribute('aria-invalid', 'false');
       }
     });
+    /* Gesprek of direct proeftraining: telefoon verplicht en "beste moment" alleen bij een belafspraak */
+    var startOpts = form.querySelectorAll('input[name="start"]');
+    function syncStart() {
+      var sel = form.querySelector('input[name="start"]:checked');
+      var call = !sel || sel.dataset.kind === 'call';
+      var phone = form.querySelector('#f-phone'), lab = form.querySelector('label[for="f-phone"]'), when = form.querySelector('#f-when-wrap');
+      if (phone && lab && lab.dataset.req) {
+        phone.required = call;
+        lab.textContent = call ? lab.dataset.req : lab.dataset.opt;
+        if (!call) { phone.classList.remove('is-invalid'); phone.setAttribute('aria-invalid', 'false'); }
+      }
+      if (when) when.hidden = !call;
+    }
+    startOpts.forEach(function (r) { r.addEventListener('change', syncStart); });
+    form.addEventListener('reset', function () { setTimeout(syncStart, 0); });
+    syncStart();
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var ok = true;

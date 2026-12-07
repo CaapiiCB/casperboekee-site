@@ -134,13 +134,26 @@
 </section>
 {%- endmacro %}
 
-{% macro form(interest_default=0, submit=None, interest_label=None) -%}
+{% macro form(interest_default=0, submit=None, interest_label=None, start_choice=True) -%}
 <form class="form" id="intro-form" method="post"{% if not preview %} action="{{ site.form_endpoint }}"{% endif %} data-endpoint="{{ site.form_endpoint }}" data-key="{{ site.form_key }}" novalidate>
   <input type="hidden" name="access_key" value="{{ site.form_key }}">
   <input type="hidden" name="subject" value="{{ t.contact.form.subject }}">
   <input type="hidden" name="from_name" value="casperboekee.com">
   <input type="hidden" name="language" value="{{ t.lang }}">
   <input type="checkbox" name="botcheck" id="f-botcheck" class="form__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  {%- if start_choice %}
+  <fieldset class="field start-choice">
+    <legend>{{ t.contact.form.start }}</legend>
+    <div class="start-choice__opts">
+      {%- for val, title, meta in t.contact.form.start_opts %}
+      <label class="start-opt">
+        <input type="radio" name="start" value="{{ title }}" data-kind="{{ val }}"{{ ' checked' if loop.first }}>
+        <span class="start-opt__box"><b>{{ title }}</b><small>{{ meta }}</small></span>
+      </label>
+      {%- endfor %}
+    </div>
+  </fieldset>
+  {%- endif %}
   <div class="field">
     <label for="f-name">{{ t.contact.form.name }}</label>
     <input id="f-name" name="name" type="text" autocomplete="name" required>
@@ -151,10 +164,20 @@
       <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required>
     </div>
     <div class="field">
-      <label for="f-phone">{{ t.contact.form.phone }}</label>
-      <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+      <label for="f-phone"{% if start_choice %} data-req="{{ t.contact.form.phone }}" data-opt="{{ t.contact.form.phone_opt }}"{% endif %}>{{ t.contact.form.phone if start_choice else t.contact.form.phone_opt }}</label>
+      <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"{% if start_choice %} required{% endif %}>
     </div>
   </div>
+  {%- if start_choice %}
+  <div class="field" id="f-when-wrap">
+    <label for="f-when">{{ t.contact.form.when }}</label>
+    <select id="f-when" name="best_time_to_call">
+      {%- for o in t.contact.form.when_opts %}
+      <option>{{ o }}</option>
+      {%- endfor %}
+    </select>
+  </div>
+  {%- endif %}
   <div class="field">
     <label for="f-interest">{{ interest_label or t.contact.form.interest }}</label>
     <select id="f-interest" name="interest">
@@ -183,7 +206,7 @@
 </dl>
 {%- endmacro %}
 
-{% macro contact_section(tag='h2', eyebrow=None, title=None, lead=None, interest_default=0, points=None, submit=None, interest_label=None) -%}
+{% macro contact_section(tag='h2', eyebrow=None, title=None, lead=None, interest_default=0, points=None, submit=None, interest_label=None, start_choice=True) -%}
 <section class="section contact" id="contact">
   <div class="wrap contact__grid">
     <div class="contact__intro">
@@ -205,7 +228,7 @@
       {{ contact_details() }}
     </div>
     <div class="contact__form">
-      {{ form(interest_default, submit, interest_label) }}
+      {{ form(interest_default, submit, interest_label, start_choice) }}
     </div>
   </div>
 </section>

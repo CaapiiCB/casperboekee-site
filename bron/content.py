@@ -100,10 +100,10 @@ EN = {
         "prices": "Prices",
         "contact": "Contact",
     },
-    "cta_short": "Free intro",
-    "cta": "Free intro",
+    "cta_short": "Free intro call",
+    "cta": "Free intro call",
     "cta_wa": "WhatsApp me",
-    "cta_note": "Free · 30 minutes · Amsterdam",
+    "cta_note": "Free · 15-minute call · No obligation",
     "logo_sub": ["Personal", "Trainer"],
     "whatsapp_text": "Hi Casper, I'm interested in personal training",
     "more": "More",
@@ -111,23 +111,23 @@ EN = {
     "meta": {
         "home": {
             "title": "Personal Trainer Amsterdam | Muay Thai & Strength | Casper Boekee",
-            "desc": "1-on-1 personal training in Amsterdam: Muay Thai, strength & conditioning and functional training. Certified personal trainer in Amsterdam. Book a free 30-minute intro.",
+            "desc": "1-on-1 personal training in Amsterdam: Muay Thai, strength & conditioning and functional training. Certified personal trainer in Amsterdam. Book a free intro call.",
         },
         "personal-training": {
             "title": "Personal Training Amsterdam | Functional Strength | Casper Boekee",
-            "desc": "1-on-1 personal training in Amsterdam. Work towards getting stronger, fitter and moving with less pain, with a clear plan and measurable progress. Free 30-minute intro.",
+            "desc": "1-on-1 personal training in Amsterdam. Work towards getting stronger, fitter and moving with less pain, with a clear plan and measurable progress. Free intro call.",
         },
         "muay-thai": {
             "title": "Muay Thai Training Amsterdam | 1-on-1 | Casper Boekee",
-            "desc": "1-on-1 Muay Thai training in Amsterdam: technique, padwork and conditioning, from complete beginner to advanced. Free 30-minute intro.",
+            "desc": "1-on-1 Muay Thai training in Amsterdam: technique, padwork and conditioning, from complete beginner to advanced. Free intro call.",
         },
         "performance-scan": {
             "title": "Performance Scan Amsterdam (coming soon) | Casper Boekee",
             "desc": "Coming soon: a 90-minute performance assessment in Amsterdam with 20+ measurements of body composition, posture, mobility, strength and conditioning, with heart rate monitoring. Personal report and training plan. €250.",
         },
         "contact": {
-            "title": "Contact & Free Intro | Casper Boekee",
-            "desc": "Request a free 30-minute intro with personal trainer Casper Boekee in Amsterdam. Use the form, WhatsApp or email.",
+            "title": "Contact & Free Intro Call | Casper Boekee",
+            "desc": "Book a free 15-minute intro call with personal trainer Casper Boekee in Amsterdam. Use the form, WhatsApp or email.",
         },
         "privacy": {
             "title": "Privacy | Casper Boekee",
@@ -195,7 +195,7 @@ EN = {
         "eyebrow": "How it works",
         "h": "From first meeting to measurable progress",
         "steps": [
-            ("Free intro", "We meet at the gym for 30 minutes and talk about your goals, your background and what has or hasn't worked before."),
+            ("Intro call & trial session", "A free 15-minute phone call about your goals, your background and what has or hasn't worked before. If it clicks, you try a free 30-minute session at the gym."),
             ("Screening", "With a 10-session package I measure your starting point: movement, strength, mobility and posture. For a single session we do a short check."),
             ("Your plan", "You get a clear training plan built around your goal, schedule and body."),
             ("Train & track", "We train 1-on-1 and re-test regularly, so you see your progress in numbers."),
@@ -223,7 +223,7 @@ EN = {
         "pay": "You'll receive an invoice by email, payable within 14 days by iDEAL or bank transfer. A package is paid before the first session.",
         "valid": "A 10-session package is valid for 6 months. Cancel or reschedule free of charge up to 24 hours in advance.",
         "terms_link": "Terms and conditions",
-        "start": "Not sure yet? Start with a free 30-minute intro.",
+        "start": "Not sure yet? Start with a free 15-minute intro call.",
     },
     "about": {
         "eyebrow": "About me",
@@ -289,16 +289,16 @@ EN = {
             "mt": ("Do you offer Muay Thai sessions?", "Yes. You can book Muay Thai on its own or combine it with strength training, depending on your goal."),
             "mt_expect": ("What can I expect from a Muay Thai session?", "Technique, padwork and conditioning, built up step by step. You learn to punch, kick, knee and elbow properly, and you get fitter while doing it."),
             "beginners": ("Is Muay Thai suitable for beginners?", "Absolutely. I coach complete beginners to advanced athletes, step by step."),
-            "where": ("Where do the sessions take place?", "In a fully equipped gym in Amsterdam. We agree on the exact location when you book your free intro."),
-            "book": ("How do I book a session?", "Request a free intro through the form or send a WhatsApp. I'll reply personally within 24 hours."),
+            "where": ("Where do the sessions take place?", "In a fully equipped gym in Amsterdam. I'll share the exact location during your intro call."),
+            "book": ("How do I book a session?", "Request a free intro call through the form or send a WhatsApp. I'll get back to you personally within 24 hours, and after the call we plan your free trial session."),
             "pay": ("How do I pay?", "You'll receive an invoice by email, payable within 14 days by iDEAL or bank transfer. A 10-session package is paid before the first session; single sessions are invoiced afterwards. Prices include 21% VAT."),
         },
     },
     "contact": {
-        "eyebrow": "Free intro",
-        "h": "Let's meet.",
-        "lead": "Request a free 30-minute intro. We talk about your goal and see if we're a match. No strings attached.",
-        "points": ["Free, 30 minutes", "In Amsterdam", "Personal reply within 24 hours"],
+        "eyebrow": "Free intro call",
+        "h": "Let's talk.",
+        "lead": "Start with a free 15-minute phone call. We talk about your goal and see if we're a match. If it clicks, we plan a free 30-minute trial session at the gym. No strings attached.",
+        "points": ["Free 15-minute phone call", "Then a free trial session in Amsterdam", "Personal reply within 24 hours"],
         "direct": "Prefer to get in touch directly?",
         "book_q": "Rather pick a time yourself?",
         "book_btn": "Choose a time in my calendar",
@@ -306,12 +306,17 @@ EN = {
         "form": {
             "name": "Name",
             "email": "Email",
-            "phone": "Phone (optional)",
+            "phone": "Phone",
+            "phone_opt": "Phone (optional)",
+            "start": "How would you like to start?",
+            "start_opts": [("call", "Free intro call", "15 min by phone · recommended"), ("trial", "Straight to a free trial session", "30 min at the gym")],
+            "when": "Best time to call",
+            "when_opts": ["No preference", "Morning", "Afternoon", "Evening"],
             "interest": "What would you like to train? (all 1-on-1)",
             "options": ["Functional Strength", "Muay Thai", "Both: Muay Thai & Functional Strength", "Personal training at home", "Training plan without PT (€35)", "Corporate training", "Performance Scan", "Something else / not sure yet"],
             "message": "Your goal",
             "placeholder": "Tell me briefly what you want to achieve",
-            "submit": "Free intro",
+            "submit": "Send request",
             "sending": "Sending…",
             "privacy": "I only use your details to reply to your request. Under 16? Ask a parent or guardian to send the request.",
             "privacy_link": "Privacy statement",
@@ -320,7 +325,7 @@ EN = {
             "success": "Thanks! Your request is in. I'll get back to you personally.",
             "error": "Something went wrong. Please send a WhatsApp or email info@casperboekee.com.",
             "demo": "Test mode: the form isn't connected yet, so nothing was sent.",
-            "subject": "New intro request via casperboekee.com",
+            "subject": "New intro call request via casperboekee.com",
         },
         "labels": {"whatsapp": "WhatsApp", "email": "Email", "phone": "Phone", "location": "Location", "route": "Open in Google Maps", "instagram": "Instagram"},
     },
@@ -341,7 +346,7 @@ EN = {
         "cta_p": "Send me a message through the form or WhatsApp and I'll let you know as soon as the scan is available.",
         "option": "Performance Scan (waitlist)",
     },
-    "cta_band": {"h": "Book your free intro today", "p": "30 minutes, free and without obligation. We talk about your goal and see if we're a match."},
+    "cta_band": {"h": "Book your free intro call today", "p": "15 minutes on the phone, free and without obligation. We talk about your goal and see if we're a match."},
     "pt": {
         "eyebrow": "Personal training · Amsterdam",
         "h1": "Personal Training",
@@ -452,7 +457,7 @@ EN = {
         "updated": "Last updated: 4 December 2026",
         "sections": [
             ("Who I am", ["Casper Boekee Personal Training, Marius Bauerstraat 28, 1062 AR Amsterdam. Chamber of Commerce number 89761286. I'm responsible for how your data is handled. Questions about your data: info@casperboekee.com."]),
-            ("When you send the contact form", ["I receive your name, email address, phone number (if you fill it in), what you're interested in and your message. I use these only to reply to your request and to plan your intro or session. Legal basis: the steps you ask me to take before we enter into an agreement (article 6(1)(b) GDPR).", "Please don't share medical details in the form. We discuss those in person during the intake.", "I don't use your details for newsletters or advertising."]),
+            ("When you send the contact form", ["I receive your name, email address, phone number (if you fill it in), what you're interested in and your message. I use these only to reply to your request to call you and to plan your trial session or training. Legal basis: the steps you ask me to take before we enter into an agreement (article 6(1)(b) GDPR).", "Please don't share medical details in the form. We discuss those in person during the intake.", "I don't use your details for newsletters or advertising."]),
             ("When you request a training plan", ["Through the questionnaire I receive your name, email, phone number (if you fill it in), age, goal, training experience and schedule, and any injuries or complaints. I only use health information with your explicit consent and only to make your plan. Legal basis: the agreement and your consent. I keep the data until 1 year after delivering the plan, or shorter if you ask."]),
             ("When you become a client", ["I keep your contact details, your intake, your training plan, what we trained and your test results, so I can coach you and send invoices. Legal basis: the agreement we have. I'm legally required to keep invoices for 7 years.", "Details about your health, such as injuries, complaints or medication, are special-category data. I record them only with your explicit consent and only to make your training safe and suitable. You can withdraw that consent at any time; I'll then delete them."]),
             ("How long", ["A request through the form: until it has been handled. If you don't become a client, I delete it within 12 months.", "Client details: up to 2 years after your last session, so we can pick up where we left off if you return. Invoices: 7 years, as required by tax law."]),
@@ -494,10 +499,10 @@ NL = {
         "prices": "Prijzen",
         "contact": "Contact",
     },
-    "cta_short": "Gratis kennismaking",
-    "cta": "Gratis kennismaking",
+    "cta_short": "Gratis belafspraak",
+    "cta": "Gratis kennismakingsgesprek",
     "cta_wa": "Stuur een WhatsApp",
-    "cta_note": "Gratis · 30 minuten · Amsterdam",
+    "cta_note": "Gratis · 15 min bellen · Vrijblijvend",
     "logo_sub": ["Personal", "Trainer"],
     "whatsapp_text": "Hoi Casper, ik heb interesse in personal training",
     "more": "Meer",
@@ -505,7 +510,7 @@ NL = {
     "meta": {
         "home": {
             "title": "Personal Trainer Amsterdam | Muay Thai & Kracht | Casper Boekee",
-            "desc": "1-op-1 personal training in Amsterdam: Muay Thai, strength & conditioning en functionele training. Gecertificeerd personal trainer in Amsterdam. Plan een gratis kennismaking van 30 minuten.",
+            "desc": "1-op-1 personal training in Amsterdam: Muay Thai, strength & conditioning en functionele training. Gecertificeerd personal trainer in Amsterdam. Plan een gratis kennismakingsgesprek.",
         },
         "personal-training": {
             "title": "Personal Training Amsterdam | Functional Strength | Casper Boekee",
@@ -513,15 +518,15 @@ NL = {
         },
         "muay-thai": {
             "title": "Muay Thai Training Amsterdam | 1-op-1 | Casper Boekee",
-            "desc": "1-op-1 Muay Thai-training in Amsterdam: techniek, padwork en conditie, van complete beginner tot gevorderd. Gratis kennismaking van 30 minuten.",
+            "desc": "1-op-1 Muay Thai-training in Amsterdam: techniek, padwork en conditie, van complete beginner tot gevorderd. Gratis kennismakingsgesprek.",
         },
         "performance-scan": {
             "title": "Performance Scan Amsterdam (binnenkort) | Casper Boekee",
             "desc": "Binnenkort: een performance assessment van 90 minuten in Amsterdam met 20+ metingen van lichaamssamenstelling, houding, mobiliteit, kracht en conditie, met hartslagmeting. Persoonlijk rapport en trainingsplan. €250.",
         },
         "contact": {
-            "title": "Contact & gratis kennismaking | Casper Boekee",
-            "desc": "Vraag een gratis kennismaking van 30 minuten aan met personal trainer Casper Boekee in Amsterdam. Via het formulier, WhatsApp of e-mail.",
+            "title": "Contact & gratis kennismakingsgesprek | Casper Boekee",
+            "desc": "Plan een gratis kennismakingsgesprek van 15 minuten met personal trainer Casper Boekee in Amsterdam. Via het formulier, WhatsApp of e-mail.",
         },
         "privacy": {
             "title": "Privacy | Casper Boekee",
@@ -589,7 +594,7 @@ NL = {
         "eyebrow": "Zo werkt het",
         "h": "Van eerste kennismaking tot meetbare progressie",
         "steps": [
-            ("Gratis kennismaking", "We spreken 30 minuten af in de gym en bespreken je doelen, je achtergrond en wat eerder wel of niet werkte."),
+            ("Kennismaking & proeftraining", "Een gratis telefoongesprek van 15 minuten over je doelen, je achtergrond en wat eerder wel of niet werkte. Klikt het, dan probeer je een gratis proeftraining van 30 minuten in de gym."),
             ("Screening", "Bij de 10-rittenkaart meet ik je startpunt: beweging, kracht, mobiliteit en houding. Bij een losse sessie doen we een korte check."),
             ("Jouw plan", "Je krijgt een duidelijk trainingsplan, afgestemd op je doel, je agenda en je lichaam."),
             ("Trainen & meten", "We trainen 1-op-1 en testen regelmatig opnieuw, zodat je je vooruitgang in cijfers ziet."),
@@ -617,7 +622,7 @@ NL = {
         "pay": "Je ontvangt een factuur per e-mail, te betalen binnen 14 dagen met iDEAL of bankoverschrijving. Een pakket betaal je vóór de eerste sessie.",
         "valid": "Een 10-rittenkaart is 6 maanden geldig. Tot 24 uur van tevoren kun je kosteloos afzeggen of verzetten.",
         "terms_link": "Algemene voorwaarden",
-        "start": "Nog niet zeker? Begin met een gratis kennismaking van 30 minuten.",
+        "start": "Nog niet zeker? Begin met een gratis kennismakingsgesprek van 15 minuten.",
     },
     "about": {
         "eyebrow": "Over mij",
@@ -683,16 +688,16 @@ NL = {
             "mt": ("Geef je ook Muay Thai-trainingen?", "Ja. Je kunt Muay Thai los boeken of combineren met krachttraining, afhankelijk van je doel."),
             "mt_expect": ("Wat kan ik verwachten van een Muay Thai-training?", "Techniek, padwork en conditie, stap voor stap opgebouwd. Je leert goed stoten, trappen, knieën en ellebogen, en je wordt er fitter van."),
             "beginners": ("Is Muay Thai geschikt voor beginners?", "Zeker. Ik coach complete beginners tot gevorderden, stap voor stap."),
-            "where": ("Waar vinden de trainingen plaats?", "In een volledig uitgeruste gym in Amsterdam. De precieze plek spreken we af als je je gratis kennismaking plant."),
-            "book": ("Hoe boek ik een training?", "Vraag een gratis kennismaking aan via het formulier of stuur een WhatsApp. Ik reageer persoonlijk binnen 24 uur."),
+            "where": ("Waar vinden de trainingen plaats?", "In een volledig uitgeruste gym in Amsterdam. De precieze plek hoor je tijdens het kennismakingsgesprek."),
+            "book": ("Hoe boek ik een training?", "Vraag een gratis kennismakingsgesprek aan via het formulier of stuur een WhatsApp. Ik neem binnen 24 uur persoonlijk contact op, en na het gesprek plannen we je gratis proeftraining."),
             "pay": ("Hoe betaal ik?", "Je ontvangt een factuur per e-mail, te betalen binnen 14 dagen met iDEAL of bankoverschrijving. Een 10-rittenkaart betaal je vóór de eerste sessie; losse sessies factureer ik achteraf. Prijzen zijn inclusief 21% btw."),
         },
     },
     "contact": {
-        "eyebrow": "Gratis kennismaking",
-        "h": "Kom kennismaken.",
-        "lead": "Vraag een gratis kennismaking van 30 minuten aan. We bespreken je doel en kijken of het klikt. Je zit nergens aan vast.",
-        "points": ["Gratis, 30 minuten", "In Amsterdam", "Persoonlijk antwoord binnen 24 uur"],
+        "eyebrow": "Gratis kennismakingsgesprek",
+        "h": "Even bellen?",
+        "lead": "Begin met een gratis telefoongesprek van 15 minuten. We bespreken je doel en kijken of het klikt. Zo ja, dan plannen we een gratis proeftraining van 30 minuten in de gym. Je zit nergens aan vast.",
+        "points": ["Gratis telefoongesprek van 15 minuten", "Daarna een gratis proeftraining in Amsterdam", "Persoonlijk antwoord binnen 24 uur"],
         "direct": "Liever direct contact?",
         "book_q": "Liever zelf direct een tijd kiezen?",
         "book_btn": "Kies een tijd in mijn agenda",
@@ -700,12 +705,17 @@ NL = {
         "form": {
             "name": "Naam",
             "email": "E-mail",
-            "phone": "Telefoon (optioneel)",
+            "phone": "Telefoon",
+            "phone_opt": "Telefoon (optioneel)",
+            "start": "Hoe wil je beginnen?",
+            "start_opts": [("call", "Gratis kennismakingsgesprek", "15 min bellen · aanbevolen"), ("trial", "Direct een gratis proeftraining", "30 min in de gym")],
+            "when": "Beste moment om te bellen",
+            "when_opts": ["Maakt niet uit", "Ochtend", "Middag", "Avond"],
             "interest": "Wat wil je trainen? (alles 1-op-1)",
             "options": ["Functional Strength", "Muay Thai", "Allebei: Muay Thai & Functional Strength", "Personal training aan huis", "Trainingsschema zonder PT (€35)", "Bedrijfstraining", "Performance Scan", "Iets anders / weet ik nog niet"],
             "message": "Je doel",
             "placeholder": "Vertel kort wat je wilt bereiken",
-            "submit": "Gratis kennismaking",
+            "submit": "Verstuur aanvraag",
             "sending": "Versturen…",
             "privacy": "Ik gebruik je gegevens alleen om op je aanvraag te reageren. Jonger dan 16? Vraag je ouder of voogd om de aanvraag te versturen.",
             "privacy_link": "Privacyverklaring",
@@ -714,7 +724,7 @@ NL = {
             "success": "Bedankt! Je aanvraag is binnen. Ik neem persoonlijk contact met je op.",
             "error": "Er ging iets mis. Stuur een WhatsApp of mail naar info@casperboekee.com.",
             "demo": "Testmodus: het formulier is nog niet gekoppeld, dus er is niets verstuurd.",
-            "subject": "Nieuwe kennismakingsaanvraag via casperboekee.com",
+            "subject": "Nieuwe aanvraag kennismakingsgesprek via casperboekee.com",
         },
         "labels": {"whatsapp": "WhatsApp", "email": "E-mail", "phone": "Telefoon", "location": "Locatie", "route": "Open in Google Maps", "instagram": "Instagram"},
     },
@@ -735,7 +745,7 @@ NL = {
         "cta_p": "Stuur me een bericht via het formulier of WhatsApp, dan laat ik het je weten zodra de scan beschikbaar is.",
         "option": "Performance Scan (wachtlijst)",
     },
-    "cta_band": {"h": "Plan vandaag je gratis kennismaking", "p": "30 minuten, gratis en vrijblijvend. We bespreken je doel en kijken of het klikt."},
+    "cta_band": {"h": "Plan vandaag je gratis kennismakingsgesprek", "p": "15 minuten bellen, gratis en vrijblijvend. We bespreken je doel en kijken of het klikt."},
     "pt": {
         "eyebrow": "Personal training · Amsterdam",
         "h1": "Personal Training",
@@ -846,7 +856,7 @@ NL = {
         "updated": "Laatst bijgewerkt: 4 december 2026",
         "sections": [
             ("Wie ik ben", ["Casper Boekee Personal Training, Marius Bauerstraat 28, 1062 AR Amsterdam. KvK-nummer 89761286. Ik ben verantwoordelijk voor de verwerking van je gegevens. Vragen over je gegevens: info@casperboekee.com."]),
-            ("Als je het contactformulier verstuurt", ["Ik ontvang je naam, e-mailadres, telefoonnummer (als je dat invult), waar je interesse in hebt en je bericht. Die gebruik ik alleen om op je aanvraag te reageren en je kennismaking of training te plannen. Grondslag: de stappen die je mij vraagt te zetten voordat we een overeenkomst sluiten (artikel 6 lid 1 onder b AVG).", "Deel in het formulier liever geen medische gegevens. Die bespreken we persoonlijk tijdens de intake.", "Ik gebruik je gegevens niet voor nieuwsbrieven of advertenties."]),
+            ("Als je het contactformulier verstuurt", ["Ik ontvang je naam, e-mailadres, telefoonnummer (als je dat invult), waar je interesse in hebt en je bericht. Die gebruik ik alleen om op je aanvraag te reageren en je te bellen en je proeftraining of training te plannen. Grondslag: de stappen die je mij vraagt te zetten voordat we een overeenkomst sluiten (artikel 6 lid 1 onder b AVG).", "Deel in het formulier liever geen medische gegevens. Die bespreken we persoonlijk tijdens de intake.", "Ik gebruik je gegevens niet voor nieuwsbrieven of advertenties."]),
             ("Als je een trainingsschema aanvraagt", ["Via de vragenlijst ontvang ik je naam, e-mail, telefoonnummer (als je dat invult), leeftijd, doel, trainingservaring en planning, en eventuele blessures of klachten. Gezondheidsinformatie gebruik ik alleen met je uitdrukkelijke toestemming en alleen om je schema te maken. Grondslag: de overeenkomst en je toestemming. Ik bewaar de gegevens tot 1 jaar na levering van het schema, of korter als je dat vraagt."]),
             ("Als je klant wordt", ["Ik bewaar je contactgegevens, je intake, je trainingsplan, wat we getraind hebben en je testresultaten, zodat ik je kan coachen en facturen kan sturen. Grondslag: de overeenkomst die we hebben. Facturen moet ik volgens de wet 7 jaar bewaren.", "Gegevens over je gezondheid, zoals blessures, klachten of medicijngebruik, zijn bijzondere persoonsgegevens. Die leg ik alleen vast met jouw uitdrukkelijke toestemming en alleen om je training veilig en passend te maken. Je kunt die toestemming altijd intrekken; dan verwijder ik ze."]),
             ("Hoe lang", ["Een aanvraag via het formulier: tot hij is afgehandeld. Word je geen klant, dan verwijder ik hem binnen 12 maanden.", "Klantgegevens: tot 2 jaar na je laatste training, zodat we verder kunnen waar we gebleven waren als je terugkomt. Facturen: 7 jaar, zoals de belastingwet voorschrijft."]),
@@ -901,7 +911,7 @@ NL["about_more"] = "Meer over mij"
 
 # Nieuwe FAQ-vragen
 EN["faq"]["items"].update({
-    "intro_what": ("What happens during the free intro?", "We meet for 30 minutes at the gym. We talk about your goal, your training background and any injuries, and I explain how I would approach it. There's no obligation to continue."),
+    "intro_what": ("What happens during the free intro call?", "We talk on the phone for about 15 minutes about your goal, your training background and any injuries, and I explain how I would approach it. If it clicks, we plan a free 30-minute trial session at the gym. There's no obligation to continue."),
     "level": ("Do I need to be fit to start?", "No. We start at your current level and build up from there. The plan is made for where you are now, not where you think you should be."),
     "bring": ("What should I bring?", "Comfortable sports clothes, training shoes, a water bottle and a towel."),
     "english": ("Do you coach in English?", "Yes. I coach in both Dutch and English."),
@@ -914,7 +924,7 @@ EN["faq"]["items"].update({
     "own": ("Do I get a plan for training on my own?", "Yes. You get your training plan on your phone, with sets, reps and weights, so you know exactly what to do when you train without me."),
 })
 NL["faq"]["items"].update({
-    "intro_what": ("Wat gebeurt er tijdens de gratis kennismaking?", "We spreken 30 minuten af in de gym. We bespreken je doel, je trainingsachtergrond en eventuele blessures, en ik leg uit hoe ik het zou aanpakken. Je zit nergens aan vast."),
+    "intro_what": ("Wat gebeurt er tijdens het gratis kennismakingsgesprek?", "We bellen ongeveer 15 minuten. We bespreken je doel, je trainingsachtergrond en eventuele blessures, en ik leg uit hoe ik het zou aanpakken. Klikt het, dan plannen we een gratis proeftraining van 30 minuten in de gym. Je zit nergens aan vast."),
     "level": ("Moet ik al fit zijn om te beginnen?", "Nee. We beginnen op jouw niveau en bouwen van daaruit op. Het plan is gemaakt voor waar je nu staat, niet voor waar je denkt dat je zou moeten staan."),
     "bring": ("Wat neem ik mee?", "Comfortabele sportkleding, sportschoenen, een waterfles en een handdoek."),
     "english": ("Train je ook in het Engels?", "Ja. Ik coach in het Nederlands en in het Engels."),
@@ -1026,7 +1036,7 @@ EN["method"] = {
     "route_eyebrow": "Your trajectory",
     "route_h": "Step by step",
     "route": [
-        ("Free intro", "30 minutes, free. We talk about your goal, your background and any injuries, and see if we're a match."),
+        ("Free intro call", "15 minutes on the phone, free. We talk about your goal, your background and any injuries. Then a free 30-minute trial session at the gym to see if we're a match."),
         ("Intake and assessment", "You fill in a short intake form. In the first session I test your starting point: movement, mobility, strength and conditioning."),
         ("Your training plan", "Based on your goal and the assessment you get a personal training plan, on your phone, with sets, reps and weights."),
         ("Train and track", "We train 1-on-1. I record what you lift and how it felt, so every session builds on the last one."),
@@ -1063,7 +1073,7 @@ NL["method"] = {
     "route_eyebrow": "Je traject",
     "route_h": "Stap voor stap",
     "route": [
-        ("Gratis kennismaking", "30 minuten, gratis. We bespreken je doel, je achtergrond en eventuele blessures, en kijken of het klikt."),
+        ("Gratis kennismakingsgesprek", "15 minuten bellen, gratis. We bespreken je doel, je achtergrond en eventuele blessures. Daarna een gratis proeftraining van 30 minuten in de gym om te kijken of het klikt."),
         ("Intake en assessment", "Je vult een kort intakeformulier in. In de eerste sessie test ik je startpunt: beweging, mobiliteit, kracht en conditie."),
         ("Je trainingsplan", "Op basis van je doel en het assessment krijg je een persoonlijk trainingsplan, op je telefoon, met sets, herhalingen en gewichten."),
         ("Trainen en bijhouden", "We trainen 1-op-1. Ik houd bij wat je tilt en hoe het voelde, zodat elke training voortbouwt op de vorige."),
@@ -1119,13 +1129,13 @@ EN["lp"] = {
         ],
         "steps_h": "Your first sessions",
         "steps": [
-            ("Free intro", "We meet at the gym, talk about your goal and you get a feel for the training."),
+            ("Intro call & trial session", "A short phone call about your goal, then a free trial session at the gym to get a feel for the training."),
             ("The basics", "Stance, footwork, jab, cross and teep. Slowly, with attention to detail."),
             ("On the pads", "Once the basics are in place, we put them together in combinations on the pads."),
         ],
         "faq": ["beginners", "level", "mt_expect", "bring", "price"],
         "meta_title": "Muay Thai for Beginners Amsterdam | 1-on-1 | Casper Boekee",
-        "meta_desc": "Learn Muay Thai as a complete beginner in 1-on-1 sessions in Amsterdam. Step by step, at your own pace. Book a free 30-minute intro.",
+        "meta_desc": "Learn Muay Thai as a complete beginner in 1-on-1 sessions in Amsterdam. Step by step, at your own pace. Book a free intro call.",
     },
     "personal-training-amsterdam-west": {
         "eyebrow": "Personal trainer · Amsterdam West",
@@ -1153,13 +1163,13 @@ EN["lp"] = {
         ],
         "steps_h": "How to start",
         "steps": [
-            ("Free intro", "30 minutes to talk about your goal."),
+            ("Free intro call", "15 minutes on the phone to talk about your goal."),
             ("Screening", "With a 10-session package I measure your starting point: movement, strength and mobility. For a single session we do a short check."),
             ("Training", "We train 1-on-1 and track your progress."),
         ],
         "faq": ["where", "intro_what", "how_often", "price", "english"],
         "meta_title": "Personal Trainer Amsterdam West | Casper Boekee",
-        "meta_desc": "Personal trainer in Amsterdam West: 1-on-1 training in Amsterdam West. Strength, weight loss, Muay Thai and moving without pain. Free 30-minute intro.",
+        "meta_desc": "Personal trainer in Amsterdam West: 1-on-1 training in Amsterdam West. Strength, weight loss, Muay Thai and moving without pain. Free intro call.",
     },
     "pain-free-strength": {
         "eyebrow": "Personal training · Amsterdam",
@@ -1186,14 +1196,14 @@ EN["lp"] = {
         ],
         "steps_h": "How it works",
         "steps": [
-            ("Free intro", "We talk about your complaints, your history and your goal."),
+            ("Free intro call", "On the phone we talk about your complaints, your history and your goal."),
             ("Screening", "Movement and mobility tests show where we need to start."),
             ("Training plan", "A plan with exercises that fit your body, built up step by step."),
         ],
         "note": "I'm a personal trainer, not a doctor or physiotherapist. I don't diagnose or treat injuries. With a recent injury or a medical condition, check with your GP or physiotherapist first.",
         "faq": ["injury", "level", "results", "how_often", "price"],
         "meta_title": "Strength Training with Less Pain Amsterdam | Casper Boekee",
-        "meta_desc": "Get stronger with less back, knee or shoulder pain. 1-on-1 strength training in Amsterdam with screening and a careful build-up. Free 30-minute intro.",
+        "meta_desc": "Get stronger with less back, knee or shoulder pain. 1-on-1 strength training in Amsterdam with screening and a careful build-up. Free intro call.",
     },
 }
 NL["lp"] = {
@@ -1222,13 +1232,13 @@ NL["lp"] = {
         ],
         "steps_h": "Je eerste trainingen",
         "steps": [
-            ("Gratis kennismaking", "We spreken af in de gym, bespreken je doel en je krijgt een eerste indruk van de training."),
+            ("Kennismaking & proeftraining", "Een kort telefoongesprek over je doel, daarna een gratis proeftraining in de gym voor een eerste indruk van de training."),
             ("De basis", "Stand, voetenwerk, jab, cross en teep. Rustig, met oog voor detail."),
             ("Op de pads", "Zodra de basis staat, zetten we het samen in combinaties op de pads."),
         ],
         "faq": ["beginners", "level", "mt_expect", "bring", "price"],
         "meta_title": "Muay Thai voor beginners Amsterdam | 1-op-1 | Casper Boekee",
-        "meta_desc": "Leer Muay Thai als complete beginner in 1-op-1 trainingen in Amsterdam. Stap voor stap, in je eigen tempo. Plan een gratis kennismaking van 30 minuten.",
+        "meta_desc": "Leer Muay Thai als complete beginner in 1-op-1 trainingen in Amsterdam. Stap voor stap, in je eigen tempo. Plan een gratis kennismakingsgesprek.",
     },
     "personal-training-amsterdam-west": {
         "eyebrow": "Personal trainer · Amsterdam West",
@@ -1256,13 +1266,13 @@ NL["lp"] = {
         ],
         "steps_h": "Zo begin je",
         "steps": [
-            ("Gratis kennismaking", "30 minuten om je doel te bespreken."),
+            ("Gratis kennismakingsgesprek", "15 minuten bellen om je doel te bespreken."),
             ("Screening", "Bij de 10-rittenkaart meet ik je startpunt: beweging, kracht en mobiliteit. Bij een losse sessie doen we een korte check."),
             ("Trainen", "We trainen 1-op-1 en houden je progressie bij."),
         ],
         "faq": ["where", "intro_what", "how_often", "price", "english"],
         "meta_title": "Personal Trainer Amsterdam West | Casper Boekee",
-        "meta_desc": "Personal trainer in Amsterdam West: 1-op-1 training in Amsterdam West. Kracht, afvallen, Muay Thai en pijnvrij bewegen. Gratis kennismaking van 30 minuten.",
+        "meta_desc": "Personal trainer in Amsterdam West: 1-op-1 training in Amsterdam West. Kracht, afvallen, Muay Thai en pijnvrij bewegen. Gratis kennismakingsgesprek.",
     },
     "pain-free-strength": {
         "eyebrow": "Personal training · Amsterdam",
@@ -1289,7 +1299,7 @@ NL["lp"] = {
         ],
         "steps_h": "Zo werkt het",
         "steps": [
-            ("Gratis kennismaking", "We bespreken je klachten, je voorgeschiedenis en je doel."),
+            ("Gratis kennismakingsgesprek", "Aan de telefoon bespreken we je klachten, je voorgeschiedenis en je doel."),
             ("Screening", "Bewegings- en mobiliteitstests laten zien waar we moeten beginnen."),
             ("Trainingsplan", "Een plan met oefeningen die bij je lichaam passen, stap voor stap opgebouwd."),
         ],
@@ -1302,7 +1312,7 @@ NL["lp"] = {
 
 EN["meta"].update({
     "about": {"title": "About Casper Boekee | Personal Trainer Amsterdam", "desc": "Casper Boekee is a certified personal trainer in Amsterdam, coaching Muay Thai, strength & conditioning and functional training 1-on-1."},
-    "method": {"title": "How I Work | Personal Training & Muay Thai | Casper Boekee", "desc": "What to expect: from free intro and assessment to your training plan, a typical personal training or Muay Thai session, and regular re-tests."},
+    "method": {"title": "How I Work | Personal Training & Muay Thai | Casper Boekee", "desc": "What to expect: from free intro call and assessment to your training plan, a typical personal training or Muay Thai session, and regular re-tests."},
     "faq": {"title": "FAQ | Personal Training & Muay Thai Amsterdam | Casper Boekee", "desc": "Answers to common questions about personal training and Muay Thai with Casper Boekee in Amsterdam: getting started, prices, injuries, location and more."},
 })
 NL["meta"].update({
@@ -1333,7 +1343,7 @@ EN["terms"] = {
     "lead": "In plain language: what you can expect from me, and what I expect from you.",
     "sections": [
         ("1. Who and what", ["These terms apply to all personal training, Muay Thai sessions, training plans, the Performance Scan and coaching by Casper Boekee Personal Training (Chamber of Commerce 89761286), Marius Bauerstraat 28, 1062 AR Amsterdam. By booking a session, package or scan you agree to these terms. The latest version is always on casperboekee.com."]),
-        ("2. Free intro", ["The 30-minute intro is free and without obligation."]),
+        ("2. Free intro call and trial session", ["The 15-minute intro call and the 30-minute trial session are free and without obligation."]),
         ("3. Booking sessions", ["We plan sessions together, through WhatsApp, email or the contact form. A session is booked once I've confirmed it. If you arrive late, the session still ends at the agreed time."]),
         ("4. Cancelling or rescheduling", ["You can cancel or reschedule a session free of charge up to 24 hours in advance. If you cancel later or don't show up, the session is charged or deducted from your package.", "Ill? Let me know as early as you can. With sudden illness or circumstances beyond your control I'll look for a fair solution, but that's at my discretion.", "If I have to cancel, we reschedule the session at no extra cost."]),
         ("5. Prices and payment", ["Prices are listed on casperboekee.com and include 21% VAT. You'll receive an invoice by email; pay by iDEAL or bank transfer within 14 days.", "A package of 10 sessions and the Performance Scan are paid before the first session. Single sessions are invoiced afterwards. A price change never applies to a package you've already bought.", "If you don't pay on time, I'll send a reminder first. If payment still doesn't arrive, I can pause sessions until you've paid and charge the statutory collection costs and interest.", "For a coaching programme with a monthly fee, we agree the duration, fee and notice period in writing beforehand, for example by email or WhatsApp."]),
@@ -1355,7 +1365,7 @@ NL["terms"] = {
     "lead": "In gewone taal: wat je van mij kunt verwachten, en wat ik van jou verwacht.",
     "sections": [
         ("1. Voor wie en waarvoor", ["Deze voorwaarden gelden voor alle personal training, Muay Thai-trainingen, trainingsschema's, de Performance Scan en coaching van Casper Boekee Personal Training (KvK 89761286), Marius Bauerstraat 28, 1062 AR Amsterdam. Door een sessie, pakket of scan te boeken, ga je akkoord met deze voorwaarden. De actuele versie staat altijd op casperboekee.com."]),
-        ("2. Gratis kennismaking", ["De kennismaking van 30 minuten is gratis en vrijblijvend."]),
+        ("2. Gratis kennismakingsgesprek en proeftraining", ["Het kennismakingsgesprek van 15 minuten en de proeftraining van 30 minuten zijn gratis en vrijblijvend."]),
         ("3. Sessies boeken", ["We plannen sessies samen, via WhatsApp, e-mail of het contactformulier. Een sessie staat vast zodra ik hem heb bevestigd. Kom je te laat, dan eindigt de sessie toch op de afgesproken tijd."]),
         ("4. Afzeggen of verzetten", ["Tot 24 uur van tevoren kun je een sessie kosteloos afzeggen of verzetten. Zeg je later af of kom je niet, dan wordt de sessie in rekening gebracht of van je rittenkaart afgeboekt.", "Ziek? Laat het zo vroeg mogelijk weten. Bij plotselinge ziekte of overmacht zoek ik een redelijke oplossing, maar dat is geen recht.", "Moet ik zelf afzeggen, dan verzetten we de sessie zonder extra kosten."]),
         ("5. Prijzen en betalen", ["De prijzen staan op casperboekee.com en zijn inclusief 21% btw. Je ontvangt een factuur per e-mail; betalen kan met iDEAL of bankoverschrijving binnen 14 dagen.", "Een pakket van 10 sessies en de Performance Scan betaal je vóór de eerste sessie. Losse sessies factureer ik achteraf. Een prijswijziging geldt nooit voor een pakket dat je al hebt gekocht.", "Betaal je niet op tijd, dan stuur ik eerst een herinnering. Blijft betaling uit, dan kan ik sessies pauzeren tot je hebt betaald en de wettelijke incassokosten en rente in rekening brengen.", "Spreken we een coachingtraject met een maandbedrag af, dan leggen we de looptijd, het bedrag en de opzegtermijn vooraf schriftelijk vast, bijvoorbeeld per e-mail of WhatsApp."]),
@@ -1501,7 +1511,7 @@ EN["lp"]["personal-training-at-home"] = {
     "who": ["you're 60+ and want to stay strong and independent", "you'd rather not go to a gym", "you want to start moving again after a period of inactivity", "you want to work on your balance and stability", "you're arranging this for your father or mother: feel free to get in touch"],
     "note": "I come to your home within Amsterdam; travel is included in the price. Outside Amsterdam by arrangement. I'm a personal trainer, not a doctor or physiotherapist. With a medical condition, check with your GP first.",
     "steps_h": "How it works",
-    "steps": [["Free intro", "A 30-minute visit at your home: we talk about your goal, your health and what you'd like to be able to do."], ["Screening", "Simple tests of strength, balance and mobility show where we start."], ["Training at home", "1 or 2 times a week, at your pace, with a plan that grows with you."]],
+    "steps": [["Free intro call", "A short phone call about your goal and your health. Then a free 30-minute visit at your home to see what you'd like to be able to do."], ["Screening", "Simple tests of strength, balance and mobility show where we start."], ["Training at home", "1 or 2 times a week, at your pace, with a plan that grows with you."]],
     "faq": ["home_need", "injury", "how_often", "level", "price"],
     "meta_title": "Personal Trainer at Home Amsterdam | Seniors | Casper Boekee", "meta_desc": "Personal training at home in Amsterdam, for seniors and anyone who prefers not to go to a gym. Strength, balance and mobility, built up calmly. Free intro.",
 }
@@ -1515,7 +1525,7 @@ NL["lp"]["personal-training-at-home"] = {
     "who": ["je 60+ bent en sterk en zelfstandig wilt blijven", "je liever niet naar een sportschool gaat", "je na een periode van weinig bewegen weer wilt beginnen", "je wilt werken aan je balans en stabiliteit", "je dit regelt voor je vader of moeder: neem gerust contact op"],
     "note": "Ik kom bij je thuis binnen Amsterdam; reistijd zit in de prijs. Daarbuiten in overleg. Ik ben personal trainer, geen arts of fysiotherapeut. Heb je een medische aandoening? Overleg dan eerst met je huisarts.",
     "steps_h": "Zo werkt het",
-    "steps": [["Gratis kennismaking", "Een bezoek van 30 minuten bij je thuis: we bespreken je doel, je gezondheid en wat je weer (beter) wilt kunnen."], ["Screening", "Eenvoudige testjes voor kracht, balans en mobiliteit laten zien waar we beginnen."], ["Training aan huis", "1 of 2 keer per week, in jouw tempo, met een plan dat met je meegroeit."]],
+    "steps": [["Gratis kennismakingsgesprek", "Een kort telefoongesprek over je doel en je gezondheid. Daarna een gratis bezoek van 30 minuten bij je thuis om te kijken wat je weer (beter) wilt kunnen."], ["Screening", "Eenvoudige testjes voor kracht, balans en mobiliteit laten zien waar we beginnen."], ["Training aan huis", "1 of 2 keer per week, in jouw tempo, met een plan dat met je meegroeit."]],
     "faq": ["home_need", "injury", "how_often", "level", "price"],
     "meta_title": "Personal trainer aan huis Amsterdam | Ouderen | Casper Boekee", "meta_desc": "Personal training aan huis in Amsterdam, voor ouderen en iedereen die liever niet naar de sportschool gaat. Kracht, balans en mobiliteit, rustig opgebouwd. Gratis kennismaking.",
 }
@@ -1580,7 +1590,7 @@ EN["cost"] = {
             "10-session pass: €850, so €85 per session and €100 cheaper than 10 single sessions. The pass is valid for 6 months.",
             "Training at home in Amsterdam: same prices, travel time within Amsterdam included.",
             "Training plan without PT: €35 one-off, if you prefer to train on your own.",
-            "All prices include 21% VAT. The first meeting of 30 minutes is free and without obligation.",
+            "All prices include 21% VAT. The 15-minute intro call and the 30-minute trial session are free and without obligation.",
         ]),
         ("What's included", [
             "With the 10-session pass you get an assessment at the start, a personal training plan and re-tests along the way, so you can see your progress in numbers. You also get access to my coaching app, where your plan and progress are kept.",
@@ -1588,19 +1598,19 @@ EN["cost"] = {
         ]),
         ("Is a personal trainer worth the money?", [
             "That depends on what you want. If you train regularly but don't make progress, want to learn a technique properly, or want to start again safely after a period of complaints or inactivity, a trainer helps you avoid mistakes and keep going.",
-            "Tip: start with a free intro and a few sessions. Then decide whether a package suits you. A package is cheaper per session, but only if you actually use it.",
+            "Tip: start with a free intro call and a few sessions. Then decide whether a package suits you. A package is cheaper per session, but only if you actually use it.",
         ]),
         ("How to choose a personal trainer", [
             "Ask what's included in the price: intake, plan, tests, contact between sessions.",
             "Check qualifications and read reviews from other clients.",
             "Ask about the cancellation policy and how long a package is valid.",
-            "Book an intro and see whether it clicks. A good trainer asks about your goal before talking about prices.",
+            "Book an intro call and see whether it clicks. A good trainer asks about your goal before talking about prices.",
         ]),
     ],
     "links_h": "Read more",
     "faq": ["price", "pay", "valid", "cancel", "how_often"],
     "meta_title": "What Does a Personal Trainer Cost in Amsterdam? | Casper Boekee",
-    "meta_desc": "What a personal trainer costs in Amsterdam, why prices differ and what's included. Single session €95, 10 sessions €850 (incl. VAT). Free 30-minute intro.",
+    "meta_desc": "What a personal trainer costs in Amsterdam, why prices differ and what's included. Single session €95, 10 sessions €850 (incl. VAT). Free intro call.",
     "nav": "What does a personal trainer cost?",
 }
 NL["cost"] = {
@@ -1620,7 +1630,7 @@ NL["cost"] = {
             "10-rittenkaart: €850, dus €85 per sessie en €100 goedkoper dan 10 losse sessies. De kaart is 6 maanden geldig.",
             "Training aan huis in Amsterdam: zelfde prijzen, reistijd binnen Amsterdam inbegrepen.",
             "Trainingsschema zonder PT: eenmalig €35, als je liever zelf traint.",
-            "Alle prijzen zijn inclusief 21% btw. De eerste kennismaking van 30 minuten is gratis en vrijblijvend.",
+            "Alle prijzen zijn inclusief 21% btw. Het kennismakingsgesprek van 15 minuten en de proeftraining van 30 minuten zijn gratis en vrijblijvend.",
         ]),
         ("Wat er inbegrepen is", [
             "Bij de 10-rittenkaart krijg je een assessment bij de start, een persoonlijk trainingsplan en hertests onderweg, zodat je je vooruitgang in cijfers ziet. Je krijgt ook toegang tot mijn coaching-app, waarin je plan en je progressie bijgehouden worden.",
@@ -1628,13 +1638,13 @@ NL["cost"] = {
         ]),
         ("Is een personal trainer het geld waard?", [
             "Dat hangt af van wat je wilt. Train je wel, maar kom je niet vooruit, wil je een techniek goed leren, of wil je na een periode met klachten of weinig bewegen veilig opnieuw beginnen? Dan helpt een trainer je fouten te voorkomen en vol te houden.",
-            "Tip: begin met een gratis kennismaking en een paar sessies. Kies daarna of een pakket bij je past. Een pakket is per sessie goedkoper, maar alleen als je het ook echt gebruikt.",
+            "Tip: begin met een gratis kennismakingsgesprek en een paar sessies. Kies daarna of een pakket bij je past. Een pakket is per sessie goedkoper, maar alleen als je het ook echt gebruikt.",
         ]),
         ("Zo kies je een personal trainer", [
             "Vraag wat er in de prijs zit: intake, plan, tests, contact tussen de sessies.",
             "Check de opleiding en lees reviews van andere klanten.",
             "Vraag naar de afzegregels en hoe lang een pakket geldig is.",
-            "Plan een kennismaking en kijk of het klikt. Een goede trainer vraagt eerst naar je doel en praat pas daarna over prijzen.",
+            "Plan een kennismakingsgesprek en kijk of het klikt. Een goede trainer vraagt eerst naar je doel en praat pas daarna over prijzen.",
         ]),
     ],
     "links_h": "Lees verder",
