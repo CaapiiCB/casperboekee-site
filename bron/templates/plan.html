@@ -7,6 +7,7 @@
   'goal': ['M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12', 'M4 20h16M7 20v-7M12 20V6M17 20v-10', 'M12 3c1 4 5 5.5 5 10.5a5 5 0 0 1-10 0c0-3 2-4 2-6.5 1 1 2 2 3 2.5 0-2.5-1-4.5 0-6.5z', 'M3 12h4l2-5 3 10 2-5h7', 'M12 5.5a1.6 1.6 0 1 0 0-.1M12 8v6M8 21l4-7 4 7M5 10.5l7-2.5 7 2.5', 'M12 3a9 9 0 1 0 .01 0zM12 8a4 4 0 1 0 .01 0zM12 11.6v.8'],
   'where': ['M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12', 'M3 11l9-7 9 7M5 10v10h14V10M9 16h6M9 14.5v3M15 14.5v3', 'M3 11l9-7 9 7M5 10v10h14V10M10 20v-5h4v5', 'M12 21v-6M12 3l-6 8h3l-3 4h12l-3-4h3z'],
   'health': ['M5 12.5l4.5 4.5L19 7.5', 'M12 5v14M5 12h14'],
+  'area': ['M12 3a9 9 0 1 0 .01 0zM12 7.5a4.5 4.5 0 1 0 .01 0zM12 11.6v.8', 'M4 9l4-3h8l4 3-2 3-2-1v9H8v-9l-2 1z', 'M9 3v8l-2 10M15 3v8l2 10M9 11h6', 'M12 3v18M9 6h6M9.5 10h5M9 14h6M9.5 18h5', 'M13 3L5 14h6l-1 7 8-11h-6z', 'M5 18a9 9 0 0 1 14-9M19 5v4h-4'],
 } %}
 {% macro ico(p) %}<svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ p }}"/></svg>{% endmacro %}
 {% macro pic(name) %}<div class="quiz__pic">{{ m.img(name, t.gallery_alts.get(name, ''), '(min-width: 760px) 44rem, 100vw') }}</div>{% endmacro %}
@@ -31,7 +32,7 @@
       <input type="checkbox" name="botcheck" class="form__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 
       <div class="quiz__bar" aria-hidden="true">
-        <span class="quiz__count"><b data-count>1</b> {{ q.of }} 6</span>
+        <span class="quiz__count"><b data-count>1</b> {{ q.of }} 7</span>
         <span class="quiz__track"><i data-fill></i></span>
       </div>
 
@@ -45,7 +46,25 @@
         </div>
       </fieldset>
 
-      <fieldset class="quiz__step" data-step="2">
+      <fieldset class="quiz__step" data-step="2" data-areas data-max="2">
+        {{ pic('n-lunge') }}
+        <legend class="quiz__q">{{ q.q_areas }}</legend>
+        <p class="quiz__hint">{{ q.areas_hint }}</p>
+        <div class="quiz__opts quiz__opts--grid">
+          {%- for o in q.areas %}
+          <label class="opt"><input type="checkbox" value="{{ o }}" data-i="{{ loop.index0 }}"><span class="opt__box"><span class="opt__ico">{{ ico(I.area[loop.index0]) }}</span><span class="opt__txt">{{ o }}</span></span></label>
+          {%- endfor %}
+        </div>
+        <p class="quiz__max" data-max-msg hidden>{{ q.areas_max }}</p>
+        <input type="hidden" name="focus_areas" value="">
+        <div class="field quiz__more">
+          <label for="p-goal-more">{{ q.goal_more }}</label>
+          <textarea id="p-goal-more" name="goal_details" rows="2" placeholder="{{ q.goal_more_ph }}"></textarea>
+        </div>
+        <div class="quiz__nav">{{ back() }}<button type="button" class="btn btn--sm" data-next>{{ q.next }} →</button></div>
+      </fieldset>
+
+      <fieldset class="quiz__step" data-step="3">
         {{ pic('n-cue') }}
         <legend class="quiz__q">{{ q.q_level }}</legend>
         <div class="quiz__opts">
@@ -57,7 +76,7 @@
         {{ back() }}
       </fieldset>
 
-      <fieldset class="quiz__step" data-step="3">
+      <fieldset class="quiz__step" data-step="4">
         {{ pic('n-carry') }}
         <legend class="quiz__q">{{ q.q_days }}</legend>
         <div class="quiz__opts quiz__opts--tiles quiz__opts--five">
@@ -68,7 +87,7 @@
         {{ back() }}
       </fieldset>
 
-      <fieldset class="quiz__step" data-step="4">
+      <fieldset class="quiz__step" data-step="5">
         {{ pic('n-reps') }}
         <legend class="quiz__q">{{ q.q_minutes }}</legend>
         <div class="quiz__opts quiz__opts--tiles quiz__opts--three">
@@ -79,7 +98,7 @@
         {{ back() }}
       </fieldset>
 
-      <fieldset class="quiz__step" data-step="5">
+      <fieldset class="quiz__step" data-step="6">
         {{ pic('n-spotwide') }}
         <legend class="quiz__q">{{ q.q_where }}</legend>
         <div class="quiz__opts quiz__opts--grid">
@@ -94,7 +113,7 @@
         <div class="quiz__nav">{{ back() }}<button type="button" class="btn btn--sm" data-next>{{ q.next }} →</button></div>
       </fieldset>
 
-      <fieldset class="quiz__step" data-step="6">
+      <fieldset class="quiz__step" data-step="7">
         {{ pic('n-stretch') }}
         <legend class="quiz__q">{{ q.q_health }}</legend>
         <div class="quiz__opts quiz__opts--grid">
@@ -108,7 +127,7 @@
         <div class="quiz__nav">{{ back() }}<button type="button" class="btn btn--sm" data-next>{{ q.next }} →</button></div>
       </fieldset>
 
-      <div class="quiz__step quiz__result" data-step="7">
+      <div class="quiz__step quiz__result" data-step="8">
         {{ pic('n-cablesmile') }}
         <p class="eyebrow">{{ q.result_eyebrow }}</p>
         <h2 class="h-lg">{{ q.result_h }}</h2>
@@ -118,7 +137,7 @@
           <div><b data-stat="min">–</b><span>{{ q.stat_min }}</span></div>
         </div>
         <dl class="quiz__sum" data-sum
-            data-l-goal="{{ q.rows.goal }}" data-l-focus="{{ q.rows.focus }}" data-l-schedule="{{ q.rows.schedule }}" data-l-phases="{{ q.rows.phases }}"
+            data-l-goal="{{ q.rows.goal }}" data-l-focus="{{ q.rows.focus }}" data-l-areas="{{ q.rows.areas }}" data-l-more="{{ q.rows.more }}" data-l-schedule="{{ q.rows.schedule }}" data-l-phases="{{ q.rows.phases }}"
             data-l-level="{{ q.rows.level }}" data-l-where="{{ q.rows.where }}" data-l-health="{{ q.rows.health }}"
             data-phases="{{ q.phases }}" data-health="{{ q.health_note }}"></dl>
         <ul class="checks quiz__includes">

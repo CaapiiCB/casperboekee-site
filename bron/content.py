@@ -1443,15 +1443,20 @@ NL["plan_page"] = {
 }
 
 EN["plan_page"]["quiz"] = {
-    "intro": "6 short questions · about 2 minutes. At the end you see the outline of your plan.",
+    "intro": "7 short questions · about 2 minutes. At the end you see the outline of your plan.",
     "start": "Start the questionnaire", "of": "of", "back": "Back", "next": "Next",
-    "q_goal": "What is your main goal?", "q_level": "How much training experience do you have?",
+    "q_goal": "What is your main goal?",
+    "q_areas": "Any focus areas?", "areas_hint": "Optional. Choose up to 2, or skip this step.",
+    "areas": ["Core and stability", "Upper body", "Legs and glutes", "Back and posture", "Power and speed", "Mobility"],
+    "areas_max": "You can choose up to 2 focus areas.",
+    "goal_more": "Tell me more about your goal (optional)", "goal_more_ph": "For example: a stronger core for Muay Thai, or being able to do my first pull-up",
+    "q_level": "How much training experience do you have?",
     "q_days": "How many days per week can you train?", "q_minutes": "How long per session?",
     "q_where": "Where do you train?", "eq_ph": "For example: dumbbells up to 12 kg, resistance bands, pull-up bar",
     "q_health": "Do you have injuries or complaints?", "health_no": "No, nothing", "health_yes": "Yes, I'll explain",
     "days_unit": "days", "days_unit_one": "day", "stat_days": "sessions per week", "stat_weeks": "weeks", "stat_min": "minutes per session",
     "result_eyebrow": "Your plan outline", "result_h": "This is what I'll build for you",
-    "rows": {"goal": "Goal", "focus": "Focus", "schedule": "Schedule", "phases": "Structure", "level": "Level", "where": "Where", "health": "Complaints"},
+    "rows": {"goal": "Goal", "focus": "Focus", "areas": "Extra focus", "more": "Your goal in your words", "schedule": "Schedule", "phases": "Structure", "level": "Level", "where": "Where", "health": "Complaints"},
     "focus": [
         "Strength: compound lifts like squat, deadlift and press, with low reps and plenty of rest.",
         "Muscle: enough sets per muscle group, mostly in the 8–12 rep range.",
@@ -1471,15 +1476,20 @@ EN["plan_page"]["quiz"] = {
     "success": "Done! Within 1 working day you receive the invoice with an iDEAL payment link by email.",
 }
 NL["plan_page"]["quiz"] = {
-    "intro": "6 korte vragen · ongeveer 2 minuten. Aan het eind zie je de opzet van jouw schema.",
+    "intro": "7 korte vragen · ongeveer 2 minuten. Aan het eind zie je de opzet van jouw schema.",
     "start": "Start de vragenlijst", "of": "van", "back": "Vorige", "next": "Volgende",
-    "q_goal": "Wat is je belangrijkste doel?", "q_level": "Hoeveel trainingservaring heb je?",
+    "q_goal": "Wat is je belangrijkste doel?",
+    "q_areas": "Wil je ergens extra op focussen?", "areas_hint": "Optioneel. Kies er maximaal 2, of sla deze stap over.",
+    "areas": ["Romp en stabiliteit", "Bovenlichaam", "Benen en billen", "Rug en houding", "Explosiviteit en snelheid", "Mobiliteit"],
+    "areas_max": "Je kunt maximaal 2 focusgebieden kiezen.",
+    "goal_more": "Vertel meer over je doel (optioneel)", "goal_more_ph": "Bijvoorbeeld: een sterkere romp voor Muay Thai, of mijn eerste pull-up kunnen doen",
+    "q_level": "Hoeveel trainingservaring heb je?",
     "q_days": "Hoeveel dagen per week kun je trainen?", "q_minutes": "Hoe lang per training?",
     "q_where": "Waar train je?", "eq_ph": "Bijvoorbeeld: dumbbells tot 12 kg, weerstandsbanden, optrekstang",
     "q_health": "Heb je blessures of klachten?", "health_no": "Nee, niets", "health_yes": "Ja, ik licht het toe",
     "days_unit": "dagen", "days_unit_one": "dag", "stat_days": "trainingen per week", "stat_weeks": "weken", "stat_min": "minuten per training",
     "result_eyebrow": "Jouw schema-opzet", "result_h": "Dit ga ik voor je maken",
-    "rows": {"goal": "Doel", "focus": "Focus", "schedule": "Planning", "phases": "Opbouw", "level": "Niveau", "where": "Waar", "health": "Klachten"},
+    "rows": {"goal": "Doel", "focus": "Focus", "areas": "Extra focus", "more": "Je doel in je eigen woorden", "schedule": "Planning", "phases": "Opbouw", "level": "Niveau", "where": "Waar", "health": "Klachten"},
     "focus": [
         "Kracht: basisoefeningen zoals squat, deadlift en press, met lage herhalingen en ruime rust.",
         "Spieropbouw: genoeg sets per spiergroep, vooral in het bereik van 8–12 herhalingen.",

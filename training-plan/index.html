@@ -72,7 +72,7 @@
   <p class="eyebrow">Training plan · €35</p>
   <h1 class="h-xl">Your personal training plan</h1>
 </header>
-      <p class="lead">6 short questions · about 2 minutes. At the end you see the outline of your plan.</p>
+      <p class="lead">7 short questions · about 2 minutes. At the end you see the outline of your plan.</p>
     </div>
 
     <form class="form quiz" id="intro-form" method="post" action="https://api.web3forms.com/submit" data-endpoint="https://api.web3forms.com/submit" data-key="a7fcf73f-2766-4a95-b37b-6831a1db2fb0" novalidate
@@ -86,7 +86,7 @@
       <input type="checkbox" name="botcheck" class="form__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 
       <div class="quiz__bar" aria-hidden="true">
-        <span class="quiz__count"><b data-count>1</b> of 6</span>
+        <span class="quiz__count"><b data-count>1</b> of 7</span>
         <span class="quiz__track"><i data-fill></i></span>
       </div>
 
@@ -103,7 +103,28 @@
         </div>
       </fieldset>
 
-      <fieldset class="quiz__step" data-step="2">
+      <fieldset class="quiz__step" data-step="2" data-areas data-max="2">
+        <div class="quiz__pic"><img src="../assets/img/casper-boekee-personal-trainer-n-lunge-600.webp" srcset="../assets/img/casper-boekee-personal-trainer-n-lunge-900.webp 900w, ../assets/img/casper-boekee-personal-trainer-n-lunge-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Coaching a split squat with a Bulgarian bag" loading="lazy" decoding="async"></div>
+        <legend class="quiz__q">Any focus areas?</legend>
+        <p class="quiz__hint">Optional. Choose up to 2, or skip this step.</p>
+        <div class="quiz__opts quiz__opts--grid">
+          <label class="opt"><input type="checkbox" value="Core and stability" data-i="0"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 .01 0zM12 7.5a4.5 4.5 0 1 0 .01 0zM12 11.6v.8"/></svg></span><span class="opt__txt">Core and stability</span></span></label>
+          <label class="opt"><input type="checkbox" value="Upper body" data-i="1"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l4-3h8l4 3-2 3-2-1v9H8v-9l-2 1z"/></svg></span><span class="opt__txt">Upper body</span></span></label>
+          <label class="opt"><input type="checkbox" value="Legs and glutes" data-i="2"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v8l-2 10M15 3v8l2 10M9 11h6"/></svg></span><span class="opt__txt">Legs and glutes</span></span></label>
+          <label class="opt"><input type="checkbox" value="Back and posture" data-i="3"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M9 6h6M9.5 10h5M9 14h6M9.5 18h5"/></svg></span><span class="opt__txt">Back and posture</span></span></label>
+          <label class="opt"><input type="checkbox" value="Power and speed" data-i="4"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg></span><span class="opt__txt">Power and speed</span></span></label>
+          <label class="opt"><input type="checkbox" value="Mobility" data-i="5"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 18a9 9 0 0 1 14-9M19 5v4h-4"/></svg></span><span class="opt__txt">Mobility</span></span></label>
+        </div>
+        <p class="quiz__max" data-max-msg hidden>You can choose up to 2 focus areas.</p>
+        <input type="hidden" name="focus_areas" value="">
+        <div class="field quiz__more">
+          <label for="p-goal-more">Tell me more about your goal (optional)</label>
+          <textarea id="p-goal-more" name="goal_details" rows="2" placeholder="For example: a stronger core for Muay Thai, or being able to do my first pull-up"></textarea>
+        </div>
+        <div class="quiz__nav"><button type="button" class="quiz__back" data-back>← Back</button><button type="button" class="btn btn--sm" data-next>Next →</button></div>
+      </fieldset>
+
+      <fieldset class="quiz__step" data-step="3">
         <div class="quiz__pic"><img src="../assets/img/casper-boekee-personal-trainer-n-cue-600.webp" srcset="../assets/img/casper-boekee-personal-trainer-n-cue-900.webp 900w, ../assets/img/casper-boekee-personal-trainer-n-cue-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee correcting arm position during a dumbbell press" loading="lazy" decoding="async"></div>
         <legend class="quiz__q">How much training experience do you have?</legend>
         <div class="quiz__opts">
@@ -114,7 +135,7 @@
         <button type="button" class="quiz__back" data-back>← Back</button>
       </fieldset>
 
-      <fieldset class="quiz__step" data-step="3">
+      <fieldset class="quiz__step" data-step="4">
         <div class="quiz__pic"><img src="../assets/img/casper-boekee-personal-trainer-n-carry-600.webp" srcset="../assets/img/casper-boekee-personal-trainer-n-carry-900.webp 900w, ../assets/img/casper-boekee-personal-trainer-n-carry-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee explaining technique during a kettlebell carry" loading="lazy" decoding="async"></div>
         <legend class="quiz__q">How many days per week can you train?</legend>
         <div class="quiz__opts quiz__opts--tiles quiz__opts--five">
@@ -127,7 +148,7 @@
         <button type="button" class="quiz__back" data-back>← Back</button>
       </fieldset>
 
-      <fieldset class="quiz__step" data-step="4">
+      <fieldset class="quiz__step" data-step="5">
         <div class="quiz__pic"><img src="../assets/img/casper-boekee-personal-trainer-n-reps-600.webp" srcset="../assets/img/casper-boekee-personal-trainer-n-reps-900.webp 900w, ../assets/img/casper-boekee-personal-trainer-n-reps-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee counting the last reps during a leg press" loading="lazy" decoding="async"></div>
         <legend class="quiz__q">How long per session?</legend>
         <div class="quiz__opts quiz__opts--tiles quiz__opts--three">
@@ -138,7 +159,7 @@
         <button type="button" class="quiz__back" data-back>← Back</button>
       </fieldset>
 
-      <fieldset class="quiz__step" data-step="5">
+      <fieldset class="quiz__step" data-step="6">
         <div class="quiz__pic"><img src="../assets/img/casper-boekee-personal-trainer-n-spotwide-600.webp" srcset="../assets/img/casper-boekee-personal-trainer-n-spotwide-900.webp 900w, ../assets/img/casper-boekee-personal-trainer-n-spotwide-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1126" alt="Casper Boekee spotting a dumbbell bench press" loading="lazy" decoding="async"></div>
         <legend class="quiz__q">Where do you train?</legend>
         <div class="quiz__opts quiz__opts--grid">
@@ -154,7 +175,7 @@
         <div class="quiz__nav"><button type="button" class="quiz__back" data-back>← Back</button><button type="button" class="btn btn--sm" data-next>Next →</button></div>
       </fieldset>
 
-      <fieldset class="quiz__step" data-step="6">
+      <fieldset class="quiz__step" data-step="7">
         <div class="quiz__pic"><img src="../assets/img/casper-boekee-personal-trainer-n-stretch-600.webp" srcset="../assets/img/casper-boekee-personal-trainer-n-stretch-900.webp 900w, ../assets/img/casper-boekee-personal-trainer-n-stretch-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee guiding a hamstring stretch" loading="lazy" decoding="async"></div>
         <legend class="quiz__q">Do you have injuries or complaints?</legend>
         <div class="quiz__opts quiz__opts--grid">
@@ -168,7 +189,7 @@
         <div class="quiz__nav"><button type="button" class="quiz__back" data-back>← Back</button><button type="button" class="btn btn--sm" data-next>Next →</button></div>
       </fieldset>
 
-      <div class="quiz__step quiz__result" data-step="7">
+      <div class="quiz__step quiz__result" data-step="8">
         <div class="quiz__pic"><img src="../assets/img/casper-boekee-personal-trainer-n-cablesmile-600.webp" srcset="../assets/img/casper-boekee-personal-trainer-n-cablesmile-900.webp 900w, ../assets/img/casper-boekee-personal-trainer-n-cablesmile-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee coaching a kneeling cable row" loading="lazy" decoding="async"></div>
         <p class="eyebrow">Your plan outline</p>
         <h2 class="h-lg">This is what I&#39;ll build for you</h2>
@@ -178,7 +199,7 @@
           <div><b data-stat="min">–</b><span>minutes per session</span></div>
         </div>
         <dl class="quiz__sum" data-sum
-            data-l-goal="Goal" data-l-focus="Focus" data-l-schedule="Schedule" data-l-phases="Structure"
+            data-l-goal="Goal" data-l-focus="Focus" data-l-areas="Extra focus" data-l-more="Your goal in your words" data-l-schedule="Schedule" data-l-phases="Structure"
             data-l-level="Level" data-l-where="Where" data-l-health="Complaints"
             data-phases="Week 1–2: foundation and technique · Week 3–4: build up · Week 5–6: make it harder" data-health="I&#39;ll take your complaints into account (see your note)."></dl>
         <ul class="checks quiz__includes">

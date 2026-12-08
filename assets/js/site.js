@@ -209,8 +209,20 @@
     ex.classList.toggle('is-on', on);
     return on;
   }
-  function done(step) { return !!step.querySelector('input[type=radio]:checked'); }
+  function done(step) { return !step.querySelector('input[type=radio]') || !!step.querySelector('input[type=radio]:checked'); }
+  var areaStep = form.querySelector('[data-areas]');
+  function areas() {
+    if (!areaStep) return [];
+    return [].slice.call(areaStep.querySelectorAll('input[type=checkbox]:checked')).map(function (c) { return c.value; });
+  }
   form.addEventListener('change', function (e) {
+    if (e.target.type === 'checkbox' && areaStep && areaStep.contains(e.target)) {
+      var max = +areaStep.dataset.max || 2, msg = areaStep.querySelector('[data-max-msg]');
+      if (e.target.checked && areas().length > max) { e.target.checked = false; if (msg) msg.hidden = false; }
+      else if (msg) msg.hidden = true;
+      form.querySelector('[name="focus_areas"]').value = areas().join(', ');
+      return;
+    }
     if (e.target.type !== 'radio') return;
     var step = e.target.closest('.quiz__step');
     if (!started) { started = true; track('plan-start', 'Training plan questionnaire started'); }
@@ -232,6 +244,9 @@
     var eq = form.querySelector('[name="equipment"]').value.trim();
     var rows = [];
     if (goal) { rows.push([d.lGoal, goal.value]); rows.push([d.lFocus, focus[+goal.dataset.i]]); }
+    var ar = areas(), more = form.querySelector('[name="goal_details"]');
+    if (ar.length) rows.push([d.lAreas, ar.join(', ')]);
+    if (more && more.value.trim()) rows.push([d.lMore, more.value.trim()]);
     if (days) rows.push([d.lSchedule, split[days.value] + (min ? ' · ' + min.value : '')]);
     rows.push([d.lPhases, d.phases]);
     if (lvl) rows.push([d.lLevel, levels[+lvl.dataset.i]]);

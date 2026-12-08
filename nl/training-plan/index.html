@@ -72,7 +72,7 @@
   <p class="eyebrow">Trainingsschema · €35</p>
   <h1 class="h-xl">Jouw persoonlijk trainingsschema</h1>
 </header>
-      <p class="lead">6 korte vragen · ongeveer 2 minuten. Aan het eind zie je de opzet van jouw schema.</p>
+      <p class="lead">7 korte vragen · ongeveer 2 minuten. Aan het eind zie je de opzet van jouw schema.</p>
     </div>
 
     <form class="form quiz" id="intro-form" method="post" action="https://api.web3forms.com/submit" data-endpoint="https://api.web3forms.com/submit" data-key="a7fcf73f-2766-4a95-b37b-6831a1db2fb0" novalidate
@@ -86,7 +86,7 @@
       <input type="checkbox" name="botcheck" class="form__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 
       <div class="quiz__bar" aria-hidden="true">
-        <span class="quiz__count"><b data-count>1</b> van 6</span>
+        <span class="quiz__count"><b data-count>1</b> van 7</span>
         <span class="quiz__track"><i data-fill></i></span>
       </div>
 
@@ -103,7 +103,28 @@
         </div>
       </fieldset>
 
-      <fieldset class="quiz__step" data-step="2">
+      <fieldset class="quiz__step" data-step="2" data-areas data-max="2">
+        <div class="quiz__pic"><img src="../../assets/img/casper-boekee-personal-trainer-n-lunge-600.webp" srcset="../../assets/img/casper-boekee-personal-trainer-n-lunge-900.webp 900w, ../../assets/img/casper-boekee-personal-trainer-n-lunge-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Coaching bij een split squat met een Bulgarian bag" loading="lazy" decoding="async"></div>
+        <legend class="quiz__q">Wil je ergens extra op focussen?</legend>
+        <p class="quiz__hint">Optioneel. Kies er maximaal 2, of sla deze stap over.</p>
+        <div class="quiz__opts quiz__opts--grid">
+          <label class="opt"><input type="checkbox" value="Romp en stabiliteit" data-i="0"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 .01 0zM12 7.5a4.5 4.5 0 1 0 .01 0zM12 11.6v.8"/></svg></span><span class="opt__txt">Romp en stabiliteit</span></span></label>
+          <label class="opt"><input type="checkbox" value="Bovenlichaam" data-i="1"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l4-3h8l4 3-2 3-2-1v9H8v-9l-2 1z"/></svg></span><span class="opt__txt">Bovenlichaam</span></span></label>
+          <label class="opt"><input type="checkbox" value="Benen en billen" data-i="2"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v8l-2 10M15 3v8l2 10M9 11h6"/></svg></span><span class="opt__txt">Benen en billen</span></span></label>
+          <label class="opt"><input type="checkbox" value="Rug en houding" data-i="3"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M9 6h6M9.5 10h5M9 14h6M9.5 18h5"/></svg></span><span class="opt__txt">Rug en houding</span></span></label>
+          <label class="opt"><input type="checkbox" value="Explosiviteit en snelheid" data-i="4"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg></span><span class="opt__txt">Explosiviteit en snelheid</span></span></label>
+          <label class="opt"><input type="checkbox" value="Mobiliteit" data-i="5"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 18a9 9 0 0 1 14-9M19 5v4h-4"/></svg></span><span class="opt__txt">Mobiliteit</span></span></label>
+        </div>
+        <p class="quiz__max" data-max-msg hidden>Je kunt maximaal 2 focusgebieden kiezen.</p>
+        <input type="hidden" name="focus_areas" value="">
+        <div class="field quiz__more">
+          <label for="p-goal-more">Vertel meer over je doel (optioneel)</label>
+          <textarea id="p-goal-more" name="goal_details" rows="2" placeholder="Bijvoorbeeld: een sterkere romp voor Muay Thai, of mijn eerste pull-up kunnen doen"></textarea>
+        </div>
+        <div class="quiz__nav"><button type="button" class="quiz__back" data-back>← Vorige</button><button type="button" class="btn btn--sm" data-next>Volgende →</button></div>
+      </fieldset>
+
+      <fieldset class="quiz__step" data-step="3">
         <div class="quiz__pic"><img src="../../assets/img/casper-boekee-personal-trainer-n-cue-600.webp" srcset="../../assets/img/casper-boekee-personal-trainer-n-cue-900.webp 900w, ../../assets/img/casper-boekee-personal-trainer-n-cue-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee corrigeert de armhouding bij een dumbbell press" loading="lazy" decoding="async"></div>
         <legend class="quiz__q">Hoeveel trainingservaring heb je?</legend>
         <div class="quiz__opts">
@@ -114,7 +135,7 @@
         <button type="button" class="quiz__back" data-back>← Vorige</button>
       </fieldset>
 
-      <fieldset class="quiz__step" data-step="3">
+      <fieldset class="quiz__step" data-step="4">
         <div class="quiz__pic"><img src="../../assets/img/casper-boekee-personal-trainer-n-carry-600.webp" srcset="../../assets/img/casper-boekee-personal-trainer-n-carry-900.webp 900w, ../../assets/img/casper-boekee-personal-trainer-n-carry-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee legt techniek uit tijdens een kettlebell carry" loading="lazy" decoding="async"></div>
         <legend class="quiz__q">Hoeveel dagen per week kun je trainen?</legend>
         <div class="quiz__opts quiz__opts--tiles quiz__opts--five">
@@ -127,7 +148,7 @@
         <button type="button" class="quiz__back" data-back>← Vorige</button>
       </fieldset>
 
-      <fieldset class="quiz__step" data-step="4">
+      <fieldset class="quiz__step" data-step="5">
         <div class="quiz__pic"><img src="../../assets/img/casper-boekee-personal-trainer-n-reps-600.webp" srcset="../../assets/img/casper-boekee-personal-trainer-n-reps-900.webp 900w, ../../assets/img/casper-boekee-personal-trainer-n-reps-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee telt de laatste herhalingen bij een leg press" loading="lazy" decoding="async"></div>
         <legend class="quiz__q">Hoe lang per training?</legend>
         <div class="quiz__opts quiz__opts--tiles quiz__opts--three">
@@ -138,7 +159,7 @@
         <button type="button" class="quiz__back" data-back>← Vorige</button>
       </fieldset>
 
-      <fieldset class="quiz__step" data-step="5">
+      <fieldset class="quiz__step" data-step="6">
         <div class="quiz__pic"><img src="../../assets/img/casper-boekee-personal-trainer-n-spotwide-600.webp" srcset="../../assets/img/casper-boekee-personal-trainer-n-spotwide-900.webp 900w, ../../assets/img/casper-boekee-personal-trainer-n-spotwide-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1126" alt="Casper Boekee spot een dumbbell bench press" loading="lazy" decoding="async"></div>
         <legend class="quiz__q">Waar train je?</legend>
         <div class="quiz__opts quiz__opts--grid">
@@ -154,7 +175,7 @@
         <div class="quiz__nav"><button type="button" class="quiz__back" data-back>← Vorige</button><button type="button" class="btn btn--sm" data-next>Volgende →</button></div>
       </fieldset>
 
-      <fieldset class="quiz__step" data-step="6">
+      <fieldset class="quiz__step" data-step="7">
         <div class="quiz__pic"><img src="../../assets/img/casper-boekee-personal-trainer-n-stretch-600.webp" srcset="../../assets/img/casper-boekee-personal-trainer-n-stretch-900.webp 900w, ../../assets/img/casper-boekee-personal-trainer-n-stretch-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee begeleidt een hamstringstretch" loading="lazy" decoding="async"></div>
         <legend class="quiz__q">Heb je blessures of klachten?</legend>
         <div class="quiz__opts quiz__opts--grid">
@@ -168,7 +189,7 @@
         <div class="quiz__nav"><button type="button" class="quiz__back" data-back>← Vorige</button><button type="button" class="btn btn--sm" data-next>Volgende →</button></div>
       </fieldset>
 
-      <div class="quiz__step quiz__result" data-step="7">
+      <div class="quiz__step quiz__result" data-step="8">
         <div class="quiz__pic"><img src="../../assets/img/casper-boekee-personal-trainer-n-cablesmile-600.webp" srcset="../../assets/img/casper-boekee-personal-trainer-n-cablesmile-900.webp 900w, ../../assets/img/casper-boekee-personal-trainer-n-cablesmile-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee coacht een geknielde kabelrow" loading="lazy" decoding="async"></div>
         <p class="eyebrow">Jouw schema-opzet</p>
         <h2 class="h-lg">Dit ga ik voor je maken</h2>
@@ -178,7 +199,7 @@
           <div><b data-stat="min">–</b><span>minuten per training</span></div>
         </div>
         <dl class="quiz__sum" data-sum
-            data-l-goal="Doel" data-l-focus="Focus" data-l-schedule="Planning" data-l-phases="Opbouw"
+            data-l-goal="Doel" data-l-focus="Focus" data-l-areas="Extra focus" data-l-more="Je doel in je eigen woorden" data-l-schedule="Planning" data-l-phases="Opbouw"
             data-l-level="Niveau" data-l-where="Waar" data-l-health="Klachten"
             data-phases="Week 1–2: basis en techniek · Week 3–4: opbouwen · Week 5–6: zwaarder maken" data-health="Ik houd rekening met je klachten (zie je toelichting)."></dl>
         <ul class="checks quiz__includes">
