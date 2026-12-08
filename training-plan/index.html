@@ -75,7 +75,7 @@
       <p class="lead">8 short questions · about 2 minutes. At the end you see the outline of your plan.</p>
     </div>
 
-    <form class="form quiz" id="intro-form" method="post" action="https://api.web3forms.com/submit" data-endpoint="https://api.web3forms.com/submit" data-key="a7fcf73f-2766-4a95-b37b-6831a1db2fb0" novalidate
+    <form class="form quiz" id="intro-form" method="post" action="https://api.web3forms.com/submit" data-endpoint="https://api.web3forms.com/submit" data-key="a7fcf73f-2766-4a95-b37b-6831a1db2fb0" data-pay="https://payment-links.mollie.com/payment/E8bSaqSLzoz5RcxNhDxh4" novalidate
           data-focus='["Strength: compound lifts like squat, deadlift and press, with low reps and plenty of rest.", "Muscle: enough sets per muscle group, mostly in the 8\u201312 rep range.", "Fat loss: strength training to keep your muscle, plus circuits for extra energy use.", "Fitness: intervals and circuits, built up from easy to tough.", "Moving better: mobility, stability and controlled strength, built up gradually.", "Combat sport: explosive strength, core stability and conditioning that fits next to your training."]' data-split='{"1": "1\u00d7 full body per week, covering the whole body", "2": "2\u00d7 full body per week", "3": "3\u00d7 full body per week, each day a different emphasis", "4": "4\u00d7 per week: 2\u00d7 upper body, 2\u00d7 lower body", "5": "5\u00d7 per week: upper/lower split plus 1 conditioning session"}' data-levels='["With explanation and simple variations for every exercise", "With clear progression each week", "With harder variations and more volume"]'>
       <input type="hidden" name="access_key" value="a7fcf73f-2766-4a95-b37b-6831a1db2fb0">
       <input type="hidden" name="subject" value="Training plan request (€35)">
@@ -253,10 +253,10 @@
         </div>
         <label class="check-field"><input type="checkbox" name="consent_health" value="ja" required> <span>I agree that Casper uses the health information I share only to make my training plan.</span></label>
         <label class="check-field"><input type="checkbox" name="consent_terms" value="ja" required> <span>I agree to the terms and conditions. I want my plan to be made right after payment, so the 14-day cooling-off period ends once I receive it. <a href="../terms/">Terms and conditions</a></span></label>
-        <button class="btn btn--block" type="submit" data-label="Order my plan · €35" data-sending="Sending…">Order my plan · €35</button>
+        <button class="btn btn--block" type="submit" data-label="Order and pay · €35" data-sending="Sending…">Order and pay · €35</button>
         <p class="form__status" role="status" aria-live="polite" hidden
-           data-success="Done! Within 1 working day you receive the invoice with an iDEAL payment link by email." data-error="Something went wrong. Please send a WhatsApp or email info@casperboekee.com." data-demo="Test mode: the form isn&#39;t connected yet, so nothing was sent." data-invalid="Please check the highlighted fields."></p>
-        <p class="quiz__pay">You don&#39;t pay anything yet. Within 1 working day you receive an invoice with an iDEAL payment link. After payment you get your plan within 3 working days.</p>
+           data-success="Done! You&#39;re being sent to the payment page…" data-error="Something went wrong. Please send a WhatsApp or email info@casperboekee.com." data-demo="Test mode: the form isn&#39;t connected yet, so nothing was sent." data-invalid="Please check the highlighted fields."></p>
+        <p class="quiz__pay">After sending, you go straight to the secure payment page (Mollie) to pay with iDEAL. After payment you get your plan within 3 working days.</p>
         <p class="form__fine">I only use your details to reply to your request. Under 16? Ask a parent or guardian to send the request. <a href="../privacy/">Privacy statement</a></p>
         <button type="button" class="quiz__back" data-back>← Back</button>
       </div>

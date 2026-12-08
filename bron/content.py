@@ -48,7 +48,7 @@ SITE = {
     "price_plan": "€35",
     # Mollie-betaallink voor het trainingsschema (€35). Leeg = oude route (factuur via Moneybird binnen 1 werkdag).
     # Ingevuld = na de vragenlijst gaat de klant direct naar deze link om met iDEAL te betalen.
-    "plan_pay_url": "",
+    "plan_pay_url": "https://payment-links.mollie.com/payment/E8bSaqSLzoz5RcxNhDxh4",
     # Btw: "btw" = btw-plichtig (prijzen incl. 21% btw, btw-id in de footer); "kor" = kleineondernemersregeling (geen btw).
     "vat_mode": "btw",
     "vat_rate": "21",
