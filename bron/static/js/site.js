@@ -119,6 +119,15 @@
       if (!key) { say('demo'); return; }
       var data = {};
       new FormData(form).forEach(function (v, k) { if (k !== 'botcheck') data[k] = v; });
+      if (form.querySelector('[name="plan_outline"]')) {
+        /* Code voor de PT-app: alle antwoorden als JSON (base64), zodat de app de aanvraag automatisch kan inlezen. */
+        var app = { v: 1, ts: new Date().toISOString() };
+        Object.keys(data).forEach(function (k) { if (k !== 'access_key' && k !== 'from_name' && k !== 'subject') app[k] = data[k]; });
+        ['goal', 'experience', 'location', 'health_any'].forEach(function (n) { var c = form.querySelector('[name="' + n + '"]:checked'); if (c && c.dataset.i != null) app[n + '_i'] = +c.dataset.i; });
+        var mq = form.querySelector('[data-med]');
+        if (mq) { app.med_i = []; mq.querySelectorAll('.quiz__opts input[type=checkbox]').forEach(function (c, i) { if (c.checked && !c.hasAttribute('data-none')) app.med_i.push(i); }); }
+        try { data.pt_app_code = 'CBPLAN1:' + btoa(unescape(encodeURIComponent(JSON.stringify(app)))) + ':END'; } catch (err) {}
+      }
       button.disabled = true;
       button.textContent = button.dataset.sending;
       fetch(form.dataset.endpoint, {
