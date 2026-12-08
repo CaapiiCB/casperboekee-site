@@ -215,7 +215,32 @@
     if (!areaStep) return [];
     return [].slice.call(areaStep.querySelectorAll('input[type=checkbox]:checked')).map(function (c) { return c.value; });
   }
+  var medStep = form.querySelector('[data-med]');
+  function med() {
+    return [].slice.call(medStep.querySelectorAll('.quiz__opts input:checked')).filter(function (c) { return !c.hasAttribute('data-none'); }).map(function (c) { return c.value; });
+  }
+  function medDone() {
+    var none = medStep.querySelector('[data-none]').checked, ok = medStep.querySelector('[data-med-ok]');
+    if (none) return true;
+    if (!med().length) { medStep.querySelector('.quiz__opts input').focus(); return false; }
+    if (!ok.checked) { ok.focus(); ok.classList.add('is-invalid'); return false; }
+    return true;
+  }
   form.addEventListener('change', function (e) {
+    if (medStep && medStep.contains(e.target) && e.target.type === 'checkbox') {
+      var noneBox = medStep.querySelector('[data-none]'), ex = medStep.querySelector('[data-med-extra]'), okBox = medStep.querySelector('[data-med-ok]');
+      if (e.target === okBox) { okBox.classList.remove('is-invalid'); return; }
+      if (e.target === noneBox && noneBox.checked) {
+        medStep.querySelectorAll('.quiz__opts input').forEach(function (c) { if (c !== noneBox) c.checked = false; });
+      } else if (e.target.checked) { noneBox.checked = false; }
+      var list = med();
+      ex.classList.toggle('is-on', list.length > 0);
+      okBox.required = list.length > 0;
+      if (!list.length) okBox.checked = false;
+      form.querySelector('[name="medical_check"]').value = noneBox.checked ? noneBox.value : list.join('; ');
+      if (noneBox.checked) setTimeout(function () { show(steps.indexOf(medStep) + 1); }, 260);
+      return;
+    }
     if (e.target.type === 'checkbox' && areaStep && areaStep.contains(e.target)) {
       var max = +areaStep.dataset.max || 2, msg = areaStep.querySelector('[data-max-msg]');
       if (e.target.checked && areas().length > max) { e.target.checked = false; if (msg) msg.hidden = false; }
@@ -233,7 +258,8 @@
     if (e.target.closest('[data-back]')) { show(cur - 1); }
     if (e.target.closest('[data-next]')) {
       var step = steps[cur];
-      if (!done(step)) { var r = step.querySelector('input[type=radio]'); r.focus(); return; }
+      if (step === medStep) { if (!medDone()) return; }
+      else if (!done(step)) { var r = step.querySelector('input[type=radio]'); r.focus(); return; }
       show(cur + 1);
     }
   });
@@ -252,6 +278,7 @@
     if (lvl) rows.push([d.lLevel, levels[+lvl.dataset.i]]);
     if (where) rows.push([d.lWhere, where.value + (where.dataset.i === '1' && eq ? ' (' + eq + ')' : '')]);
     if (h && h.dataset.i === '1') rows.push([d.lHealth, d.health]);
+    if (medStep && med().length) rows.push([d.lMed, med().join('; ') + ' · ' + d.medRow]);
     var sd = form.querySelector('[data-stat="days"]'), sm = form.querySelector('[data-stat="min"]');
     if (sd && days) sd.textContent = days.value + '×';
     if (sm && min) sm.textContent = min.value.split(' ')[0];

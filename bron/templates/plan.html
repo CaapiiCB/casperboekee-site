@@ -29,10 +29,11 @@
       <input type="hidden" name="language" value="{{ t.lang }}">
       <input type="hidden" name="interest" value="{{ f.subject }}">
       <input type="hidden" name="plan_outline" value="">
+      <input type="hidden" name="medical_check" value="">
       <input type="checkbox" name="botcheck" class="form__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 
       <div class="quiz__bar" aria-hidden="true">
-        <span class="quiz__count"><b data-count>1</b> {{ q.of }} 7</span>
+        <span class="quiz__count"><b data-count>1</b> {{ q.of }} 8</span>
         <span class="quiz__track"><i data-fill></i></span>
       </div>
 
@@ -126,7 +127,22 @@
         <div class="quiz__nav">{{ back() }}<button type="button" class="btn btn--sm" data-next>{{ q.next }} →</button></div>
       </fieldset>
 
-      <div class="quiz__step quiz__result" data-step="8">
+      <fieldset class="quiz__step" data-step="8" data-med>
+        <legend class="quiz__q">{{ q.q_med }}</legend>
+        <div class="quiz__opts">
+          {%- for o in q.med %}
+          <label class="opt"><input type="checkbox" value="{{ o }}"><span class="opt__box"><span class="opt__ico">{{ ico(I.health[1]) }}</span><span class="opt__txt">{{ o }}</span></span></label>
+          {%- endfor %}
+          <label class="opt"><input type="checkbox" value="{{ q.med_none }}" data-none><span class="opt__box"><span class="opt__ico">{{ ico(I.health[0]) }}</span><span class="opt__txt">{{ q.med_none }}</span></span></label>
+        </div>
+        <div class="quiz__extra quiz__med" data-med-extra>
+          <p class="quiz__max">{{ q.med_note }}</p>
+          <label class="check-field"><input type="checkbox" name="medical_gp" value="ja" data-med-ok> <span>{{ q.med_ok }}</span></label>
+        </div>
+        <div class="quiz__nav">{{ back() }}<button type="button" class="btn btn--sm" data-next>{{ q.next }} →</button></div>
+      </fieldset>
+
+      <div class="quiz__step quiz__result" data-step="9">
         {{ pic('n-cablesmile') }}
         <p class="eyebrow">{{ q.result_eyebrow }}</p>
         <h2 class="h-lg">{{ q.result_h }}</h2>
@@ -137,7 +153,7 @@
         </div>
         <dl class="quiz__sum" data-sum
             data-l-goal="{{ q.rows.goal }}" data-l-focus="{{ q.rows.focus }}" data-l-areas="{{ q.rows.areas }}" data-l-more="{{ q.rows.more }}" data-l-schedule="{{ q.rows.schedule }}" data-l-phases="{{ q.rows.phases }}"
-            data-l-level="{{ q.rows.level }}" data-l-where="{{ q.rows.where }}" data-l-health="{{ q.rows.health }}"
+            data-l-level="{{ q.rows.level }}" data-l-where="{{ q.rows.where }}" data-l-health="{{ q.rows.health }}" data-l-med="{{ q.rows.med }}" data-med-row="{{ q.med_row }}"
             data-phases="{{ q.phases }}" data-health="{{ q.health_note }}"></dl>
         <ul class="checks quiz__includes">
           {%- for i in d.includes %}

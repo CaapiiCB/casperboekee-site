@@ -25,7 +25,7 @@
 
 <link rel="preload" href="../assets/fonts/anton-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css?v=867846d7">
+<link rel="stylesheet" href="../assets/css/site.css?v=b0c95abc">
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": ["LocalBusiness", "SportsActivityLocation"], "@id": "https://www.casperboekee.com/#business", "name": "Casper Boekee Personal Training", "url": "https://www.casperboekee.com/", "image": "https://www.casperboekee.com/assets/img/casper-boekee-personal-trainer-og.jpg", "telephone": "+31615524981", "email": "info@casperboekee.com", "priceRange": "€€", "address": {"@type": "PostalAddress", "addressLocality": "Amsterdam", "addressCountry": "NL"}, "areaServed": "Amsterdam", "founder": {"@type": "Person", "name": "Casper Boekee", "jobTitle": "Personal Trainer", "image": "https://www.casperboekee.com/assets/img/casper-boekee-personal-trainer-about-1000.webp", "knowsAbout": ["Muay Thai", "Personal training", "Strength and conditioning", "Functional training"], "worksFor": {"@id": "https://www.casperboekee.com/#business"}, "sameAs": ["https://www.instagram.com/casperboekee/"]}, "sameAs": ["https://www.instagram.com/casperboekee/", "https://www.google.com/maps?cid=5846212850580504025"], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": 18, "bestRating": "5"}}]</script>
 
 </head>
@@ -72,7 +72,7 @@
   <p class="eyebrow">Training plan · €35</p>
   <h1 class="h-xl">Your personal training plan</h1>
 </header>
-      <p class="lead">7 short questions · about 2 minutes. At the end you see the outline of your plan.</p>
+      <p class="lead">8 short questions · about 2 minutes. At the end you see the outline of your plan.</p>
     </div>
 
     <form class="form quiz" id="intro-form" method="post" action="https://api.web3forms.com/submit" data-endpoint="https://api.web3forms.com/submit" data-key="a7fcf73f-2766-4a95-b37b-6831a1db2fb0" novalidate
@@ -83,10 +83,11 @@
       <input type="hidden" name="language" value="en">
       <input type="hidden" name="interest" value="Training plan request (€35)">
       <input type="hidden" name="plan_outline" value="">
+      <input type="hidden" name="medical_check" value="">
       <input type="checkbox" name="botcheck" class="form__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 
       <div class="quiz__bar" aria-hidden="true">
-        <span class="quiz__count"><b data-count>1</b> of 7</span>
+        <span class="quiz__count"><b data-count>1</b> of 8</span>
         <span class="quiz__track"><i data-fill></i></span>
       </div>
 
@@ -188,7 +189,23 @@
         <div class="quiz__nav"><button type="button" class="quiz__back" data-back>← Back</button><button type="button" class="btn btn--sm" data-next>Next →</button></div>
       </fieldset>
 
-      <div class="quiz__step quiz__result" data-step="8">
+      <fieldset class="quiz__step" data-step="8" data-med>
+        <legend class="quiz__q">Short health check: does any of this apply to you?</legend>
+        <div class="quiz__opts">
+          <label class="opt"><input type="checkbox" value="A doctor has told you that you have a heart condition or high blood pressure"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><span class="opt__txt">A doctor has told you that you have a heart condition or high blood pressure</span></span></label>
+          <label class="opt"><input type="checkbox" value="You get chest pain, or feel dizzy or faint during exercise"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><span class="opt__txt">You get chest pain, or feel dizzy or faint during exercise</span></span></label>
+          <label class="opt"><input type="checkbox" value="You are pregnant or gave birth less than 6 months ago"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><span class="opt__txt">You are pregnant or gave birth less than 6 months ago</span></span></label>
+          <label class="opt"><input type="checkbox" value="A doctor has advised you not to exercise"><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><span class="opt__txt">A doctor has advised you not to exercise</span></span></label>
+          <label class="opt"><input type="checkbox" value="No, none of these" data-none><span class="opt__box"><span class="opt__ico"><svg class="opt__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="opt__txt">No, none of these</span></span></label>
+        </div>
+        <div class="quiz__extra quiz__med" data-med-extra>
+          <p class="quiz__max">Please check with your GP before you start the plan. You can still order it; I&#39;ll take this into account.</p>
+          <label class="check-field"><input type="checkbox" name="medical_gp" value="ja" data-med-ok> <span>I&#39;ll check with my GP before I start.</span></label>
+        </div>
+        <div class="quiz__nav"><button type="button" class="quiz__back" data-back>← Back</button><button type="button" class="btn btn--sm" data-next>Next →</button></div>
+      </fieldset>
+
+      <div class="quiz__step quiz__result" data-step="9">
         <div class="quiz__pic"><img src="../assets/img/casper-boekee-personal-trainer-n-cablesmile-600.webp" srcset="../assets/img/casper-boekee-personal-trainer-n-cablesmile-900.webp 900w, ../assets/img/casper-boekee-personal-trainer-n-cablesmile-600.webp 600w" sizes="(min-width: 760px) 44rem, 100vw" width="900" height="1125" alt="Casper Boekee coaching a kneeling cable row" loading="lazy" decoding="async"></div>
         <p class="eyebrow">Your plan outline</p>
         <h2 class="h-lg">This is what I&#39;ll build for you</h2>
@@ -199,7 +216,7 @@
         </div>
         <dl class="quiz__sum" data-sum
             data-l-goal="Goal" data-l-focus="Focus" data-l-areas="Extra focus" data-l-more="Specific focus" data-l-schedule="Schedule" data-l-phases="Structure"
-            data-l-level="Level" data-l-where="Where" data-l-health="Complaints"
+            data-l-level="Level" data-l-where="Where" data-l-health="Complaints" data-l-med="Health check" data-med-row="checks with GP before starting"
             data-phases="Week 1–2: foundation and technique · Week 3–4: build up · Week 5–6: make it harder" data-health="I&#39;ll take your complaints into account (see your note)."></dl>
         <ul class="checks quiz__includes">
           <li>6-week plan, built around your goal and level</li>
@@ -303,7 +320,7 @@
   <a class="btn btn--ghost cta-bar__wa" href="https://wa.me/31615524981?text=Hi%20Casper%2C%20I%27m%20interested%20in%20personal%20training" data-goatcounter-click="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.5L3.5 20.5l1.4-4.6a8.4 8.4 0 1 1 15.6-4.3z"/></svg><span>WhatsApp</span></a>
 </div>
 </div>
-<script src="../assets/js/site.js?v=867846d7" defer></script>
+<script src="../assets/js/site.js?v=b0c95abc" defer></script>
 <script data-goatcounter="https://casperboekee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

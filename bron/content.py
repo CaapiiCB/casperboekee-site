@@ -458,7 +458,7 @@ EN = {
         "sections": [
             ("Who I am", ["Casper Boekee Personal Training, Marius Bauerstraat 28, 1062 AR Amsterdam. Chamber of Commerce number 89761286. I'm responsible for how your data is handled. Questions about your data: info@casperboekee.com."]),
             ("When you send the contact form", ["I receive your name, email address, phone number (if you fill it in), what you're interested in and your message. I use these only to reply to your request to call you and to plan your trial session or training. Legal basis: the steps you ask me to take before we enter into an agreement (article 6(1)(b) GDPR).", "Please don't share medical details in the form. We discuss those in person during the intake.", "I don't use your details for newsletters or advertising."]),
-            ("When you request a training plan", ["Through the questionnaire I receive your name, email, phone number (if you fill it in), age, goal, training experience and schedule, and any injuries or complaints. I only use health information with your explicit consent and only to make your plan. Legal basis: the agreement and your consent. I keep the data until 1 year after delivering the plan, or shorter if you ask."]),
+            ("When you request a training plan", ["Through the questionnaire I receive your name, email, phone number (if you fill it in), age, goal, training experience and schedule, any injuries or complaints, and your answers to the short health check. I only use health information with your explicit consent and only to make your plan. Legal basis: the agreement and your consent. I keep the data until 1 year after delivering the plan, or shorter if you ask."]),
             ("When you become a client", ["I keep your contact details, your intake, your training plan, what we trained and your test results, so I can coach you and send invoices. Legal basis: the agreement we have. I'm legally required to keep invoices for 7 years.", "Details about your health, such as injuries, complaints or medication, are special-category data. I record them only with your explicit consent and only to make your training safe and suitable. You can withdraw that consent at any time; I'll then delete them."]),
             ("How long", ["A request through the form: until it has been handled. If you don't become a client, I delete it within 12 months.", "Client details: up to 2 years after your last session, so we can pick up where we left off if you return. Invoices: 7 years, as required by tax law."]),
             ("Who else processes your data", ["Web3Forms delivers the contact form to my mailbox. My email and calendar are hosted by Google. This website is hosted by GitHub Pages, which logs visitors' IP addresses for security." + _GC_EN, "Web3Forms and Google may process data outside the EU, for example in the United States. That only happens with the safeguards the GDPR requires, such as the EU-US Data Privacy Framework or the European Commission's standard contractual clauses.", "The fonts of this website are hosted on my own site, so no data is sent to Google Fonts. This website doesn't use tracking cookies."]),
@@ -857,7 +857,7 @@ NL = {
         "sections": [
             ("Wie ik ben", ["Casper Boekee Personal Training, Marius Bauerstraat 28, 1062 AR Amsterdam. KvK-nummer 89761286. Ik ben verantwoordelijk voor de verwerking van je gegevens. Vragen over je gegevens: info@casperboekee.com."]),
             ("Als je het contactformulier verstuurt", ["Ik ontvang je naam, e-mailadres, telefoonnummer (als je dat invult), waar je interesse in hebt en je bericht. Die gebruik ik alleen om op je aanvraag te reageren en je te bellen en je proeftraining of training te plannen. Grondslag: de stappen die je mij vraagt te zetten voordat we een overeenkomst sluiten (artikel 6 lid 1 onder b AVG).", "Deel in het formulier liever geen medische gegevens. Die bespreken we persoonlijk tijdens de intake.", "Ik gebruik je gegevens niet voor nieuwsbrieven of advertenties."]),
-            ("Als je een trainingsschema aanvraagt", ["Via de vragenlijst ontvang ik je naam, e-mail, telefoonnummer (als je dat invult), leeftijd, doel, trainingservaring en planning, en eventuele blessures of klachten. Gezondheidsinformatie gebruik ik alleen met je uitdrukkelijke toestemming en alleen om je schema te maken. Grondslag: de overeenkomst en je toestemming. Ik bewaar de gegevens tot 1 jaar na levering van het schema, of korter als je dat vraagt."]),
+            ("Als je een trainingsschema aanvraagt", ["Via de vragenlijst ontvang ik je naam, e-mail, telefoonnummer (als je dat invult), leeftijd, doel, trainingservaring en planning, eventuele blessures of klachten, en je antwoorden op de korte gezondheidscheck. Gezondheidsinformatie gebruik ik alleen met je uitdrukkelijke toestemming en alleen om je schema te maken. Grondslag: de overeenkomst en je toestemming. Ik bewaar de gegevens tot 1 jaar na levering van het schema, of korter als je dat vraagt."]),
             ("Als je klant wordt", ["Ik bewaar je contactgegevens, je intake, je trainingsplan, wat we getraind hebben en je testresultaten, zodat ik je kan coachen en facturen kan sturen. Grondslag: de overeenkomst die we hebben. Facturen moet ik volgens de wet 7 jaar bewaren.", "Gegevens over je gezondheid, zoals blessures, klachten of medicijngebruik, zijn bijzondere persoonsgegevens. Die leg ik alleen vast met jouw uitdrukkelijke toestemming en alleen om je training veilig en passend te maken. Je kunt die toestemming altijd intrekken; dan verwijder ik ze."]),
             ("Hoe lang", ["Een aanvraag via het formulier: tot hij is afgehandeld. Word je geen klant, dan verwijder ik hem binnen 12 maanden.", "Klantgegevens: tot 2 jaar na je laatste training, zodat we verder kunnen waar we gebleven waren als je terugkomt. Facturen: 7 jaar, zoals de belastingwet voorschrijft."]),
             ("Wie verwerkt je gegevens nog meer", ["Web3Forms levert het contactformulier af in mijn mailbox. Mijn e-mail en agenda staan bij Google. Deze website staat bij GitHub Pages, dat voor de beveiliging IP-adressen van bezoekers vastlegt." + _GC_NL, "Web3Forms en Google kunnen gegevens buiten de EU verwerken, bijvoorbeeld in de Verenigde Staten. Dat gebeurt alleen met de waarborgen die de AVG eist, zoals het EU-VS Data Privacy Framework of de standaardcontractbepalingen van de Europese Commissie.", "De lettertypes van deze website staan op mijn eigen site, dus er gaan geen gegevens naar Google Fonts. Deze website gebruikt geen tracking-cookies."]),
@@ -1443,7 +1443,7 @@ NL["plan_page"] = {
 }
 
 EN["plan_page"]["quiz"] = {
-    "intro": "7 short questions · about 2 minutes. At the end you see the outline of your plan.",
+    "intro": "8 short questions · about 2 minutes. At the end you see the outline of your plan.",
     "start": "Start the questionnaire", "of": "of", "back": "Back", "next": "Next",
     "q_goal": "What is your main goal?",
     "q_areas": "Any focus areas?",
@@ -1453,10 +1453,16 @@ EN["plan_page"]["quiz"] = {
     "q_level": "How much training experience do you have?",
     "q_days": "How many days per week can you train?", "q_minutes": "How long per session?",
     "q_where": "Where do you train?", "eq_ph": "For example: dumbbells up to 12 kg, resistance bands, pull-up bar",
+    "q_med": "Short health check: does any of this apply to you?",
+    "med": ["A doctor has told you that you have a heart condition or high blood pressure", "You get chest pain, or feel dizzy or faint during exercise", "You are pregnant or gave birth less than 6 months ago", "A doctor has advised you not to exercise"],
+    "med_none": "No, none of these",
+    "med_note": "Please check with your GP before you start the plan. You can still order it; I'll take this into account.",
+    "med_ok": "I'll check with my GP before I start.",
+    "med_row": "checks with GP before starting",
     "q_health": "Do you have injuries or complaints?", "health_no": "No, nothing", "health_yes": "Yes, I'll explain",
     "days_unit": "days", "days_unit_one": "day", "stat_days": "sessions per week", "stat_weeks": "weeks", "stat_min": "minutes per session",
     "result_eyebrow": "Your plan outline", "result_h": "This is what I'll build for you",
-    "rows": {"goal": "Goal", "focus": "Focus", "areas": "Extra focus", "more": "Specific focus", "schedule": "Schedule", "phases": "Structure", "level": "Level", "where": "Where", "health": "Complaints"},
+    "rows": {"goal": "Goal", "focus": "Focus", "areas": "Extra focus", "more": "Specific focus", "schedule": "Schedule", "phases": "Structure", "level": "Level", "where": "Where", "health": "Complaints", "med": "Health check"},
     "focus": [
         "Strength: compound lifts like squat, deadlift and press, with low reps and plenty of rest.",
         "Muscle: enough sets per muscle group, mostly in the 8–12 rep range.",
@@ -1476,7 +1482,7 @@ EN["plan_page"]["quiz"] = {
     "success": "Done! Within 1 working day you receive the invoice with an iDEAL payment link by email.",
 }
 NL["plan_page"]["quiz"] = {
-    "intro": "7 korte vragen · ongeveer 2 minuten. Aan het eind zie je de opzet van jouw schema.",
+    "intro": "8 korte vragen · ongeveer 2 minuten. Aan het eind zie je de opzet van jouw schema.",
     "start": "Start de vragenlijst", "of": "van", "back": "Vorige", "next": "Volgende",
     "q_goal": "Wat is je belangrijkste doel?",
     "q_areas": "Wil je ergens extra op focussen?",
@@ -1486,10 +1492,16 @@ NL["plan_page"]["quiz"] = {
     "q_level": "Hoeveel trainingservaring heb je?",
     "q_days": "Hoeveel dagen per week kun je trainen?", "q_minutes": "Hoe lang per training?",
     "q_where": "Waar train je?", "eq_ph": "Bijvoorbeeld: dumbbells tot 12 kg, weerstandsbanden, optrekstang",
+    "q_med": "Korte gezondheidscheck: geldt een van deze voor jou?",
+    "med": ["Een arts heeft gezegd dat je een hartprobleem of hoge bloeddruk hebt", "Je krijgt pijn op de borst, of wordt duizelig of flauw bij inspanning", "Je bent zwanger of korter dan 6 maanden geleden bevallen", "Een arts heeft je afgeraden om te sporten"],
+    "med_none": "Nee, geen van deze",
+    "med_note": "Overleg dan eerst met je huisarts voordat je met het schema start. Bestellen kan gewoon; ik houd er rekening mee.",
+    "med_ok": "Ik overleg met mijn huisarts voordat ik start.",
+    "med_row": "overlegt eerst met huisarts",
     "q_health": "Heb je blessures of klachten?", "health_no": "Nee, niets", "health_yes": "Ja, ik licht het toe",
     "days_unit": "dagen", "days_unit_one": "dag", "stat_days": "trainingen per week", "stat_weeks": "weken", "stat_min": "minuten per training",
     "result_eyebrow": "Jouw schema-opzet", "result_h": "Dit ga ik voor je maken",
-    "rows": {"goal": "Doel", "focus": "Focus", "areas": "Extra focus", "more": "Specifieke focus", "schedule": "Planning", "phases": "Opbouw", "level": "Niveau", "where": "Waar", "health": "Klachten"},
+    "rows": {"goal": "Doel", "focus": "Focus", "areas": "Extra focus", "more": "Specifieke focus", "schedule": "Planning", "phases": "Opbouw", "level": "Niveau", "where": "Waar", "health": "Klachten", "med": "Gezondheidscheck"},
     "focus": [
         "Kracht: basisoefeningen zoals squat, deadlift en press, met lage herhalingen en ruime rust.",
         "Spieropbouw: genoeg sets per spiergroep, vooral in het bereik van 8–12 herhalingen.",
