@@ -31,7 +31,7 @@ Website van Casper Boekee Personal Training (personal trainer in Amsterdam; Muay
 - `credit_url` in `SITE`: Spotify-link van Mory (trainingsmaatje op de foto's, producer/DJ). Leeg = geen vermelding onder de foto's.
 - Bedrijven: eigen pagina `/business/` (`biz_page`, pakketten in `prices.biz.packs`); op andere pagina's alleen een kaart onder "Andere opties". wekelijkse teambuilding-bootcamp €150 per les excl. btw (tot 12 p., min. 3 maanden). Eenmalig teambuilding-evenement (Muay Thai Team Challenge) is van de site gehaald tot Casper het uitwerkt.
 - PT aan huis: landingspagina `/personal-training-at-home/` (in `lp`), zelfde prijzen, reistijd binnen Amsterdam inbegrepen; blok bij de prijzen.
-- Trainingsschema €35 (`/training-plan/`): visuele vragenlijst (6 stappen, JS in site.js), betaling via Moneybird-factuur.
+- Trainingsschema €35 (`/training-plan/`): visuele vragenlijst (7 stappen incl. optionele focusgebieden max 2 + toelichting, JS in site.js), betaling via Moneybird-factuur.
 - Niet aankomen: `CNAME` (www.casperboekee.com), DNS (staat bij Wix; MX-records zijn Google Workspace-mail).
 
 ## Gerelateerd
