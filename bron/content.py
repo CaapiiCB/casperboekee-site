@@ -12,8 +12,14 @@ SITE = {
     "phone_tel": "+31615524981",
     "whatsapp": "https://wa.me/31615524981",
     "instagram": "https://www.instagram.com/casperboekee/",
-    # Locatie: alleen de stad tonen (geen gymnaam). Oud: "Patrick's Gym", Marius Bauerstraat 28, 1062 AR.
+    # Locatie: footer toont alleen de stad. PT-locaties (sinds 9 dec 2026 met gymnaam, Caspers keuze) staan in "locations".
     "gym": "",
+    # PT-locaties: naam, adres (leeg = alleen stadsdeel), stadsdeel, Google Maps-link.
+    "locations": [
+        {"name": "Patrick's Gym", "address": "Marius Bauerstraat 28, 1062 AR", "area": "Amsterdam West", "maps": "https://www.google.com/maps/search/?api=1&query=Patrick%27s+Gym+Marius+Bauerstraat+28+Amsterdam"},
+        {"name": "The Body Studio Zuid", "address": "Heemstedestraat 12, 1058 NM", "area": "Amsterdam Zuid", "maps": "https://www.google.com/maps/search/?api=1&query=The+Body+Studio+Zuid+Heemstedestraat+12+Amsterdam"},
+        {"name": "The Body Studio West", "address": "", "area": "Amsterdam West", "maps": "https://www.google.com/maps/search/?api=1&query=The+Body+Studio+West+Amsterdam"},
+    ],
     # Credit voor Mory (trainingsmaatje op de foto's). Leeg = geen vermelding.
     "credit_name": "Morry",
     "credit_url": "https://open.spotify.com/artist/1CXa8YMTen75u0n1rvtk0u",
@@ -292,7 +298,7 @@ EN = {
             "mt": ("Do you offer Muay Thai sessions?", "Yes. You can book Muay Thai on its own or combine it with strength training, depending on your goal."),
             "mt_expect": ("What can I expect from a Muay Thai session?", "Technique, padwork and conditioning, built up step by step. You learn to punch, kick, knee and elbow properly, and you get fitter while doing it."),
             "beginners": ("Is Muay Thai suitable for beginners?", "Absolutely. I coach complete beginners to advanced athletes, step by step."),
-            "where": ("Where do the sessions take place?", "In a fully equipped gym in Amsterdam. I'll share the exact location during your intro call."),
+            "where": ("Where do the sessions take place?", "At one of three fully equipped gyms in Amsterdam: Patrick's Gym (West), The Body Studio Zuid or The Body Studio West. We pick the location that suits you best during your intro call. Prefer to train at home? That's possible too."),
             "book": ("How do I book a session?", "Request a free intro call through the form or send a WhatsApp. I'll get back to you personally within 24 hours, and after the call we plan your free trial session."),
             "pay": ("How do I pay?", "You'll receive an invoice by email, payable within 14 days by iDEAL or bank transfer. A 10-session package is paid before the first session; single sessions are invoiced afterwards. Prices include 21% VAT."),
         },
@@ -691,7 +697,7 @@ NL = {
             "mt": ("Geef je ook Muay Thai-trainingen?", "Ja. Je kunt Muay Thai los boeken of combineren met krachttraining, afhankelijk van je doel."),
             "mt_expect": ("Wat kan ik verwachten van een Muay Thai-training?", "Techniek, padwork en conditie, stap voor stap opgebouwd. Je leert goed stoten, trappen, knieën en ellebogen, en je wordt er fitter van."),
             "beginners": ("Is Muay Thai geschikt voor beginners?", "Zeker. Ik coach complete beginners tot gevorderden, stap voor stap."),
-            "where": ("Waar vinden de trainingen plaats?", "In een volledig uitgeruste gym in Amsterdam. De precieze plek hoor je tijdens het kennismakingsgesprek."),
+            "where": ("Waar vinden de trainingen plaats?", "In een van drie volledig uitgeruste gyms in Amsterdam: Patrick's Gym (West), The Body Studio Zuid of The Body Studio West. Tijdens het kennismakingsgesprek kiezen we samen de locatie die het beste bij je past. Liever thuis trainen? Dat kan ook."),
             "book": ("Hoe boek ik een training?", "Vraag een gratis kennismakingsgesprek aan via het formulier of stuur een WhatsApp. Ik neem binnen 24 uur persoonlijk contact op, en na het gesprek plannen we je gratis proeftraining."),
             "pay": ("Hoe betaal ik?", "Je ontvangt een factuur per e-mail, te betalen binnen 14 dagen met iDEAL of bankoverschrijving. Een 10-rittenkaart betaal je vóór de eerste sessie; losse sessies factureer ik achteraf. Prijzen zijn inclusief 21% btw."),
         },
