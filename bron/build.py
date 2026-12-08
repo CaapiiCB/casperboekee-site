@@ -53,6 +53,9 @@ REDIRECTS = {
 
 env = Environment(loader=FileSystemLoader(HERE / "templates"), undefined=StrictUndefined, autoescape=True,
                   trim_blocks=False, lstrip_blocks=False)
+# Versie van CSS/JS in de link (?v=...), zodat bezoekers na een wijziging meteen de nieuwe versie krijgen.
+import hashlib as _hl
+env.globals["asset_v"] = _hl.md5(b"".join((HERE / "static" / f).read_bytes() for f in ("css/site.css", "js/site.js"))).hexdigest()[:8]
 # Performance Scan verborgen: pagina niet bouwen, oude adressen doorsturen naar Personal Training.
 if not SITE["show_scan"]:
     PAGES.pop("performance-scan")

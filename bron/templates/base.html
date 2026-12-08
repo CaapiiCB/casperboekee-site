@@ -32,7 +32,7 @@
 {#- Lettertypes staan op de site zelf (assets/fonts), niet bij Google Fonts: geen bezoekersgegevens naar Google. #}
 <link rel="preload" href="{{ root }}assets/fonts/anton-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ root }}assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ root }}assets/css/site.css">
+<link rel="stylesheet" href="{{ root }}assets/css/site.css?v={{ asset_v }}">
 {% if jsonld and not preview -%}
 <script type="application/ld+json">{{ jsonld|safe }}</script>
 {% endif -%}
@@ -138,7 +138,7 @@
   <a class="btn btn--ghost cta-bar__wa" href="{{ wa_href }}" data-goatcounter-click="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp">{{ m.icon('chat') }}<span>WhatsApp</span></a>
 </div>
 </div>
-<script src="{{ root }}assets/js/site.js" defer></script>
+<script src="{{ root }}assets/js/site.js?v={{ asset_v }}" defer></script>
 {%- if site.goatcounter and not preview %}
 <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 {%- endif %}
