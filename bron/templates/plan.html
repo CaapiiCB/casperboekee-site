@@ -21,7 +21,7 @@
       <p class="lead">{{ q.intro }}</p>
     </div>
 
-    <form class="form quiz" id="intro-form" method="post"{% if not preview %} action="{{ site.form_endpoint }}"{% endif %} data-endpoint="{{ site.form_endpoint }}" data-key="{{ site.form_key }}" novalidate
+    <form class="form quiz" id="intro-form" method="post"{% if not preview %} action="{{ site.form_endpoint }}"{% endif %} data-endpoint="{{ site.form_endpoint }}" data-key="{{ site.form_key }}"{% if site.plan_pay_url %} data-pay="{{ site.plan_pay_url }}"{% endif %} novalidate
           data-focus='{{ q.focus|tojson }}' data-split='{{ q.split|tojson }}' data-levels='{{ q.level_notes|tojson }}'>
       <input type="hidden" name="access_key" value="{{ site.form_key }}">
       <input type="hidden" name="subject" value="{{ f.subject }}">

@@ -46,6 +46,9 @@ SITE = {
     "price_ten": "€850",
     "price_scan": "€250",
     "price_plan": "€35",
+    # Mollie-betaallink voor het trainingsschema (€35). Leeg = oude route (factuur via Moneybird binnen 1 werkdag).
+    # Ingevuld = na de vragenlijst gaat de klant direct naar deze link om met iDEAL te betalen.
+    "plan_pay_url": "",
     # Btw: "btw" = btw-plichtig (prijzen incl. 21% btw, btw-id in de footer); "kor" = kleineondernemersregeling (geen btw).
     "vat_mode": "btw",
     "vat_rate": "21",
@@ -1520,6 +1523,25 @@ NL["plan_page"]["quiz"] = {
     "submit": "Bestel mijn schema · €35",
     "success": "Gelukt! Binnen 1 werkdag krijg je de factuur met een iDEAL-betaallink in je mail.",
 }
+
+# Direct betalen met iDEAL via Mollie (alleen als SITE["plan_pay_url"] is ingevuld)
+if SITE.get("plan_pay_url"):
+    EN["plan_page"]["steps"][1] = ("Payment", "Right after the questionnaire you pay €35 (incl. VAT) with iDEAL.")
+    NL["plan_page"]["steps"][1] = ("Betalen", "Direct na de vragenlijst betaal je €35 (incl. btw) met iDEAL.")
+    EN["plan_page"]["quiz"].update({
+        "pay_note": "After sending, you go straight to the secure payment page (Mollie) to pay with iDEAL. After payment you get your plan within 3 working days.",
+        "submit": "Order and pay · €35",
+        "success": "Done! You're being sent to the payment page…",
+    })
+    NL["plan_page"]["quiz"].update({
+        "pay_note": "Na het versturen ga je direct naar de beveiligde betaalpagina (Mollie) om met iDEAL te betalen. Na betaling heb je je schema binnen 3 werkdagen.",
+        "submit": "Bestel en betaal · €35",
+        "success": "Gelukt! Je gaat nu naar de betaalpagina…",
+    })
+    for _lang, _txt in ((EN, "Payments for the training plan are handled by Mollie B.V. (payment service provider), which receives the details needed for the payment."), (NL, "Betalingen voor het trainingsschema lopen via Mollie B.V. (betaaldienstverlener), die de gegevens ontvangt die nodig zijn voor de betaling.")):
+        for _i, _sec in enumerate(_lang["privacy"]["sections"]):
+            if _sec[0] in ("When you request a training plan", "Als je een trainingsschema aanvraagt"):
+                _lang["privacy"]["sections"][_i] = (_sec[0], list(_sec[1]) + [_txt])
 
 EN["faq"]["items"]["home_need"] = ("What do I need at home?", "A free space of about 2 by 2 metres is enough. I bring the equipment: resistance bands, light weights and a mat. You only need comfortable clothes and shoes.")
 NL["faq"]["items"]["home_need"] = ("Wat heb ik thuis nodig?", "Een vrije plek van ongeveer 2 bij 2 meter is genoeg. Ik neem het materiaal mee: weerstandsbanden, lichte gewichten en een mat. Jij hebt alleen makkelijke kleding en schoenen nodig.")

@@ -126,7 +126,7 @@
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify(data)
       }).then(function (r) { return r.json(); }).then(function (res) {
-        if (res && res.success) { form.reset(); say('success'); if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'intro-request', title: 'Intro request sent', event: true }); } else { say('error'); }
+        if (res && res.success) { var pay = form.dataset.pay; form.reset(); say('success'); if (pay) { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'plan-pay', title: 'Sent to payment', event: true }); setTimeout(function () { window.location.href = pay; }, 900); } if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'intro-request', title: 'Intro request sent', event: true }); } else { say('error'); }
       }).catch(function () { say('error'); }).then(function () {
         button.disabled = false;
         button.textContent = button.dataset.label;
