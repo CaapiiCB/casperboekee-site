@@ -666,6 +666,7 @@ h3 .badge { margin-left: .5rem; position: relative; top: -.15em; }
 .phero__media img[src*="-n-carry-"] { object-position: 50% 20%; }
 @media (max-width: 899px) { .app__list { gap: .9rem; margin-top: 1.25rem; } }
 .phero__media img[src*="-n-mobility-"] { object-position: 50% 0%; }
+.phero__media img[src*="-hero-squat-"] { object-position: 50% 58%; }
 
 /* Prijzen: alleen / duo en 3 kaarten */
 .price-mode { display: inline-flex; margin-bottom: 1.5rem; border: 1px solid var(--line); }
