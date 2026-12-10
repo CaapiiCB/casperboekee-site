@@ -1756,10 +1756,10 @@ EN["prices"]["single"]["meta_duo"] = "60 minutes · together with 2 people · �
 NL["prices"]["single"]["meta_duo"] = "60 minuten · met z'n tweeën · €60 per persoon"
 EN["prices"]["ten"]["meta_duo"] = "€110 per session · €55 per person · 60 minutes · includes:"
 NL["prices"]["ten"]["meta_duo"] = "€110 per sessie · €55 per persoon · 60 minuten · inclusief:"
-EN["prices"]["month"] = {"qty": "4", "unit": ["per", "month"], "tag": "Best rate", "meta": "€80 per session · 60 minutes · 1-on-1 · minimum 3 months",
+EN["prices"]["month"] = {"qty": "4", "unit": ["per", "month"], "tag": "Best results", "meta": "€80 per session · 60 minutes · 1-on-1 · minimum 3 months",
     "meta_duo": "€110 per session · €55 per person · minimum 3 months",
     "plus": ["A fixed training moment every week", "Everything from the 10-session pass: screening, app, plan and re-tests", "After 3 months: cancel monthly"]}
-NL["prices"]["month"] = {"qty": "4", "unit": ["per", "maand"], "tag": "Laagste prijs", "meta": "€80 per sessie · 60 minuten · 1-op-1 · minimaal 3 maanden",
+NL["prices"]["month"] = {"qty": "4", "unit": ["per", "maand"], "tag": "Beste resultaat", "meta": "€80 per sessie · 60 minuten · 1-op-1 · minimaal 3 maanden",
     "meta_duo": "€110 per sessie · €55 per persoon · minimaal 3 maanden",
     "plus": ["Elke week een vast trainingsmoment", "Alles van de 10-rittenkaart: screening, app, plan en hertests", "Na 3 maanden maandelijks opzegbaar"]}
 
