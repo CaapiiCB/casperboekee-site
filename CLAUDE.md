@@ -37,4 +37,4 @@ Website van Casper Boekee Personal Training (personal trainer in Amsterdam; Muay
 ## Gerelateerd
 - `CaapiiCB/muaythaiamsterdam`: stuurt muaythaiamsterdam.com door naar /muay-thai/.
 - Google Search Console: domeineigendom `casperboekee.com`.
-- Prijzen PT: alleen/duo-schakelaar bij de prijzen. Alleen: €95 / €850 (10) / €350 per maand (4 sessies, min. 3 mnd, met extra's: vaste tijd, maandelijkse check-in + voortgangsrapport, WhatsApp-coaching, 1 sessie meenemen, CB-item na 3 mnd). Duo: €120 / €1.100 / €480. Voorwaarden art. 7 (maandabonnement) en 8 (duotraining).
+- Prijzen PT: alleen/duo-schakelaar bij de prijzen. Alleen: €95 / €850 (10) / €350 per maand (4 sessies, min. 3 mnd, met extra's: vaste tijd, maandelijkse check-in + voortgangsrapport, WhatsApp-coaching, 1 sessie meenemen, elke 3 mnd CB-gearpakket met 3 items). Duo: €120 / €1.100 / €480. Voorwaarden art. 7 (maandabonnement) en 8 (duotraining).
