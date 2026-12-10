@@ -23,7 +23,7 @@ SITE = {
     # Credit voor Mory (trainingsmaatje op de foto's). Leeg = geen vermelding.
     "credit_name": "Morry",
     "credit_url": "https://open.spotify.com/artist/1CXa8YMTen75u0n1rvtk0u",
-    "credit_instagram": "https://www.instagram.com/morryofficial/",
+    "credit_instagram": "",
     "photo_name": "Elisabeth Melchior",
     "photo_url": "https://www.elisabethmelchior.com/",
     "street": "",
