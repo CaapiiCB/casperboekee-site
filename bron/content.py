@@ -361,7 +361,7 @@ EN = {
         "h1": "Personal Training",
         "sub": "Functional Strength",
         "lead": "Working towards stronger, fitter and moving with less pain. You train 1-on-1 with a plan built around your goal, your schedule and your body.",
-        "hero_alt": "Casper Boekee coaching a laughing client during a barbell squat",
+        "hero_alt": "Casper Boekee guiding a client during a dumbbell overhead press",
         "feat_eyebrow": "What we work on",
         "feat_h": "Strength you can use.",
         "features": [
@@ -760,7 +760,7 @@ NL = {
         "h1": "Personal Training",
         "sub": "Functional Strength",
         "lead": "Werken aan sterker, fitter en bewegen met minder pijn. Je traint 1-op-1 met een plan dat past bij je doel, je agenda en je lichaam.",
-        "hero_alt": "Casper Boekee begeleidt een lachende klant bij een barbell squat",
+        "hero_alt": "Casper Boekee begeleidt een klant bij een dumbbell overhead press",
         "feat_eyebrow": "Waar we aan werken",
         "feat_h": "Kracht waar je iets aan hebt.",
         "features": [
