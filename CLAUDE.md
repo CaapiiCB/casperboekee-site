@@ -23,7 +23,7 @@ Website van Casper Boekee Personal Training (personal trainer in Amsterdam; Muay
 - Performance Scan staat op "binnenkort" (`scan_soon: True`). Pas op `False` zetten als Casper dat zegt.
 - Casper is PT, geen arts: geen medische claims of diagnoses; de scan is screening, geen medisch onderzoek. Disclaimer-pagina bestaat (`/disclaimer/`).
 - Huisstijl: zwart + oranje.
-- Klantroute: gratis kennismakingsgesprek (15 min bellen) → gratis proeftraining (30 min, gym) → pakket. Formulier heeft keuze "Hoe wil je beginnen?" (gesprek = telefoon verplicht + beste belmoment; direct proeftraining = telefoon optioneel). Bedrijvenformulier zonder die keuze.
+- Klantroute: gratis kennismakingsgesprek (10 min bellen) → gratis proeftraining (30 min, gym) → pakket. Formulier heeft keuze "Hoe wil je beginnen?" (gesprek = telefoon verplicht + beste belmoment; direct proeftraining = telefoon optioneel). Bedrijvenformulier zonder die keuze.
 - Contactformulier: Web3Forms (`form_key` in `SITE`). Statistieken: GoatCounter (`casperboekee`), cookieloos.
 - Reviews: staan in `bron/reviews.json` (score, aantal, reviews). `bron/update_reviews.py` werkt dit dagelijks bij via GitHub Actions (`.github/workflows/reviews.yml`, geheim `GOOGLE_PLACES_KEY`). Op de homepage 3 zichtbaar, rest via knop.
 - Performance Scan staat verborgen (`show_scan: False`); alle teksten blijven in content.py.
