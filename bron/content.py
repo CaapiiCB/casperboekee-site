@@ -226,7 +226,7 @@ EN = {
         "ten": {
             "qty": "10", "unit": ["PT", "sessions"], "tag": "Most chosen",
             "meta": "€85 per session · save €100 · 60 minutes · 1-on-1 · including:",
-            "plus": ["Movement screening at the start (squat analysis and targeted tests)", "Personal training plan built around your goal and your OPT phase", "3D anatomy based on your screening: see which muscles we strengthen and stretch", "Re-tests along the way, so you see your progress in numbers"],
+            "plus": ["Movement screening at the start (squat analysis and targeted tests)", "NASM performance tests when they fit your goal: push-ups, jumps, sprint, agility or a strength test", "Personal training plan built around your goal and your OPT phase", "3D anatomy based on your screening: see which muscles we strengthen and stretch", "Re-tests along the way, so you see your progress in numbers"],
         },
         "scan": "Performance Scan · 90 min · €250. Fully deducted when you start a 10-session package or coaching programme within 14 days.",
         "pay": "You'll receive an invoice by email, payable within 14 days by iDEAL or bank transfer. A package is paid before the first session.",
@@ -429,7 +429,7 @@ EN = {
             ("Body composition", "Measured with a skinfold caliper and tape, not estimated by a scale.", ["Body fat percentage (skinfold measurement)", "Circumferences: waist, hips, chest, arms and thighs", "Waist-to-hip ratio"]),
             ("Posture", "A static posture analysis of five key areas.", ["Head position", "Shoulders", "Upper back", "Pelvic position", "Alignment of legs and feet"]),
             ("Movement & mobility", "How well you move, measured in degrees with a goniometer.", ["Overhead squat assessment", "Shoulder mobility", "Hip mobility", "Hamstring flexibility", "Ankle mobility"]),
-            ("Strength & stability", "Tested at your level, left and right.", ["Grip strength with a hand dynamometer", "Single-leg balance", "Core stability", "Strength tests suited to your level"]),
+            ("Strength & stability", "Tested at your level, left and right.", ["Grip strength with a hand dynamometer", "Single-leg balance", "Core stability", "NASM performance tests: push-ups, jumps, sprint, agility and strength at your level"]),
             ("Conditioning", "A cardio test with live heart rate monitoring (Polar H10).", ["Cardio test with heart rate zones", "Heart rate recovery", "Estimated VO2max"]),
         ],
         "get_eyebrow": "What you get",
@@ -625,7 +625,7 @@ NL = {
         "ten": {
             "qty": "10", "unit": ["PT-", "sessies"], "tag": "Meest gekozen",
             "meta": "€85 per sessie · bespaar €100 · 60 minuten · 1-op-1 · inclusief:",
-            "plus": ["Bewegingsscreening bij de start (squatanalyse en gerichte tests)", "Persoonlijk trainingsplan, afgestemd op je doel en je OPT-fase", "3D-anatomie op basis van je screening: zie welke spieren we versterken en rekken", "Hertests onderweg, zodat je je progressie in cijfers ziet"],
+            "plus": ["Bewegingsscreening bij de start (squatanalyse en gerichte tests)", "NASM-performancetests als ze bij je doel passen: push-ups, sprongen, sprint, wendbaarheid of een krachttest", "Persoonlijk trainingsplan, afgestemd op je doel en je OPT-fase", "3D-anatomie op basis van je screening: zie welke spieren we versterken en rekken", "Hertests onderweg, zodat je je progressie in cijfers ziet"],
         },
         "scan": "Performance Scan · 90 min · €250. Wordt volledig verrekend als je binnen 14 dagen start met een 10-sessiepakket of coachingtraject.",
         "pay": "Je ontvangt een factuur per e-mail, te betalen binnen 14 dagen met iDEAL of bankoverschrijving. Een pakket betaal je vóór de eerste sessie.",
@@ -828,7 +828,7 @@ NL = {
             ("Lichaamssamenstelling", "Gemeten met huidplooimeter en meetlint, niet geschat door een weegschaal.", ["Vetpercentage (huidplooimeting)", "Omtrekmaten: taille, heupen, borst, armen en bovenbenen", "Taille-heupverhouding"]),
             ("Houding", "Een statische houdinganalyse van vijf belangrijke gebieden.", ["Stand van het hoofd", "Schouders", "Bovenrug", "Bekkenstand", "Uitlijning van benen en voeten"]),
             ("Beweging & mobiliteit", "Hoe goed je beweegt, gemeten in graden met een goniometer.", ["Overhead squat assessment", "Schoudermobiliteit", "Heupmobiliteit", "Flexibiliteit hamstrings", "Enkelmobiliteit"]),
-            ("Kracht & stabiliteit", "Getest op jouw niveau, links en rechts.", ["Knijpkracht met handdynamometer", "Balans op één been", "Core-stabiliteit", "Krachttests passend bij je niveau"]),
+            ("Kracht & stabiliteit", "Getest op jouw niveau, links en rechts.", ["Knijpkracht met handdynamometer", "Balans op één been", "Core-stabiliteit", "NASM-performancetests: push-ups, sprongen, sprint, wendbaarheid en kracht op jouw niveau"]),
             ("Conditie", "Een cardiotest met live hartslagmeting (Polar H10).", ["Cardiotest met hartslagzones", "Hartslagherstel", "Geschatte VO2max"]),
         ],
         "get_eyebrow": "Wat je krijgt",
@@ -1046,7 +1046,7 @@ EN["method"] = {
     "route_h": "Step by step",
     "route": [
         ("Free intro call", "10 minutes on the phone, free. We talk about your goal, your background and any injuries. Then a free 30-minute trial session at the gym to see if we're a match."),
-        ("Intake and assessment", "You fill in a short intake form. In the first session I test your starting point: movement, mobility, strength and conditioning."),
+        ("Intake and assessment", "You fill in a short intake form. In the first session I test your starting point: posture, movement and mobility. If it fits your goal, we add NASM performance tests, such as push-ups, jumps, a sprint or a strength test."),
         ("Your training plan", "Based on your goal and the assessment you get a personal training plan, on your phone, with sets, reps and weights."),
         ("Train and track", "We train 1-on-1. I record what you lift and how it felt, so every session builds on the last one."),
         ("Re-test and adjust", "Every 6 to 8 weeks we re-test. You see what has improved and we adjust the plan for the next block."),
@@ -1083,7 +1083,7 @@ NL["method"] = {
     "route_h": "Stap voor stap",
     "route": [
         ("Gratis kennismakingsgesprek", "10 minuten bellen, gratis. We bespreken je doel, je achtergrond en eventuele blessures. Daarna een gratis proeftraining van 30 minuten in de gym om te kijken of het klikt."),
-        ("Intake en assessment", "Je vult een kort intakeformulier in. In de eerste sessie test ik je startpunt: beweging, mobiliteit, kracht en conditie."),
+        ("Intake en assessment", "Je vult een kort intakeformulier in. In de eerste sessie test ik je startpunt: houding, beweging en mobiliteit. Past het bij je doel, dan doen we ook NASM-performancetests, zoals push-ups, sprongen, een sprint of een krachttest."),
         ("Je trainingsplan", "Op basis van je doel en het assessment krijg je een persoonlijk trainingsplan, op je telefoon, met sets, herhalingen en gewichten."),
         ("Trainen en bijhouden", "We trainen 1-op-1. Ik houd bij wat je tilt en hoe het voelde, zodat elke training voortbouwt op de vorige."),
         ("Hertesten en bijsturen", "Elke 6 tot 8 weken testen we opnieuw. Je ziet wat er beter is geworden en we passen het plan aan voor het volgende blok."),
