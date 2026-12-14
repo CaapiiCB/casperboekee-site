@@ -1,7 +1,7 @@
 {
  "rating": "5.0",
  "count": 29,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "reviews": [
   {
    "name": "Kaylin C.",
@@ -23,6 +23,20 @@
    "stars": 5,
    "source": "handmatig",
    "pinned": true
+  },
+  {
+   "name": "Mick S.",
+   "text": "Casper is een gedreven trainer die, ondanks zijn jonge leeftijd, heel ervaren en bekwaam overkomt. Hij is rustig, maar weet toch te motiveren. Hij past zijn trainingen goed aan op degene die hij voor zich heeft staan. Top!",
+   "stars": 5,
+   "source": "google",
+   "time": "2026-12-10T14:45:46.911376087Z"
+  },
+  {
+   "name": "Bedrijfs B.",
+   "text": "Wij werken al een tijdje samen met Casper, zeer tevreden met de samenwerking. Zijn trainingen zijn on-point, professioneel en de communicatie is fijn. Hij wisselt conditie af met kracht en kan ook een goede kickboksles verzorgen.",
+   "stars": 5,
+   "source": "google",
+   "time": "2026-12-08T12:17:07.470732237Z"
   },
   {
    "name": "Tessa R.",
@@ -69,12 +83,6 @@
   {
    "name": "Andrea C.",
    "text": "Heel leuk om met Casper als PT voor thai boxing aan de slag te gaan. Heel mooi hoe hij een comfortabele en vertrouwde setting creëert om vanuit daaruit te doceren. Duidelijk een passie voor de sport, en kent daarbij ook de achtergronden en verschillen tussen verschillende benaderingen in de sport. Ik doe deze training samen met m'n kinderen, die dit helemaal geweldig vinden. Aanrader!",
-   "stars": 5,
-   "source": "handmatig"
-  },
-  {
-   "name": "Ivan B.",
-   "text": "Casper zorgt voor een kalme neutrale setting. Hij neemt de tijd om na te denken met je en zorgt voor duidelijk advies. Zeker aan te raden als je hulp zoekt met trainen!!!",
    "stars": 5,
    "source": "handmatig"
   }
