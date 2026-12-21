@@ -1,7 +1,7 @@
 {
  "rating": "4.9",
  "count": 33,
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "reviews": [
   {
    "name": "Kaylin C.",
@@ -23,6 +23,13 @@
    "stars": 5,
    "source": "handmatig",
    "pinned": true
+  },
+  {
+   "name": "Hester",
+   "text": "Casper is een relaxte trainer die me steeds weer wist te motiveren om het beste uit mezelf te halen. Hoewel ik bij Casper kracht- en conditietrainingen volgde op mijn sportvereniging, verraste hij ons regelmatig met een stukje boksles tussendoor. Aanrader!",
+   "stars": 5,
+   "source": "google",
+   "time": "2026-12-16T15:53:57.697773282Z"
   },
   {
    "name": "Mick S.",
@@ -79,12 +86,6 @@
    "stars": 5,
    "source": "google",
    "time": "2026-11-21T16:42:36.498450396Z"
-  },
-  {
-   "name": "Andrea C.",
-   "text": "Heel leuk om met Casper als PT voor thai boxing aan de slag te gaan. Heel mooi hoe hij een comfortabele en vertrouwde setting creëert om vanuit daaruit te doceren. Duidelijk een passie voor de sport, en kent daarbij ook de achtergronden en verschillen tussen verschillende benaderingen in de sport. Ik doe deze training samen met m'n kinderen, die dit helemaal geweldig vinden. Aanrader!",
-   "stars": 5,
-   "source": "handmatig"
   }
  ],
  "place_id": "ChIJVUESqazrQCQR2b0s8JzrIVE"
