@@ -179,7 +179,7 @@ EN = {
     "services": {
         "pt": {
             "title": "Functional Strength",
-            "sub": "Personal training · strength",
+            "sub": "Personal training · strength & stability",
             "text": "Increase your strength, balance and endurance with functional strength training, built around your goal.",
             "meta": "60 min · 1-on-1",
             "link": "More about Functional Strength",
@@ -578,7 +578,7 @@ NL = {
     "services": {
         "pt": {
             "title": "Functional Strength",
-            "sub": "Personal training · kracht",
+            "sub": "Personal training · kracht & stabiliteit",
             "text": "Word sterker en verbeter je balans en uithoudingsvermogen met functionele krachttraining, afgestemd op jouw doel.",
             "meta": "60 min · 1-op-1",
             "link": "Meer over Functional Strength",
@@ -1737,8 +1737,8 @@ for _L in (EN, NL):
     _L["nav"]["personal-training"] = "Functional Strength"
     _L["pt"]["h1"] = "Functional Strength"
     _L["mt"]["eyebrow"] = "Personal training · Amsterdam"
-EN["pt"]["sub"] = "Personal training: strength, movement & fitness"
-NL["pt"]["sub"] = "Personal training: kracht, beweging & conditie"
+EN["pt"]["sub"] = "Strength and stability. First a solid base, then we build strength."
+NL["pt"]["sub"] = "Kracht en stabiliteit. Eerst een stevige basis, dan bouwen we kracht op."
 EN["mt"]["sub"] = "Personal training: technique, padwork & conditioning"
 NL["mt"]["sub"] = "Personal training: techniek, padwork & conditie"
 
