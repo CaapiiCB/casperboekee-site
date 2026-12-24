@@ -1,7 +1,7 @@
 {
  "rating": "4.9",
  "count": 33,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "reviews": [
   {
    "name": "Kaylin C.",
@@ -23,6 +23,13 @@
    "stars": 5,
    "source": "handmatig",
    "pinned": true
+  },
+  {
+   "name": "Ilja B.",
+   "text": "Hele fijne personal training bij Patrick's Gym! Na lang weinig sporten door blessures de stap gemaakt om een aantal PT lessen bij Casper te volgen. Hele fijne begeleiding en contact! Aanrader!",
+   "stars": 5,
+   "source": "google",
+   "time": "2026-12-19T18:28:01.599394692Z"
   },
   {
    "name": "Hester",
@@ -79,13 +86,6 @@
    "stars": 5,
    "source": "google",
    "time": "2026-11-22T17:14:14.407459041Z"
-  },
-  {
-   "name": "Redouan B.",
-   "text": "Top trainer zowel op fitness als vechtsport gebied!",
-   "stars": 5,
-   "source": "google",
-   "time": "2026-11-21T16:42:36.498450396Z"
   }
  ],
  "place_id": "ChIJVUESqazrQCQR2b0s8JzrIVE"
